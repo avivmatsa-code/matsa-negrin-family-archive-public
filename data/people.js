@@ -14,13 +14,5 @@ const PEOPLE = {
     ],
     "aliases": "Abraham Alberto Albert Matza Matsas Αβραάμ Μάτσα Μάτσας",
     "geni": null
-  },
-  "albert": {
-    "name": [
-      "אלברטו נגרין",
-      "Albert Negrin"
-    ],
-    "aliases": "Alberto Alvertos Albertos Αλβέρτος Νεγρίν",
-    "geni": null
   }
 };

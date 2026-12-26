@@ -56,11 +56,6 @@ const RECORDS = [
         "person": "sofi",
         "role": "n",
         "probable": false
-      },
-      {
-        "person": "albert",
-        "role": "n",
-        "probable": true
       }
     ],
     "families": [
@@ -79,14 +74,13 @@ const RECORDS = [
       "Sofi Matsa née Negrin is a central figure in this research. Family testimony identifies Trikala as her birthplace and reports that her brother served in the Greek Resistance."
     ],
     "notes": [
-      "תעודת לידה טרם אותרה. זיהוי האח עם השם במקורות המחתרת הוא משוער. פרטים מעץ פרטי אינם מוצגים כאן.",
-      "Birth act not yet located. Identification of her brother with the resistance sources is tentative. Private tree details are excluded."
+      "תעודת לידה טרם אותרה. העדות המשפחתית על פעילות אחד מאחיה במחתרת אינה מגובה לפי שעה בתעודה אישית. פרטים מעץ פרטי אינם מוצגים כאן.",
+      "Birth act not yet located. The family report of a brother’s resistance activity is not yet supported by a personal record. Private tree details are excluded."
     ],
     "links": {},
     "signatures": null,
     "related": [
-      "MN-TRIKALA-ARCHIVE",
-      "MN-1944-BOWMAN"
+      "MN-TRIKALA-ARCHIVE"
     ],
     "relations": [],
     "milestones": []
@@ -143,102 +137,6 @@ const RECORDS = [
         "children": [],
         "probable": true
       }
-    ]
-  },
-  {
-    "id": "MN-1944-BOWMAN",
-    "title": [
-      "אלברטו נגרין ופעילות המחתרת היוונית",
-      "Albertos Negrin and the Greek Resistance"
-    ],
-    "type": "L",
-    "kind": "book",
-    "event": "1944",
-    "written": null,
-    "people": [
-      {
-        "person": "albert",
-        "role": "n",
-        "probable": true
-      }
-    ],
-    "families": [
-      "Negrin"
-    ],
-    "places": [
-      "Trikala",
-      "Greece"
-    ],
-    "scan": null,
-    "source": "Steven Bowman · KIS · pp. 35–36, 170",
-    "text": [
-      "בספר המחקר של סטיבן באומן על התנגדות היהודים ביוון הכבושה מוזכר אלברטוס נגרין מטריקלה, שגויס לארגון ELAS בכפרי תסליה. נכתב כי ניסה לשוב לקראת משפחתו בטריקלה בפסח 1944, נתפס ונכלא במחנות נאציים עד תום המלחמה.",
-      "Historian Steven Bowman names Albertos Negrin of Trikala, recruited into ELAS in Thessalian villages. He records that Albertos attempted to return toward his family in Trikala for Passover 1944, was arrested, and spent the remainder of the war in Nazi camps."
-    ],
-    "notes": [
-      "התאמה חזקה: המשפחה אישרה שאלברטו, אחיה של סופי, היה פרטיזן ביוון. שם, יישוב ופעילות תואמים; עדיין אין תעודה אישית הקושרת אותו להורים או לתאריך לידה, ואין להסיק באילו מחנות הוחזק. ספר היסטורי משני, לא נרשם בזמן האירוע. קישור בלבד, ללא צילום עמודים מוגנים.",
-      "Strong match: Family testimony confirms Sofi’s brother Alberto was a Greek partisan. Name, city and activity align; no personal record yet connects him to parents or birth date. Do not infer specific camps. Secondary history, not contemporaneous registration. Linked only; copyrighted pages not reproduced."
-    ],
-    "links": {
-      "KIS · pp. 35–36": "https://www.kis.gr/files/BOWMAN%20teliko%202013.pdf#page=37",
-      "KIS · p. 170": "https://www.kis.gr/files/BOWMAN%20teliko%202013.pdf#page=171"
-    },
-    "signatures": null,
-    "related": [
-      "MN-RESISTANCE-MUSEUM",
-      "MN-SOFI-FAMILY"
-    ],
-    "researchAssessment": {
-      "delay": [
-        "ספר מחקר מאוחר; אין תאריך רישום מקורי.",
-        "Later historical account; no original registration date."
-      ],
-      "evidence": [
-        "העדות המשפחתית ותערוכת המוזיאון מחזקות זיהוי משוער, אך ייתכן שהן נסמכות על מקורות משותפים. נדרשת ראיה אישית עצמאית.",
-        "Family testimony and museum exhibition strengthen the provisional identification, but sources may overlap. Independent personal evidence is needed."
-      ]
-    }
-  },
-  {
-    "id": "MN-RESISTANCE-MUSEUM",
-    "title": [
-      "תערוכת ההתנגדות: אלברטוס נגרין מטריקלה",
-      "Resistance exhibition: Alvertos Negrin of Trikala"
-    ],
-    "type": "L",
-    "kind": "book",
-    "event": null,
-    "written": null,
-    "people": [
-      {
-        "person": "albert",
-        "role": "n",
-        "probable": true
-      }
-    ],
-    "families": [
-      "Negrin"
-    ],
-    "places": [
-      "Trikala"
-    ],
-    "scan": null,
-    "source": "Jewish Museum of Greece · Resistance exhibition · p. 25",
-    "text": [
-      "תערוכה על יהודי יוון במחתרת מציינת את אלברטוס נגרין מטריקלה. קטלוג המוזיאון מציג גם צילום של אלברטוס ומאלף נגרין.",
-      "The exhibition on Greek Jews in the Resistance lists Alvertos Negrin of Trikala. The museum catalogue also describes a photograph of Alvertos and Malef Negrin."
-    ],
-    "notes": [
-      "ההשוואה לעדות המשפחה ולבאומן מחזקת את הכיוון. אין הוכחת זהות מדויקת או קרבה למאלף; צילום המוזיאון אינו מועלה.",
-      "Comparison with family testimony and Bowman strengthens the lead. Exact identity and relationship to Malef remain unverified; the museum photo is not uploaded."
-    ],
-    "links": {
-      "Museum exhibition": "https://www.jwmww2.org/userfiles/file/Synagonistigreece.pdf#page=25",
-      "Museum photograph — candidate": "https://artifacts.jewishmuseum.gr/artifacts/photograph-2312/"
-    },
-    "signatures": null,
-    "related": [
-      "MN-1944-BOWMAN"
     ]
   },
   {

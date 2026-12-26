@@ -8,8 +8,8 @@ const MISSING = [
     "Marriage record and verification of parental and grandparent relationships"
   ],
   [
-    "מסמכים אישיים של אלברטו נגרין המזהים אותו עם הפרטיזן מטריקלה",
-    "Personal records linking Alberto Negrin to the Trikala partisan"
+    "מקורות אישיים עצמאיים המאששים את עדות המשפחה על פעילות במחתרת",
+    "Independent personal documentation of the family-reported resistance activity"
   ],
   [
     "פנקסי מרשם ומפקדים ביואנינה",
