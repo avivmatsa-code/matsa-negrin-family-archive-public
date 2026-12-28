@@ -84,8 +84,8 @@ const RECORDS = [
       "Sofi Matsa née Negrin is a central figure in this research. Family testimony identifies Trikala as her birthplace and reports that her brother served in the Greek Resistance."
     ],
     "notes": [
-      "תעודת לידה טרם אותרה. העדות המשפחתית על פעילות אחד מאחיה במחתרת אינה מגובה לפי שעה בתעודה אישית. פרטים מעץ פרטי אינם מוצגים כאן. לפי זיכרון המשפחה, שנת הלידה הסבירה יותר היא 1921, לעומת 1926 ברישום מאוחר. אין עדיין מסמך לידה יווני המכריע.",
-      "Birth act not yet located. The family report of a brother’s resistance activity is not yet supported by a personal record. Private tree details are excluded. Family recollection favors 1921 over 1926 in later records. A Greek birth act has not yet resolved the discrepancy."
+      "תעודת לידה טרם אותרה. העדות המשפחתית על פעילות אחד מאחיה במחתרת אינה מגובה לפי שעה בתעודה אישית. פרטים מעץ פרטי אינם מוצגים כאן. לפי זיכרון המשפחה, שנת הלידה הסבירה יותר היא 1921, לעומת 1926 ברישום מאוחר. אין עדיין מסמך לידה יווני המכריע.\n\n28.12.2026 — תעודת פטירה ישראלית שהונפקה חמישה ימים לאחר הפטירה ב־2022 מציינת שנת לידה 1921; בעץ מופיעה 1926. המקור הרשמי חזק לגבי הפטירה אך אינו תעודת לידה. מסורת המשפחה מעדיפה 1921; אין הכרעה עד מרשם יווני. התעודה נשמרת פרטית.",
+      "Birth act not yet located. The family report of a brother’s resistance activity is not yet supported by a personal record. Private tree details are excluded. Family recollection favors 1921 over 1926 in later records. A Greek birth act has not yet resolved the discrepancy.\n\n28 Dec 2026 — An Israeli death certificate issued five days after death in 2022 lists birth year 1921, versus 1926 in the tree. Strong for death, not a birth act. Family recollection favors 1921; Greek civil evidence needed. The certificate remains private."
     ],
     "links": {},
     "signatures": null,
@@ -790,8 +790,8 @@ const RECORDS = [
       "Page 1 lists Davijon Matsas in general commerce, Samuel Matsas in electrical supplies; page 2 Haim Matsas in fabric trade, Matsas & Negrin in dairy (milk), plus other Matsa, Negrin and Esdra names."
     ],
     "notes": [
-      "שמות היסטוריים ברשימה מצביעים על כיווני מחקר; אין גיל, כתובת או שם אב. כינוי העסק מצא ונגרין אינו ראיה לקרבה משפחתית.",
-      "Historical names in the list offer research leads; no age, address or father’s name. The Matsa & Negrin business name does not establish kinship."
+      "שמות היסטוריים ברשימה מצביעים על כיווני מחקר; אין גיל, כתובת או שם אב. כינוי העסק מצא ונגרין אינו ראיה לקרבה משפחתית.\n\n28.12.2026 — שמות דומים אינם מוכיחים זהות: השם Davijon מופיע גם אצל אנשים נוספים, ואין שם אב ברשומה זו.",
+      "Historical names in the list offer research leads; no age, address or father’s name. The Matsa & Negrin business name does not establish kinship.\n\n28 Dec 2026 — Similar names do not establish identity: Davijon is used by multiple people, and this listing gives no patronymic."
     ],
     "links": {
       "p1": "https://www.kkjsm.org/_files/ugd/0019a0_7d90c26541f74f0790d41f77610c57df.pdf#page=1",
@@ -1167,5 +1167,491 @@ const RECORDS = [
         "Three names match; maiden name/parents absent."
       ]
     }
+  },
+  {
+    "id": "MN-1940-L-David-John-Matsa",
+    "title": [
+      "דוד ג׳ון מצא בן יעקב · קרן ביטוח ומסחר יואנינה",
+      "David John Matza son of Jacob · Ioannina merchants' insurance and tax records"
+    ],
+    "type": "L",
+    "kind": "secondary",
+    "event": "1940-05-06",
+    "written": "2013",
+    "people": [],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "Antri Anastasiou, Οι Εβραίοι των Ιωαννίνων κατά το Μεσοπόλεμο, 2013, GAK Ioannina files 136/IV and 134/II, printed pp235,246,261,265",
+    "text": [
+      "בתמלול רשימות קרן הסוחרים 1940 מופיע «Μάτσας Ιακώβ Δαβιτζών», ושוב ב־6.5.1940 «Μάτσας Ιακώβ Δαβιτσών»; לפי סדר השמות — מצא דוד ג׳ון בן יעקב. בטבלת המסים 29.11.1938 אותו סוחר בשם דוד ג׳ון י׳ מסר 1,459 דרכמות, וביולי 1939 90 דרכמות.",
+      "The 1940 merchants' fund entries name “Μάτσας Ιακώβ Δαβιτζών” and on 6 May “Μάτσας Ιακώβ Δαβιτσών”; the listing order suggests David John Matza son of Jacob. Tax table 29 Nov 1938 lists David John I. at 1,459 drachmas; July 1939 another 90."
+    ],
+    "notes": [
+      "שם פרטי נדיר, שם האב, העיר והעיסוק מספקים חיזוק משמעותי לקשר דוד ג׳ון–יעקב שמופיע בעץ Geni. דפי 1940 מאותה סדרה — אינם עצמאיים לחלוטין; תיק מסים 134 נפרד. המקור שנבדק הוא תמלול המחקר, לא צילום החתימות המקוריות; צריך להשוות את צילום המקור ולהבהיר סדר השמות. אין הוכחה עצמאית לכך שדוד אחיה של רחל, או לזהות אמו.\n\n28.12.2026 — בקרת סבב 3: באותה רשימה נמצאו אנשים נוספים עם שם פרטי Δαβιτζών. השם אינו ייחודי לבדו; צירוף שם המשפחה, שם האב והעיר הוא שמחזק. לא הוכחה אחאות לרחל.\n\n28.12.2026 — מאמר Joseph Matsas ב־Chronika107 עמ׳37 מתעד צורות daf’jon/djon של Δαβίδ, כך שג׳ון עשוי להיות כינוי מקומי לדוד ולא שם שני. מקור: https://www.kis.gr/scanned/T107.pdf#page=37; אינו ראיית הורות.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Rare given name, patronymic, town and occupation substantially support Geni's David John–Jacob link. Two 1940 entries are from same series, not fully independent; tax file 134 is separate. Thesis transcriptions, not original signatures, were read; compare originals and name order. Does not independently establish sibling relationship to Rachel or mother's identity.\n\n28 Dec 2026 — Round 3 QC: Other people with the given name Δαβιτζών occur in the same list. The name alone is not unique; surname, patronymic and town together support identity, not siblinghood to Rachel.\n\n28 Dec 2026 — Joseph Matsas Chronika107 p37 documents local forms daf’jon/djon of David, so John may be a local diminutive rather than a second name. Not parentage evidence.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+    ],
+    "links": {
+      "Thesis p235": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=236",
+      "List 6 May 1940 p246": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=247",
+      "Tax p261": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=262",
+      "1939 tax": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=266",
+      "Romaniote name forms · Chronika 107 p37": "https://www.kis.gr/scanned/T107.pdf#page=37"
+    },
+    "related": [
+      "MN-1938-R-Matsa-Occupations"
+    ],
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "רשימות 1938–40 מקור contemporaneous לפי תזה 2013; כ־73 שנה בין 1940 לפרסום התזה.",
+        "1938–40 entries contemporaneous per 2013 thesis; approximately 73 years to thesis publication."
+      ],
+      "evidence": [
+        "זיהוי סביר חזק, שם האב והעיסוק מתאימים, אימות כתב המקור והחתימות נדרש.",
+        "Strong probable identity; patronymic and occupation align, original manuscript and signatures needed."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-1937-L-Matsa-Trade-Insurance",
+    "title": [
+      "חיים ושמואל מצא · קרן ביטוח סוחרים 1937 (מועמדים)",
+      "Haim and Samuel Matza · merchants' fund 1937 (candidates)"
+    ],
+    "type": "L",
+    "kind": "secondary",
+    "event": "1937",
+    "written": "2013",
+    "people": [],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "Anastasiou 2013, printed p95, GAK Ioannina merchants' insurance 1937–40",
+    "text": [
+      "«Μάτσας Ν. Χαΐμ | Υφασματέμπορος | Λόρδου Βύρωνος»; «Μάτσας Ν. Σαμουήλ | Ηλεκτρικά Είδη | Ανεξαρτησίας». חיים סוחר בדים ושמואל ציוד חשמלי, עם האות N.",
+      "“Μάτσας Ν. Χαΐμ | Υφασματέμπορος | Λόρδου Βύρωνος”; “Μάτσας Ν. Σαμουήλ | Ηλεκτρικά Είδη | Ανεξαρτησίας”. Haim textile merchant, Samuel electrical supplies; initial N."
+    ],
+    "notes": [
+      "העיסוקים מתאימים לרשימת 1938, אך N עשוי להיות שם האב, ואם כך אינו מתאים למשה בעץ. אין לקבוע שמדובר באחיו של יעקב או לשנות הורות; דרושות תעודות מקור. ברשימות נוספות מופיעים יעקב בן חיים (בית הספר למסחר 1931–32) ומשה בן חיים (מסמך 1972 על פעילות 1933–44); מועמדים בלתי שייכים לאברהם לעת עתה.\n\n28.12.2026 — בקרת סבב 3: בתזה עמ׳95 מופיעים גם Jesoua ו־Raphael Matsas עם N.; סך ארבעה. אין לפרש את האות N. כשם האב משה או לקבוע אחאות.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Occupations match 1938 but N may be a patronymic, inconsistent with Moshe in Geni. No identification as Jacob's brothers or parentage change; originals required. Other entries name Jacob son of Haim (trade school 1931–32), and Moshe son of Haim (1972 certificate about 1933–44); not linked to Avraham.\n\n28 Dec 2026 — Round 3 QC: The dissertation p95 also lists Jesoua and Raphael Matsas with N.; four in total. Do not equate initial N. with Moshe or infer siblings.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+    ],
+    "links": {
+      "Thesis p95": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=96",
+      "Moshe son of Haim, p162": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=163",
+      "Trade school p185": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=186"
+    },
+    "related": [
+      "MN-1938-R-Matsa-Occupations"
+    ],
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "רשימת 1937 נידונה בתזה 2013, כ־76 שנים מאוחר יותר.",
+        "1937 list discussed in 2013 thesis, approx. 76 years later."
+      ],
+      "evidence": [
+        "התאמת תעסוקה ועיר, אך האות N מסייגת את הזהות. אין הורות מוכחת.",
+        "Occupation and town align, but N initial weakens identity; no parentage proved."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-JMG-Daniel-Ezra-Tallit",
+    "title": [
+      "דניאל אברהם עזרא · תיק טלית מטריקלה",
+      "Daniel Abraham Esdra · tallit bag from Trikala"
+    ],
+    "type": "L",
+    "kind": "index",
+    "event": null,
+    "written": null,
+    "people": [
+      {
+        "person": "ketubbah-daniel",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Ezra",
+      "Negrin"
+    ],
+    "places": [
+      "Trikala"
+    ],
+    "source": "Jewish Museum of Greece, object catalogue, Tallit bag no.23",
+    "text": [
+      "קטלוג המוזיאון: «belonged to Daniel Abraham Esdra, Trikala». תיק טלית משי, המחצית הראשונה של המאה ה־20.",
+      "Museum catalogue: “belonged to Daniel Abraham Esdra, Trikala”; silk tallit bag, first half of the 20th century."
+    ],
+    "notes": [
+      "השם ועיר המוצא תואמים לכתובה 1912 ולפרופיל Geni של דניאל, אחי דיאמנדולה; Geni Sources/Media ריקים. צילום החפץ נבדק, הכיתוב לא נקרא במלואו; לא הוכחה עצמאית לשם האב. זכויות הצילום בידי המוזיאון; לא הועתק.\n\n28.12.2026 — בקרת סבב 3: ביטוי Daniel Abraham Esdra בקטלוג עשוי להיות שני שמות פרטיים, לא פטרונים מוכח. הוסר תפקיד האב מתיק הטלית לבדו; הקשר המבוסס על הכתובה נשאר מסויג.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Name and town agree with 1912 ketubbah and Geni Daniel, Diamandula's brother; Geni Sources/Media empty. Object photo seen, inscription partly obscured; father not independently established. Museum retains photo rights; not copied.\n\n28 Dec 2026 — Round 3 QC: Daniel Abraham Esdra may be a double given name, not a demonstrated patronymic. Father role removed from this textile; ketubbah-based relation remains provisional.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+    ],
+    "links": {
+      "Museum catalogue": "https://artifacts.jewishmuseum.gr/artifacts/tallit-bag-23/"
+    },
+    "related": [
+      "MN-1912-M-EZRA-BIGA-KETUBBAH"
+    ],
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "החפץ מתוארך בקירוב; מועד רישום הקטלוג לא ידוע.",
+        "Approximate object date; catalogue date unknown."
+      ],
+      "evidence": [
+        "ממצא פיזי עצמאי, התאמת זהות סבירה מאוד; לא תעודת הורות.",
+        "Independent physical object, very probable identity; not parentage certificate."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-1961-R-Preveza-Men-Register",
+    "title": [
+      "פרבזה · מרשם גברים, שמואל בן משה ואברהם בן שמואל (מועמדים)",
+      "Preveza male register: Samuel son of Moses and Abraham son of Samuel (candidates)"
+    ],
+    "type": "R",
+    "kind": "index",
+    "event": null,
+    "written": "1961",
+    "people": [
+      {
+        "person": "minos-historical",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Preveza"
+    ],
+    "source": "N. D. Karabelas 2022, Preveza synagogue article pp102–103, 142–143, appendix transcribing 1961 male register (birth years 1834–1935; actual Jewish entries 1842–1935)",
+    "text": [
+      "שלוש שורות: שמואל מצא בן משה, יליד1859; משה מצא בן שמואל, יליד1900; אברהם מצא בן שמואל, יליד1903. אברהם בן שמואל הוא מועמד חזק לזהות עם מינוס המפיק, שכן מקור נפרד מכנה אותו גם אברהם ונוקב באותה שנה/עיר/שם אב. אין הוכחה שהענף הזה קשור למשפחה הנחקרת.",
+      "Three entries: Samuel Matsas son of Moses b1859; Moses Matsas son of Samuel b1900; Abraham Matsas son of Samuel b1903. Abraham son of Samuel is a strong candidate for the historical producer Minos, independently known as Abraham, with the same birth year/place and father. No proven relationship to the researched family."
+    ],
+    "notes": [
+      "המרשם החי שוכתב ב־1961 מתוך ספרים קודמים; מקום הלידה יכול לציין מקום מושב חוקי בעת הרישום. לידות לפני1864 בפרבזה אינן ודאיות. התעתיק המחקרי ב־2022, לא צילום שורת המקור; ייתכן שמשפחות שונות נושאות שמות חוזרים. שלוש התאמות משתלבות בענף Geni שבו שמואל בן משה, ואח מינוס משה, אך אין במרשם זיהוי קשר שמואל–חיים–יעקב, ואין אם סטמולה או מסמך לידה. נשמר כראיה משמעותית עצמאית לענף מועמד, לא קביעה גורפת. \n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "The surviving register was recopied in 1961 from older registers; the birthplace field may mean legal residence at first registration, especially for pre-1864 births. Scholarly transcription published 2022; original rows not seen. Repeated names across distinct families possible. Three names fit Geni’s Samuel son of Moses and Minos’s brother Moses, but the register does not establish Samuel’s relationship to Haim and Jacob or mother Stamoula. Strong independent support for candidate branch, not final proof. \n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+    ],
+    "links": {
+      "Karabelas 2022 pp102–103,142–143": "https://www.academia.edu/99806610/%CE%9F%CE%B9%CE%BA%CE%AF%CE%B1_%CE%A3%CF%80%CF%8D%CF%81%CE%BF%CF%85_%CE%9C%CF%80%CF%8C%CF%84%CF%83%CE%B1%CF%81%CE%B7_%CE%A3%CF%85%CE%BD%CE%B1%CE%B3%CF%89%CE%B3%CE%AE_%CE%A0%CF%81%CE%AD%CE%B2%CE%B5%CE%B6%CE%B1%CF%82_%CE%9F%CE%A4%CE%95_%CE%99%CF%83%CF%84%CE%BF%CF%81%CE%B9%CE%BA%CE%AE_%CE%B1%CE%BD%CE%B1%CE%B4%CF%81%CE%BF%CE%BC%CE%AE_%CF%84%CF%81%CE%B9%CF%8E%CE%BD_%CE%BA%CF%84%CE%B7%CF%81%CE%AF%CF%89%CE%BD_%CF%80%CE%BF%CF%85_%CE%B1%CE%BD%CE%B5%CE%B3%CE%AD%CF%81%CE%B8%CE%B7%CE%BA%CE%B1%CE%BD_%CF%83%CF%84%CE%BF%CE%BD_%CE%AF%CE%B4%CE%B9%CE%BF_%CF%87%CF%8E%CF%81%CE%BF_Spyros_Botsaris_house_Prevezas_Synagogue_%CE%9F%CE%A4%CE%95_An_historical_overview_of_three_buildings_built_on_the_same_site_in_Greek_with_English_abstract_",
+      "KIS Preveza community": "https://www.kis.gr/en/communities/pre-war-communities/444040"
+    },
+    "related": [
+      "MN-2023-P-Minos-Matsa-Candidate",
+      "MN-2026-P-Minos-Alias"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "Μάτσας Σαμουήλ Μωϋσής 1859 · Μάτσας Μωϋσής Σαμουήλ 1900 · Μάτσας Αβραάμ Σαμουήλ 1903",
+    "researchAssessment": {
+      "delay": [
+        "לידות1859/1900/1903, מקור קודם הועתק1961, תעתוק ב־2022; מועד רישום ראשוני לא ידוע.",
+        "Birth years1859/1900/1903; register recopied1961, transcribed2022; initial registration date unknown."
+      ],
+      "evidence": [
+        "התעתיק מתעד שמות ושמות אב ושנות לידה, ומקורות נפרדים מאשרים שם מינוס/אברהם. זיהוי עם העץ סביר מאוד בענף המפיק, אבל קשר האב שמואל למשפחת אביב טרם מוכח במסמך.",
+        "Transcription documents names, patronymics and years. Separate sources corroborate Minos/Abraham. Strong candidate for producer branch, not documentary proof for Samuel's relationship with Aviv's ancestors."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-2026-P-Minos-Alias",
+    "title": [
+      "מינוס מצא — שמו אברהם ושם אביו שמואל",
+      "Minos Matsas — birth name Abraham, father Samuel"
+    ],
+    "type": "P",
+    "kind": "secondary",
+    "event": "1903",
+    "written": "2026",
+    "people": [
+      {
+        "person": "minos-historical",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Preveza"
+    ],
+    "source": "G. Gkekas 2026, Columbia factory study, §4.2.2 pp39–41; cites Kounadis pp36–37. EDEM administrative rightsholders list Dec2020 PDF28.",
+    "text": [
+      "מחקר2026 מכנה את המפיק מינוס או אברהם מצא, יליד1903 בפרבזה, הילד הרביעי, אביו שמואל סוחר בענייני ספנות. רשימת EDEM מאשרת מינוס בן שמואל. זהו חיזוק לזהות אברהם בן שמואל במרשם פרבזה, לא לאברהם בן חיים יליד1915.",
+      "A 2026 study identifies the historical music producer as Minos or Abraham Matsas, born1903 in Preveza, fourth child, father Samuel engaged in maritime commerce. EDEM’s administrative list corroborates Minos son of Samuel. Supports identity with Abraham son of Samuel in Preveza male register, not Abraham son of Haim b1915."
+    ],
+    "notes": [
+      "המאמר מצטט את מחקר קונאדיס וגם מסורות משפחתיות; אין לספור את הטענה על ראשית המאה18 כמקור עצמאי. רשימת EDEM מציגה שם האב, לא תעודת לידה. אין לחשוף שמות קרובים חיים. לא הוכח קשר שמואל עם חיים ויעקב של אביב; אין מיזוג.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Study references Kounadis and family accounts; early18c settlement claim not independent. EDEM is an administrative name record, not birth certificate. No names of living relatives needed. Samuel’s exact kinship with Haim and Jacob is not documentarily established; no merge.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+    ],
+    "links": {
+      "Gkekas 2026 §4.2.2": "https://www.academia.edu/175653146/%CE%A4%CE%BF_%CE%B5%CF%81%CE%B3%CE%BF%CF%83%CF%84%CE%AC%CF%83%CE%B9%CE%BF_%CF%84%CE%B7%CF%82_Columbia_%CF%83%CF%84%CE%BF%CE%BD_%CE%A0%CE%B5%CF%81%CE%B9%CF%83%CF%83%CF%8C_%CE%91%CF%84%CF%84%CE%B9%CE%BA%CE%AE%CF%82_%CE%94%CE%B9%CF%83%CE%BA%CE%BF%CE%B3%CF%81%CE%B1%CF%86%CE%AF%CE%B1_%CE%BC%CE%BD%CE%AE%CE%BC%CE%B7_%CE%BA%CE%B1%CE%B9_%CE%BA%CE%B1%CF%84%CE%B5%CE%B4%CE%AC%CF%86%CE%B9%CF%83%CE%B7",
+      "EDEM Dec2020 p28": "https://www.edemrights.gr/wp-content/uploads/2020/12/edem-rightholders-list_december-2020.pdf#page=28"
+    },
+    "related": [
+      "MN-1961-R-Preveza-Men-Register",
+      "MN-2023-P-Minos-Matsa-Candidate",
+      "MN-2016-P-Minos-Origin"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "Ο Μίνως Μάτσας ή Αβραάμ Μάτσας",
+    "researchAssessment": {
+      "delay": [
+        "הפרסום2026 כ־123 שנים לאחר הלידה; רישום EDEM2020 מאוחר אף הוא.",
+        "2026 publication c123 years after birth; EDEM2020 also retrospective."
+      ],
+      "evidence": [
+        "שני מקורות שונים, שם אברהם והאב שמואל, מחזקים מאוד את התאמת המפיק לרשומת 1903 בפרבזה. הזיקה לענף המשתמש נותרת בהמתנה לתיעוד דור משותף.",
+        "Different sources support Abraham/Minos and father Samuel, strongly identifying the producer with 1903 register entry. Link to user's branch needs documentary shared generation."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-1771-L-Coffini-Plaque",
+    "title": [
+      "יואנינה 1771 · הקדשת כסף של שמואל קופיני (לא משויך)",
+      "Ioannina 1771 · Samuel Coffini silver dedication (unlinked)"
+    ],
+    "type": "L",
+    "kind": "index",
+    "event": "1771",
+    "written": "1771",
+    "people": [],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "CJA/JMG Sc.526-8 inv98.92, printed22–23/PDF34–35, original plaque; 2006 catalogue.",
+    "text": [
+      "הקדשה לשדיה ופרוכת של הרב ברוך יעקב לוי והרב שמואל קופיני; תאריך כרונוגרם 'אשריך' 531 לפרט קטן, לפי הקטלוג 1771.",
+      "Dedication of plaque and Torah curtain by Baruch Jacob Levi and Samuel Coffini. The chronogram 531 is dated1771 by the catalogue."
+    ],
+    "notes": [
+      "זהו תיעוד מצולם לשם קופיני בקהילת יואנינה במאה18. אין שם אב של שמואל או קישור לרחל/אנה למשפחת קופינה בעץ. לא להוסיף דמות או להניח שמדובר באב קדום. לא הותרה העתקת צילום.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Photographic evidence of Coffini in Ioannina in the 18th c.; no father or link to the Kofina women in Geni. No person added. Photograph not copied.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+    ],
+    "links": {
+      "CJA catalogue (image + transcription)": "https://cja.huji.ac.il/home/pics/projects/2004_shadaiot%20booklet.pdf#page=34"
+    },
+    "related": [],
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "ההקדשה עצמה מ־1771; תיעוד צילום2002 וקטלוג2006; אין יום מדויק.",
+        "Dedication1771; photographed2002, catalogue2006; exact date unknown."
+      ],
+      "evidence": [
+        "צילום החפץ ותעתיק הקטלוג נבדקו חזותית; הכתובת בתצלום קטנה או דהויה מכדי לאמת את מלוא הקריאה באופן עצמאי. שמות מתועדים בתעתיק, ללא קשר מוכח לענף אביב. זכויות ©CJA, קישור בלבד.",
+        "Object photo and catalogue transcription visually checked; photo lettering too small/faded for full independent reading. Names documented in transcription, not linked to Aviv's family. CJA copyright, link only."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-1799-L-Ezra-Plaque",
+    "title": [
+      "יואנינה 1799 · הקדשת הנער יוסף עזרה (לא משויך)",
+      "Ioannina 1799 · Joseph Ezra youth dedication (unlinked)"
+    ],
+    "type": "L",
+    "kind": "primary",
+    "event": "1799-10-09",
+    "written": "1799-10-09",
+    "people": [],
+    "families": [
+      "Ezra"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "CJA/JMG Sc.526-14 inv98.113, printed37–38/PDF49–50; original plaque, photograph2002.",
+    "text": [
+      "נכתב 'הנער יוסף עזרה יצ״ו' ביום כיפור שנת ה׳תק״ס; 9.10.1799 לפי הקטלוג.",
+      "Plaque wishes protection for the youth Joseph Ezra on Yom Kippur5560 (9 Oct1799 per catalogue)."
+    ],
+    "notes": [
+      "שם עזרה מופיע ביואנינה במאה18; אין שם אב או קרבה למשפחת אברהם עזרא בטריקלה. שם דומה אינו הוכחה. צילום ©CJA; אין העתקה.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Ezra name occurs in 18th-century Ioannina; no father or relation to Avraham Ezra in Trikala. Similar name is not proof. CJA copyright, link only.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+    ],
+    "links": {
+      "CJA catalogue (image + transcription)": "https://cja.huji.ac.il/home/pics/projects/2004_shadaiot%20booklet.pdf#page=49"
+    },
+    "related": [],
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "שנת ההקדשה כתובה; אין אירוע לידה או פטירה. הקטלוג2006.",
+        "Dedication inscription dates1799; no birth/death event. Catalogue2006."
+      ],
+      "evidence": [
+        "צילום החפץ ותעתיק הקטלוג נבדקו חזותית; השם מתועד בהקדשה עצמה, אך אין קשר משפחתי מוכח לענף אביב. אין לשייך דמות/הורות לעץ. זכויות צילום ©CJA, קישור בלבד.",
+        "Catalogue photograph and transcription visually checked; name documented on plaque, not proved related to Aviv’s family. No profile or relationship assigned. CJA copyright, link only."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-1845-L-Negrin-Plaque",
+    "title": [
+      "יואנינה 1845 · הקדשת מיכאל אליא נגרין (לא משויך)",
+      "Ioannina 1845 · Michael Elija Negrin dedication (unlinked)"
+    ],
+    "type": "L",
+    "kind": "index",
+    "event": "1845-04-22",
+    "written": "1845-04-22",
+    "people": [],
+    "families": [
+      "Negrin"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "CJA/JMG Sc.526-27 inv98.101, printed69–70/PDF81–82; original plaque.",
+    "text": [
+      "מיכאל אליא נגרין הקדיש לחייו, לחיי אביו ולחיי אחיו בחג המצות ה׳תר״ה, 22.4.1845 לפי הקטלוג, בקהל קדוש ישן ביואנינה.",
+      "Michael Elija Negrin dedicated a plaque for his own, father’s and brother’s lives on Passover5605, 22 Apr1845 per catalogue, to Old Holy Congregation Ioannina."
+    ],
+    "notes": [
+      "שמות האב והאח אינם נקובים במפורש. אליא עשוי להיות חלק משרשרת שמות, לא הורות ודאית. אין שיוך למיכאל בטריקלה שנולד בדור אחר. לא לצרף אדם לעץ.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Father and brother not explicitly named. Elija may be a name-chain element, not proven father. Not identified with later Michael of Trikala. Do not add to tree.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+    ],
+    "links": {
+      "CJA catalogue (image + transcription)": "https://cja.huji.ac.il/home/pics/projects/2004_shadaiot%20booklet.pdf#page=81"
+    },
+    "related": [],
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "הקדשה1845; יום ההקדשה לפי הקטלוג, מועד צילום2002. אין תיעוד לידה/פטירה.",
+        "Dedication1845; catalogue conversion, photographed2002; no birth/death event."
+      ],
+      "evidence": [
+        "צילום החפץ ותעתיק הקטלוג נבדקו חזותית; הכתובת בתצלום קטנה או דהויה מכדי לאמת את מלוא הקריאה באופן עצמאי. שמות מתועדים בתעתיק, ללא קשר מוכח לענף אביב. זכויות ©CJA, קישור בלבד.",
+        "Object photo and catalogue transcription visually checked; photo lettering too small/faded for full independent reading. Names documented in transcription, not linked to Aviv's family. CJA copyright, link only."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-1910-L-Ezra-Plaque",
+    "title": [
+      "יואנינה 1910 · הקדשת יעקב עזרא לזכר חיים בנו (לא משויך)",
+      "Ioannina 1910 · Jacob Ezra dedication in memory of his son Haim (unlinked)"
+    ],
+    "type": "L",
+    "kind": "index",
+    "event": "1910-10-04",
+    "written": "1910-10-04",
+    "people": [],
+    "families": [
+      "Ezra"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "CJA/JMG Sc.526-63 inv98.70, printed164–165/PDF176–177. JMG parokhet-39 separate physical artefact, same donation.",
+    "text": [
+      "הרב יעקב עזרא הקדיש לזכר בנו חיים שנפטר בכ״ב אייר5669, 13.5.1909 לפי הקטלוג; ההקדשה בראש השנה5671, 4.10.1910, לקהל קדוש ישן.",
+      "Rabbi Jacob Ezra dedicated in memory of son Haim, died22 Iyar5669 (13 May1909), donated Rosh Hashanah5671 (4 Oct1910) to Old Holy Congregation."
+    ],
+    "notes": [
+      "הקטלוג מזכיר פרוכת קשורה; JMG מתאר בה גם נחום ורחל, זהות הקשר של רחל לא ברורה מהמטא-דאטה. שני חפצים מאותה הקדשה מחזקים את הטקסט, לא שתי עדויות עצמאיות על קרבה למשפחה. אין זיהוי עם עזרא מטריקלה.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "Catalogue mentions related curtain; JMG describes Nahum and Rachel, Rachel’s relationship ambiguous in metadata. Two objects from same donation confirm wording, not two independent proofs of family relation. No link to Trikala Ezra.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+    ],
+    "links": {
+      "CJA catalogue (image + transcription)": "https://cja.huji.ac.il/home/pics/projects/2004_shadaiot%20booklet.pdf#page=176",
+      "Related Torah curtain (JMG catalogue)": "https://artifacts.jewishmuseum.gr/artifacts/parohet-39/"
+    },
+    "related": [],
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "ההקדשה כ־509 ימים אחרי תאריך הפטירה לפי ההמרה בקטלוג.",
+        "Dedication approx. 509 days after death per catalogue conversion."
+      ],
+      "evidence": [
+        "צילום החפץ ותעתיק הקטלוג נבדקו חזותית; הכתובת בתצלום קטנה או דהויה מכדי לאמת את מלוא הקריאה באופן עצמאי. שמות מתועדים בתעתיק, ללא קשר מוכח לענף אביב. זכויות ©CJA, קישור בלבד.",
+        "Object photo and catalogue transcription visually checked; photo lettering too small/faded for full independent reading. Names documented in transcription, not linked to Aviv's family. CJA copyright, link only."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-2010-R-Trikala-Matathia-Negrin",
+    "title": [
+      "טריקלה · רשימת נספים, משפחות מריקה ומתתיה ומשה נגרין (מועמדים)",
+      "Trikala victims list: Marika Matathia and Moissis Negrin households (candidates)"
+    ],
+    "type": "R",
+    "kind": "index",
+    "event": "1944",
+    "written": "2010",
+    "people": [],
+    "families": [
+      "Negrin",
+      "Matathia"
+    ],
+    "places": [
+      "Trikala"
+    ],
+    "source": "Association of Holocaust Victims' Descendants, 2010 web transcription, Trikala entries70–72,86–89. Original underlying source not identified.",
+    "text": [
+      "מריקה מתתיה לבית נגרין, ילידת1898, בת אברהם ואנה, בעל מתתיה; שתי בנות אנה1921 ואלגרה1925. משה נגרין, יליד1899, בן אברהם וחנולה, כובען, אשתו סופיה (לבית ברוך, ילידת1904); ילדיהם מתתיה1927 ואנה1932. לפי הרשימה כולם נספו; לא תעודת פטירה.",
+      "Marika Matathia née Negrin b1898, daughter of Avraam/Anna, husband Matathias; daughters Anna1921 and Alegra1925. Moissis Negrin b1899, son Avraam/Chanoula, hat maker, wife Sofia née Barouch b1904; children Matathias1927 and Anna1932. List records them as Holocaust victims; not death certificates."
+    ],
+    "notes": [
+      "עדות מוזיאון2016 ומפתח אוניברסיטה2018 תואמים את משק הבית של מריקה, דודים דניאל ואלברטו. Geni מריקה ומשה אחים של מיכאל, שמות הורים Alberto/Hanula, והילדים Matuli/Hana תואמים חלקית. אברהם–אלברטו עשויים להיות שמות כפולים אך לא הוכח; אשת משה ב־Geni Suhulutza/Simha ולא סופיה, ילד Alberto נזכר בעץ אך לא כאן. לא לקבוע מוות או לשנות הורות בעץ עד מקור ראשון. מקור2010 אינו מציין איזו תעודה עמדה בבסיסו.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
+      "2016 museum testimony and 2018 university index agree with Marika household, uncles Daniel and Alberto. Geni Marika/Moish siblings of Michael, parents Alberto/Hanula, children Matuli/Hana partly match. Abraham/Alberto alias unproven; Moish’s Geni spouse Suhulutza/Simha versus Sofia, another child Alberto in tree not in list. No death/parentage edits pending primary records. 2010 source does not specify underlying act.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+    ],
+    "links": {
+      "Association list (entries70–72,86–89)": "https://greekholocaustsuccessors.blogspot.com/2010/02/blog-post_6009.html",
+      "JMG 2016 testimony": "https://jewishmuseum.gr/en/psifiaki-ekthesi/like-nails-must-the-words-be-hammered/",
+      "University Greek index PDF50": "https://www.occupation-memories.org/downloads/hier-el.pdf#page=50"
+    },
+    "related": [],
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "הרשימה פורסמה2010, כ־66 שנים לאחר1944; תאריך איסוף הרשומות הראשוניות לא ידוע.",
+        "Published2010, about66 years after1944; original data collection date unknown."
+      ],
+      "evidence": [
+        "תעתיק שמות, לא תעודות מקור. עדות משפחתית מוסדית מחזקת את משק בית מריקה, לא זיהוי כל חברי העץ. הסתירות המפורטות נשמרו.",
+        "Names transcription, not primary certificates. Institutional testimony supports Marika’s household, not full Geni identity. Contradictions preserved."
+      ]
+    },
+    "relations": []
   }
 ];

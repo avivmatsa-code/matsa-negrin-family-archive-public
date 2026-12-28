@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s), main=$('main'), modal=$('dialog');
 const byId=Object.fromEntries(RECORDS.map(r=>[r.id,r]));
 const kind={testimony:'עץ משפחה / עדות משפחתית|Family tree / testimony',primary:'תעודה מקורית|Original record',secondary:'תרגום משני מאנגלית|Secondary translation from English',book:'ספרות היסטורית · סיכום|Historical source · summary',excerpt:'קטע נבחר|Selected extract',press:'עיתונות · קטע מתורגם|Press · translated excerpt',ocr:'אינדקס / OCR · סיכום|Index / OCR · summary',summary:'פענוח חלקי · סיכום|Partial reading · summary',index:'אינדקס או תמצית בלבד|Index or abstract only'};
 const types={B:'לידה|Birth',D:'פטירה|Death',M:'נישואין|Marriage',R:'מרשם תושבים|Population register',C:'מפקד|Census',T:'שילוח|Transport',L:'ספרות|Book',A:'מסמך רשמי|Official document',P:'עיתונות ומדריכים|Press and directories'};
-const roles={a:'ברשימה|Listed',child:'ילד/ה|Child',deceased:'נפטר/ת|Deceased',k:'ילד/ה|Child',f:'אב|Father',m:'אם|Mother',w:'עד|Witness',r:'מצהיר|Declarant',son:'בן|Son',n:'אזכור|Mention',g:'חתן|Groom',b:'כלה|Bride',h:'בעל|Husband',v:'בן/בת זוג שנפטרו|Late spouse',t:'רב|Rabbi',motherDeclarant:'אם ומצהירה|Mother and declarant',fBride:'אבי הכלה|Bride’s father',mBride:'אם הכלה|Bride’s mother',fGroom:'אבי החתן|Groom’s father',mGroom:'אם החתן|Groom’s mother'};
+const roles={a:'ברשימה|Listed',child:'ילד/ה|Child',deceased:'נפטר/ת|Deceased',k:'ילד/ה|Child',f:'אב|Father',m:'אם|Mother',w:'עד|Witness',r:'מצהיר|Declarant',son:'בן|Son',n:'אזכור|Mention',g:'חתן|Groom',groom:'חתן|Groom',b:'כלה|Bride',bride:'כלה|Bride',h:'בעל|Husband',widower:'אלמן|Widower',spouse:'בן/בת זוג|Spouse',v:'בן/בת זוג שנפטרו|Late spouse',t:'רב|Rabbi',motherDeclarant:'אם ומצהירה|Mother and declarant',fBride:'אבי הכלה|Bride’s father',mBride:'אם הכלה|Bride’s mother',fGroom:'אבי החתן|Groom’s father',mGroom:'אם החתן|Groom’s mother'};
 const cities={Ioannina:'יואנינה',Trikala:'טריקלה',Greece:'יוון',Israel:'ישראל',Thessaly:'תסליה'};
 const fam={Matsa:'מצא',Negrin:'נגרין',Ezra:'עזרא'};
 let lang=0,zoom=1,route,slug;
@@ -16,7 +16,7 @@ const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replac
 const norm=s=>s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f\u0591-\u05bd׳״'’"]/g,'').replaceAll('ł','l').replace(/[-־.·,#]/g,' ').replace(/\s+/g,' ').trim();
 const ext=(href,str)=>'<a class="ext" target="_blank" rel="noopener noreferrer" href="'+esc(href)+'">'+esc(str)+' ↗</a>';
 const person=k=>'<a href="#person/'+k+'">'+esc(name(k))+'</a>';
-const role=p=>t(roles[p.role])+(p.probable?' · '+t('זיהוי משוער|Tentative match'):'');
+const role=p=>t(Object.hasOwn(roles,p.role)?roles[p.role]:roles.n)+(p.probable?' · '+t('זיהוי משוער|Tentative match'):'');
 const pin=RECORDS.filter(r=>r.scan);
 const uniq=xs=>[...new Set(xs)].sort((x,y)=>x.localeCompare(y,lang?'en':'he'));
 const entries=k=>RECORDS.filter(a=>a.people.some(p=>p.person===k));
