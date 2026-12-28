@@ -48,7 +48,11 @@ const RECORDS = [
     },
     "signatures": null,
     "related": [
-      "MN-IOANNINA-ARCHIVE"
+      "MN-IOANNINA-ARCHIVE",
+      "MN-1949-L-Abraham-Matsa-Notarial-Sale",
+      "MN-1949-MATSA-FAMILY-MIGRATION-TESTIMONY",
+      "MN-1947-L-Jacob-Kinship154",
+      "MN-1956-L-Jacob-Matsa-Inheritance"
     ],
     "relations": [
       {
@@ -668,12 +672,12 @@ const RECORDS = [
     "scan": null,
     "source": "Viktor Venouziou, Jewish Cemetery of Trikala, Numerical Table of Tombs; survey September 2004 (published by KKJS; update year in header inconsistent); inscription transcription, not original tomb photographs, PDF 5",
     "text": [
-      "קבר 313, Kapetas Isaak (Zakinos), Mordechai בעמודת האב/בן זוג, חלקה A, פטירה 2.2.1976; א׳ באדר ב׳ 5736 לפי הטבלה.",
-      "Tomb 313, Kapetas Isaak (Zakinos), Mordechai in father/spouse column, section A, death 2 Feb 1976; Adar (B) 1, 5736 as listed."
+      "קבר 313, Kapetas Isaak (Zakinos), Mordechai בעמודת האב/בן זוג, חלקה A, פטירה 2.2.1976; 1 באדר (B) 5736 בשדה הזיכרון לפי הטבלה; משמעות B טרם אומתה.",
+      "Tomb 313, Kapetas Isaak (Zakinos), Mordechai in father/spouse column, section A, death 2 Feb 1976; Adar (B) 1, 5736 in the memorial-date column as listed; the meaning of B is unverified."
     ],
     "notes": [
-      "השם והכינוי הייחודיים תומכים בזיהוי משוער. לא נמצאה תעודה המוכיחה קשר משפחתי.",
-      "Distinctive name and nickname support the candidate identification; no family relationship proved by document."
+      "השם והכינוי הייחודיים תומכים בזיהוי משוער. לא נמצאה תעודה המוכיחה קשר משפחתי.\nבקרה: משמעות B בסימון Adar(B) בשדה יום הזיכרון אינה מוכחת. 2.2.1976 = א׳ באדר א׳; אין לשנות את התאריך הרשום בלי המצבה.",
+      "Distinctive name and nickname support the candidate identification; no family relationship proved by document.\nQC: B in Adar(B) in the memorial-date column is ambiguous. 2 Feb1976 equals Adar I1; do not change the listed death date without the headstone."
     ],
     "links": {
       "Cemetery table": "https://616c76ef-bc6a-4949-877e-75b95e3c3fe0.filesusr.com/ugd/0019a0_ec9dbd5283b944239d2de97cd9102b7f.pdf#page=5",
@@ -3081,6 +3085,1002 @@ const RECORDS = [
       "evidence": [
         "מרשם1945 מציין חיים בן שמואל ואפתימיה; מכתב1947 ופרוטוקול KIS15.12.1949 מחזקים את התאמת השם חיים/ויטאל באותה מסגרת קהילתית. אין מסמך יחיד המזהה גם שני כינויים וגם הורים. תפקידי הקהילה הם ממצא היסטורי; אין פרסום פרטי נמען או ממליץ אחר. מקור CC BY-NC4.0, קישור בלבד.",
         "1945 registry names Haim son of Samuel/Euthymia; 1947 letter and KIS15 Dec1949 minutes strengthen Haim/Vital identification in the communal context. No single source establishes both aliases and parentage. Historical role only; no other individual details published. CC BY-NC4.0, link only."
+      ]
+    }
+  },
+  {
+    "type": "L",
+    "kind": "primary",
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "scan": null,
+    "signatures": null,
+    "id": "MN-1949-L-Moses-Haim-Matsa-Inheritance",
+    "title": [
+      "יואנינה · הצהרת ירושה על משה בן חיים מצא, 16.11.1949",
+      "Ioannina · inheritance declaration for Moses Haim Matzas,16 Nov1949"
+    ],
+    "event": "1949-11-16",
+    "written": "1949-11-16",
+    "people": [
+      {
+        "person": "avraham",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "rachel",
+        "role": "m",
+        "probable": true
+      },
+      {
+        "person": "haim",
+        "role": "f",
+        "probable": true
+      },
+      {
+        "person": "moses-haim-matsa-1949",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "anetta-haim-matsa",
+        "role": "n",
+        "probable": false
+      },
+      {
+        "person": "eftychia-haim-matsa",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "haim",
+          "rachel"
+        ],
+        "children": [
+          "moses-haim-matsa-1949",
+          "avraham",
+          "anetta-haim-matsa",
+          "eftychia-haim-matsa"
+        ],
+        "probable": true
+      }
+    ],
+    "source": "OPAIE JCT03/1/00/0221 0118453 pp131–132, signed original inheritance declaration16 Nov1949, visually read28 Dec2026; statement cites kinship certificate issued by Ioannina Jewish community",
+    "text": [
+      "אברהם חיים מצא, תושב יואנינה, הגיש הצהרת ירושה בשם אלמנת משה, רחל אלמנת חיים, אנטה ואפטיכיה. היחס למוריש ״בעלנו, בננו ואחינו״. משה בן חיים מצא, יליד יואנינה, בן42 בשנת1943, סוחר נשוי; פטירתו באושוויץ מדווחת בדיעבד באפריל1944. חתימה בעמ׳132; נזכרת תעודת קרבה.",
+      "Abraham Haim Matsa, resident of Ioannina, submitted an inheritance declaration on behalf of Moses' widow, Rachel widow of Haim, Annetta and Eftychia. Relationship: our husband, son and brother. Moses Haim Matsa, born Ioannina, aged42 in1943, married merchant; reported death in Auschwitz in April1944. Signature on p132; kinship certificate referenced."
+    ],
+    "notes": [
+      "מקור חתום בן1949, לא תעודת פטירה בת הזמן. זיהוי אברהם המסוים עם אברהם של המשפחה סביר מאוד בזכות שמות ההורים, עיר המוצא ושתי האחיות באלבניה; עדיין אין תעודת לידה או רשומת עלייה. חתימה בעמ׳132 מחזקת נוכחות אך אינה אישור נוטריוני. חוזה15.11.1949 מחזק נוכחות. לא פורסמו פרטי האלמנה שגורלה לא אומת.",
+      "Signed primary source from1949, not contemporary death act. Identification with this family's Abraham is very strong by parents, origin and two sisters in Albania; no birth or arrival record yet. Signature p132 supports presence but is not notarized. Deed15 Nov1949 provides stronger presence evidence. Details of the widow whose fate is unverified are omitted."
+    ],
+    "links": {
+      "JCT original pp131–132": "https://repository.jct.gr/en/items/45caec1d-9b17-47ea-8666-88860e9b4705"
+    },
+    "related": [
+      "MN-1949-L-Jacob-Haim-Matsa-Inheritance",
+      "MN-1949-MATSA-FAMILY-MIGRATION-TESTIMONY",
+      "MN-1943-44-R-Eftychia-Batino-Rescue",
+      "MN-1930s-P-Eftychia-Batino-Zog",
+      "MN-2016-L-Batino-Vituli-Albania",
+      "MN-1949-L-Abraham-Matsa-Notarial-Sale"
+    ],
+    "transcript": "συζύγου, υιού και αδελφού μας",
+    "researchAssessment": {
+      "delay": [
+        "התצהיר16.11.1949, כ־5 שנים ו7 חודשים לאחר הפטירה המדווחת באפריל1944; אברהם חתם/מייצג, לא ידוע אם נכח בעת הפטירה.",
+        "Declaration16 Nov1949, c5y7m after reported deathApr1944; Abraham signed/represented, presence at death unproven."
+      ],
+      "evidence": [
+        "מקור חתום בן1949, לא תעודת פטירה בת הזמן. זיהוי אברהם המסוים עם אברהם של המשפחה סביר מאוד בזכות שמות ההורים, עיר המוצא ושתי האחיות באלבניה; עדיין אין תעודת לידה או רשומת עלייה. חתימה בעמ׳132 מחזקת נוכחות אך אינה אישור נוטריוני. חוזה15.11.1949 מחזק נוכחות. לא פורסמו פרטי האלמנה שגורלה לא אומת.",
+        "Signed primary source from1949, not contemporary death act. Identification with this family's Abraham is very strong by parents, origin and two sisters in Albania; no birth or arrival record yet. Signature p132 supports presence but is not notarized. Deed15 Nov1949 provides stronger presence evidence. Details of the widow whose fate is unverified are omitted."
+      ]
+    }
+  },
+  {
+    "type": "L",
+    "kind": "primary",
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "scan": null,
+    "signatures": null,
+    "id": "MN-1949-L-Jacob-Haim-Matsa-Inheritance",
+    "title": [
+      "יואנינה · הצהרת ירושה על יעקב בן חיים מצא, 16.11.1949",
+      "Ioannina · inheritance declaration for Jacob Haim Matzas,16 Nov1949"
+    ],
+    "event": "1949-11-16",
+    "written": "1949-11-16",
+    "people": [
+      {
+        "person": "avraham",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "rachel",
+        "role": "m",
+        "probable": true
+      },
+      {
+        "person": "haim",
+        "role": "f",
+        "probable": true
+      },
+      {
+        "person": "jacob-haim-matsa-1949",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "anetta-haim-matsa",
+        "role": "n",
+        "probable": false
+      },
+      {
+        "person": "eftychia-haim-matsa",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "haim",
+          "rachel"
+        ],
+        "children": [
+          "jacob-haim-matsa-1949",
+          "avraham",
+          "anetta-haim-matsa",
+          "eftychia-haim-matsa"
+        ],
+        "probable": true
+      }
+    ],
+    "source": "OPAIE JCT03/1/00/0221 0118572 pp177–178, original inheritance declaration16 Nov1949, visually examined28 Dec2026",
+    "text": [
+      "אברהם חיים מצא מייצג את רחל, אנטה ואפטיכיה. המוריש יעקב בן חיים מצא, יליד יואנינה, סוחר נשוי, בן34 בשנת1943 (סביב1908–09), לפי ההצהרה נהרג15.4.1945 במקום שקריאתו אינה בטוחה (Νόρτσαχ?). היחס ״υιού και αδελφού μας״, בננו ואחינו. מסמך חתום.",
+      "Abraham Haim Matzas represents Rachel, Annetta and Eftychia. Deceased Jacob Haim Matzas, born Ioannina, married merchant, aged34 in1943 (c1908–09), reported killed15 Apr1945 in a place not securely read (Nortsach?). Relationship 'our son and brother'. Signed declaration."
+    ],
+    "notes": [
+      "תצהיר מאוחר: גיל יעקב34 בשנת1943, לעומת28 בתצהיר1956 ו32 בעת הפטירה לפי החלטת1946; אין לקבע שנת לידה. תאריך המוות המדווח 15.4.1945 תואם החלטה863/1946, שם המקום אינו ודאי. שני תצהירים מיום אחד אינם עצמאיים. קשר לעץ המשפחתי סביר מאוד, לא ודאי.",
+      "Retrospective declaration: Jacob aged34 in1943 versus28 in1956 declaration and32 at death in1946 ruling; no fixed birth year. Reported death15 Apr1945 matches decision863/1946; precise location uncertain. Same-day declarations not independent. Family-tree linkage very strong, not certain."
+    ],
+    "links": {
+      "JCT original pp177–178": "https://repository.jct.gr/en/items/60248b9e-a84a-498e-a406-3678485b46af"
+    },
+    "related": [
+      "MN-1949-L-Moses-Haim-Matsa-Inheritance",
+      "MN-1947-L-Jacob-Kinship154",
+      "MN-1946-D-Jacob-Matsa-Court863",
+      "MN-1956-L-Jacob-Matsa-Inheritance",
+      "MN-Jakoel-Albania-Maca-Sisters",
+      "MN-1949-MATSA-FAMILY-MIGRATION-TESTIMONY",
+      "MN-1943-44-R-Eftychia-Batino-Rescue",
+      "MN-1930s-P-Eftychia-Batino-Zog",
+      "MN-2016-L-Batino-Vituli-Albania",
+      "MN-1949-L-Abraham-Matsa-Notarial-Sale"
+    ],
+    "transcript": "υιού και αδελφού μας",
+    "researchAssessment": {
+      "delay": [
+        "תצהיר16.11.1949, כ־4 שנים ו7 חודשים לאחר פטירה מדווחת15.4.1945; נוכחות במוות אינה מוכחת.",
+        "Declaration16 Nov1949, c4y7m after reported15 Apr1945 death; presence at death unproven."
+      ],
+      "evidence": [
+        "תצהיר מאוחר: גיל יעקב34 בשנת1943, לעומת28 בתצהיר1956 ו32 בעת הפטירה לפי החלטת1946; אין לקבע שנת לידה. תאריך המוות המדווח 15.4.1945 תואם החלטה863/1946, שם המקום אינו ודאי. שני תצהירים מיום אחד אינם עצמאיים. קשר לעץ המשפחתי סביר מאוד, לא ודאי.",
+        "Retrospective declaration: Jacob aged34 in1943 versus28 in1956 declaration and32 at death in1946 ruling; no fixed birth year. Reported death15 Apr1945 matches decision863/1946; precise location uncertain. Same-day declarations not independent. Family-tree linkage very strong, not certain."
+      ]
+    }
+  },
+  {
+    "id": "MN-1947-L-Jacob-Kinship154",
+    "title": [
+      "יואנינה · תעודת קרבה 154 ליעקב בן חיים מצא, 1947",
+      "Ioannina · Jacob Haim Matsa kinship certificate154, 1947"
+    ],
+    "type": "L",
+    "kind": "primary",
+    "event": "1947-05-22",
+    "written": "1956-08-21",
+    "people": [
+      {
+        "person": "avraham",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "rachel",
+        "role": "m",
+        "probable": true
+      },
+      {
+        "person": "haim",
+        "role": "f",
+        "probable": true
+      },
+      {
+        "person": "jacob-haim-matsa-1949",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "anetta-haim-matsa",
+        "role": "n",
+        "probable": false
+      },
+      {
+        "person": "eftychia-haim-matsa",
+        "role": "n",
+        "probable": false
+      },
+      {
+        "person": "haim-batino",
+        "role": "n",
+        "probable": false
+      },
+      {
+        "person": "elias-vitouli",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "haim",
+          "rachel"
+        ],
+        "children": [
+          "avraham",
+          "jacob-haim-matsa-1949",
+          "anetta-haim-matsa",
+          "eftychia-haim-matsa"
+        ],
+        "probable": true
+      },
+      {
+        "pair": [
+          "eftychia-haim-matsa",
+          "haim-batino"
+        ],
+        "children": [],
+        "probable": false
+      },
+      {
+        "pair": [
+          "anetta-haim-matsa",
+          "elias-vitouli"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "JCT03/1/00/1011 0447070 pp536–537; Community protocol154 22 May1947, certified copy21 Aug1956; visually read",
+    "text": [
+      "הקהילה מזהה את יורשי יעקב: רחל אלמנת חיים, אנטה אלמנת אליה ויטולי, אפטיכיה אשת חיים בטינו ואברהם בן חיים. חתימת נשיא הקהילה. מפנה לרישומי פטירה ולתצהיר נוטריוני17049.",
+      "Community identifies Jacob's heirs: Rachel widow Haim, Annetta widow Elias Vitouli, Eftychia wife Haim Batino and Abraham son Haim. President's signature; references death records and notarial deposition17049."
+    ],
+    "notes": [
+      "קשרים בתוך המשפחה המתועדת מפורשים; זיהויה עם אברהם של המשפחה סביר מאוד, לא ודאי. ההעתק המאושר מ־1956 אינו ראיה שהיורשים חיו בעת ההעתקה. עדות המשפחה על שתי האחיות באלבניה והאם בישראל מחזקת את הקשר.",
+      "Relationships within the documented household are explicit; identification with this family's Abraham is very strong, not certain. The certified1956 copy does not establish living status then. Family recollection about sisters in Albania and mother in Israel corroborates identity."
+    ],
+    "links": {
+      "Source record": "https://repository.jct.gr/en/items/7f105bca-87dd-4f3b-80e6-aad08230d767"
+    },
+    "related": [
+      "MN-1949-L-Jacob-Haim-Matsa-Inheritance",
+      "MN-1946-D-Jacob-Matsa-Court863",
+      "MN-1956-L-Jacob-Matsa-Inheritance",
+      "MN-Jakoel-Albania-Maca-Sisters",
+      "MN-1949-MATSA-FAMILY-MIGRATION-TESTIMONY",
+      "MN-1943-44-R-Eftychia-Batino-Rescue",
+      "MN-1930s-P-Eftychia-Batino-Zog",
+      "MN-2016-L-Batino-Vituli-Albania",
+      "MN-1949-L-Abraham-Matsa-Notarial-Sale"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "τοῦ Ἰακώβ Χαΐμ Μάτσα",
+    "researchAssessment": {
+      "delay": [
+        "תעודה22.5.1947 כשנתיים לאחר מועד מות יעקב המדווח; העתק21.8.1956.",
+        "Certificate22 May1947 c2 years after reported death, certified copy21 Aug1956."
+      ],
+      "evidence": [
+        "קשרים בתוך המשפחה המתועדת מפורשים; זיהויה עם אברהם של המשפחה סביר מאוד, לא ודאי. ההעתק המאושר מ־1956 אינו ראיה שהיורשים חיו בעת ההעתקה. עדות המשפחה על שתי האחיות באלבניה והאם בישראל מחזקת את הקשר.",
+        "Relationships within the documented household are explicit; identification with this family's Abraham is very strong, not certain. The certified1956 copy does not establish living status then. Family recollection about sisters in Albania and mother in Israel corroborates identity."
+      ]
+    }
+  },
+  {
+    "id": "MN-1946-D-Jacob-Matsa-Court863",
+    "title": [
+      "יואנינה · החלטת פטירה שיפוטית 863/1946 ליעקב ולמשפחתו",
+      "Ioannina · court death declaration863/1946 for Jacob and family"
+    ],
+    "type": "L",
+    "kind": "primary",
+    "event": "1946",
+    "written": "1947-05-22",
+    "people": [
+      {
+        "person": "jacob-haim-matsa-1949",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "avraham",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "stamoula-vitouli-matsa",
+        "role": "v",
+        "probable": false
+      },
+      {
+        "person": "rachel-jacob-matsa-child",
+        "role": "child",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "jacob-haim-matsa-1949",
+          "stamoula-vitouli-matsa"
+        ],
+        "children": [
+          "rachel-jacob-matsa-child"
+        ],
+        "probable": false
+      }
+    ],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina",
+      "Auschwitz",
+      "Germany"
+    ],
+    "source": "JCT03/1/00/1011 0447073 pp540–541; judicial decision863/1946, Abraham's application28 Nov1946, death register entered19/20 Dec1946, certified22 May1947; original facsimile checked",
+    "text": [
+      "בעקבות בקשת אברהם חיים מצא, מתוארים יעקב חיים מצא הסוחר, אשתו סטמולה בת יצחק ויטולי ובתם רחל בת חמש. האישה והבת הוכרזו נספות באושוויץ15.4.1944; יעקב בגרמניה15.4.1945. זהו דיווח שיפוטי לאחר המלחמה, לא תיעוד מוות בן הזמן.",
+      "Application of Abraham Haim Matsa names merchant Jacob, wife Stamoula daughter of Isaac Vitouli and their daughter Rachel age5. Wife and child judicially declared killed Auschwitz15 Apr1944; Jacob Germany15 Apr1945. Retrospective judicial declaration, not contemporary death record."
+    ],
+    "notes": [
+      "החלטה863/1946, בקשת אברהם28.11.1946, רישום19.12.1946 באתונה והעתק22.5.1947 ביואנינה; בעמ׳541 תאריך20.12. גיל יעקב32, אשתו24 והבת5. מקום המוות בגרמניה נראה Νόϊστατ (Neustadt?), לא מחנה או עיר מוכחים. חוזה1949 חוזר על 15.4.1945 אך עשוי להישען על אותה הכרזה; גילי יעקב במקורות סותרים.",
+      "Decision863/1946, Abraham's application28 Nov1946, registered19 Dec1946 Athens, certified copy22 May1947 Ioannina; p541 dated20 Dec. Jacob32, wife24, daughter5. Reported German death place Νόϊστατ (Neustadt?), precise town/camp unproven. 1949 deed repeats15 Apr1945 but may derive from the same declaration; ages conflict."
+    ],
+    "links": {
+      "Source record": "https://repository.jct.gr/en/items/15ba8ad5-6c72-4276-9ed7-fac3b7093434"
+    },
+    "related": [
+      "MN-1949-L-Jacob-Haim-Matsa-Inheritance",
+      "MN-1947-L-Jacob-Kinship154",
+      "MN-1956-L-Jacob-Matsa-Inheritance"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "863/1946",
+    "researchAssessment": {
+      "delay": [
+        "רישום מאוחר ב־19.12.1946: כשנתיים ושמונה חודשים אחרי מות האישה והבת המדווח ב־15.4.1944, וכשנה ושמונה חודשים אחרי מות יעקב המדווח ב־15.4.1945; העתק1947.",
+        "Retrospective register entry19 Dec1946: about 2 years8 months after wife/child's reported death15 Apr1944 and 1 year8 months after Jacob's reported death15 Apr1945; certified1947."
+      ],
+      "evidence": [
+        "החלטה863/1946, בקשת אברהם28.11.1946, רישום19.12.1946 באתונה והעתק22.5.1947 ביואנינה; בעמ׳541 תאריך20.12. גיל יעקב32, אשתו24 והבת5. מקום המוות בגרמניה נראה Νόϊστατ (Neustadt?), לא מחנה או עיר מוכחים. חוזה1949 חוזר על 15.4.1945 אך עשוי להישען על אותה הכרזה; גילי יעקב במקורות סותרים.",
+        "Decision863/1946, Abraham's application28 Nov1946, registered19 Dec1946 Athens, certified copy22 May1947 Ioannina; p541 dated20 Dec. Jacob32, wife24, daughter5. Reported German death place Νόϊστατ (Neustadt?), precise town/camp unproven. 1949 deed repeats15 Apr1945 but may derive from the same declaration; ages conflict."
+      ]
+    }
+  },
+  {
+    "id": "MN-1956-L-Jacob-Matsa-Inheritance",
+    "title": [
+      "יואנינה · הצהרת זכויות ירושה, 20.11.1956",
+      "Ioannina · inheritance rights declaration20 Nov1956"
+    ],
+    "type": "L",
+    "kind": "primary",
+    "event": "1956-11-20",
+    "written": "1956-11-20",
+    "people": [
+      {
+        "person": "avraham",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "rachel",
+        "role": "m",
+        "probable": true
+      },
+      {
+        "person": "haim",
+        "role": "f",
+        "probable": true
+      },
+      {
+        "person": "jacob-haim-matsa-1949",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "anetta-haim-matsa",
+        "role": "n",
+        "probable": false
+      },
+      {
+        "person": "eftychia-haim-matsa",
+        "role": "n",
+        "probable": false
+      },
+      {
+        "person": "haim-batino",
+        "role": "n",
+        "probable": false
+      },
+      {
+        "person": "elias-vitouli",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "haim",
+          "rachel"
+        ],
+        "children": [
+          "avraham",
+          "jacob-haim-matsa-1949",
+          "anetta-haim-matsa",
+          "eftychia-haim-matsa"
+        ],
+        "probable": true
+      },
+      {
+        "pair": [
+          "eftychia-haim-matsa",
+          "haim-batino"
+        ],
+        "children": [],
+        "probable": false
+      },
+      {
+        "pair": [
+          "anetta-haim-matsa",
+          "elias-vitouli"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina",
+      "Israel",
+      "Albania"
+    ],
+    "source": "JCT03/1/00/0957 0340938 pp40–41, dated20 Nov1956; visually read",
+    "text": [
+      "הטבלה מציינת רחל אלמנת חיים מצא בישראל, אנטה אלמנת אליה ויטולי ואפטיכיה אשת חיים בטינו באלבניה. מתועדת גם רכישת זכות מאברהם חיים מצא; אין כתובת אברהם ואין הוכחת הימצאותו בחיים באותו יום.\nקריאה חוזרת: המדווח שמואל קנטוס, שרכש שישית מאברהם. יעקב בן חיים, יליד יואנינה, בן28 בשנת1943, סוחר כלי זכוכית,; פטירה מדווחת15.4.1945 ב־Νόϊστατ בגרמניה לפי החלטה863/1946. רחל אלמנת חיים רשומה כאם (3/6); אנטה ואפטיכיה כאחיות (1/6 כל אחת).",
+      "Table lists Rachel widow of Haim in Israel, Annetta widow Elias Vitouli and Eftychia wife Haim Batino in Albania. Purchase of Abraham Haim Matsa's share also mentioned; no Abraham address or proof he was alive then.\nRe-reading: declarant Samuel Kantos, purchaser of Abraham's one-sixth share. Jacob Haim, born Ioannina, aged28 in1943, glassware merchant,; reported death15 Apr1945 at Νόϊστατ, Germany under decision863/1946. Rachel widow Haim recorded as mother (3/6); Annetta/Eftychia sisters (1/6 each)."
+    ],
+    "notes": [
+      "המדווח הוא קנטוס, לא אברהם. רחל בישראל ואנטה ואפטיכיה באלבניה מתועדות במפורש; זהו חיזוק משמעותי לעדות המשפחתית. גיל28 ב־1943 מצביע בקירוב על1914–15 מול גיל32 ב־1945 (1912–13) וגיל34 ב־1943 לפי תצהיר1949 (1908–09). לא להכריע. תאריך המוות נשען על החלטה863/1946, לא ראיה נפרדת; אין ראיה לנוכחות אברהם ב1956.",
+      "Declarant is Kantos, not Abraham. Rachel in Israel and Annetta/Eftychia in Albania are explicitly recorded, strongly corroborating family testimony. Age28 in1943 implies c1914–15 versus32 in1945 (1912–13) and34 in1943 per1949 declaration (1908–09). Unresolved. Death date derives from decision863/1946; no proof of Abraham's presence in1956."
+    ],
+    "links": {
+      "Source record": "https://repository.jct.gr/en/items/434daaf9-15b1-4331-a71b-f61e27a0e655"
+    },
+    "related": [
+      "MN-1947-L-Jacob-Kinship154",
+      "MN-1946-D-Jacob-Matsa-Court863",
+      "MN-1949-L-Jacob-Haim-Matsa-Inheritance",
+      "MN-Jakoel-Albania-Maca-Sisters",
+      "MN-1949-MATSA-FAMILY-MIGRATION-TESTIMONY",
+      "MN-1943-44-R-Eftychia-Batino-Rescue",
+      "MN-1930s-P-Eftychia-Batino-Zog",
+      "MN-2016-L-Batino-Vituli-Albania",
+      "MN-1949-L-Abraham-Matsa-Notarial-Sale"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "Ραχήλ χήρα Χαΐμ Μάτσα",
+    "researchAssessment": {
+      "delay": [
+        "הצהרה20.11.1956, כ־11 שנים ושבעה חודשים אחרי מות יעקב המדווח ב־15.4.1945.",
+        "Declaration20 Nov1956, about11 years7 months after Jacob's reported death15 Apr1945."
+      ],
+      "evidence": [
+        "המדווח הוא קנטוס, לא אברהם. רחל בישראל ואנטה ואפטיכיה באלבניה מתועדות במפורש; זהו חיזוק משמעותי לעדות המשפחתית. גיל28 ב־1943 מצביע בקירוב על1914–15 מול גיל32 ב־1945 (1912–13) וגיל34 ב־1943 לפי תצהיר1949 (1908–09). לא להכריע. תאריך המוות נשען על החלטה863/1946, לא ראיה נפרדת; אין ראיה לנוכחות אברהם ב1956.",
+        "Declarant is Kantos, not Abraham. Rachel in Israel and Annetta/Eftychia in Albania are explicitly recorded, strongly corroborating family testimony. Age28 in1943 implies c1914–15 versus32 in1945 (1912–13) and34 in1943 per1949 declaration (1908–09). Unresolved. Death date derives from decision863/1946; no proof of Abraham's presence in1956."
+      ]
+    }
+  },
+  {
+    "id": "MN-Jakoel-Albania-Maca-Sisters",
+    "title": [
+      "אלבניה · כרוניקת משפחות יהודיות: אנטה ואפטיכיה מצא",
+      "Albania · Jewish family chronicle: Aneta and Eftihia Maca"
+    ],
+    "type": "L",
+    "kind": "secondary",
+    "event": null,
+    "written": "2023-09-17",
+    "people": [
+      {
+        "person": "anetta-haim-matsa",
+        "role": "n",
+        "probable": false
+      },
+      {
+        "person": "eftychia-haim-matsa",
+        "role": "n",
+        "probable": false
+      },
+      {
+        "person": "haim-batino",
+        "role": "n",
+        "probable": false
+      },
+      {
+        "person": "elias-vitouli",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "eftychia-haim-matsa",
+          "haim-batino"
+        ],
+        "children": [],
+        "probable": false
+      },
+      {
+        "pair": [
+          "anetta-haim-matsa",
+          "elias-vitouli"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina",
+      "Albania"
+    ],
+    "source": "Josef Jakoel, Izraelitët në Shqipëri, ch.I; Memorie 17 Sep2023 republishes VOAL’s version of the same work",
+    "text": [
+      "אנטה מצא מיואנינה נישאה לאליה ויטולי יליד ג'ירוקסטרה1885; אפטיכיה מצא מיואנינה נישאה לחיים בטינו, בן יעקב ושרה/סרינה. לפי המחקר אפטיכיה נפטרה1980. לא תעודות נישואין או פטירה.",
+      "Aneta Maca from Ioannina married Ilia Vituli born Gjirokastra1885; Eftihia Maca from Ioannina married Haim Batino, son of Jakov and Sara/Sarina. Eftihia reportedly died1980. Not marriage/death certificates."
+    ],
+    "notes": [
+      "התאמת שמות בני הזוג, יואנינה ואלבניה מחזקת את מסמכי הירושה. Memorie העתיקה את פרסום VOAL; שתיהן אותה כרוניקה, לא ראיות עצמאיות. תאריכי הנישואין והפטירה דורשים מקור רשמי. קישור בלבד.",
+      "Matching spouses, Ioannina and Albania corroborate inheritance records. Memorie republishes VOAL, same chronicle rather than independent evidence. Marriage/death dates require original records. Link only."
+    ],
+    "links": {
+      "Josef Jakoel / VOAL": "https://www.voal.ch/libri-izraelitet-ne-shqiperi-nga-shekulli-xix-deri-ne-prag-te-luftes-se-dyte-boterore-nga-josef-jakoel/multimedia/dossier/",
+      "Memorie reprint of VOAL (Albanian)": "https://memorie.al/eshte-veshtire-te-kujtohen-festat-fetare-martesat-apo-varrimet-e-izraeliteve-te-vlores-pa-imazhin-e-figures-te-perunjur-te-jehuda-saretes-dhe-saga-e-familjeve-hebreje-ne-shqip/"
+    },
+    "related": [
+      "MN-1947-L-Jacob-Kinship154",
+      "MN-1956-L-Jacob-Matsa-Inheritance",
+      "MN-1949-MATSA-FAMILY-MIGRATION-TESTIMONY",
+      "MN-1943-44-R-Eftychia-Batino-Rescue",
+      "MN-1930s-P-Eftychia-Batino-Zog",
+      "MN-2016-L-Batino-Vituli-Albania"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "Aneta Maca; Eftihia Maca",
+    "researchAssessment": {
+      "delay": [
+        "כרוניקה מאוחרת; זמן אירוע לא ידוע, לא דיווח בן הזמן.",
+        "Retrospective chronicle; event dates not specified."
+      ],
+      "evidence": [
+        "התאמת שמות בני הזוג, יואנינה ואלבניה מחזקת את מסמכי הירושה. Memorie העתיקה את פרסום VOAL; שתיהן אותה כרוניקה, לא ראיות עצמאיות. תאריכי הנישואין והפטירה דורשים מקור רשמי. קישור בלבד.",
+        "Matching spouses, Ioannina and Albania corroborate inheritance records. Memorie republishes VOAL, same chronicle rather than independent evidence. Marriage/death dates require original records. Link only."
+      ]
+    }
+  },
+  {
+    "id": "MN-1949-MATSA-FAMILY-MIGRATION-TESTIMONY",
+    "title": [
+      "אברהם וסופי מצא — עלייה1949 ועדות על אחיות באלבניה",
+      "Abraham and Sofi Matsa —1949 migration and testimony on sisters in Albania"
+    ],
+    "type": "L",
+    "kind": "testimony",
+    "event": "1949",
+    "written": "2026-12-28",
+    "people": [
+      {
+        "person": "avraham",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "sofi",
+        "role": "v",
+        "probable": false
+      },
+      {
+        "person": "anetta-haim-matsa",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "eftychia-haim-matsa",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "rachel",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "relations": [],
+    "families": [
+      "Matsa",
+      "Negrin"
+    ],
+    "places": [
+      "Greece",
+      "Israel",
+      "Albania"
+    ],
+    "source": "Family testimony confirmed for publication 28 Dec2026",
+    "text": [
+      "לפי עדות משפחתית, אברהם וסופי עלו לישראל בשנת1949. רחל, אמו של אברהם, עלתה עמו ונפטרה בישראל. שתי אחיות אברהם מצאו מקלט באלבניה, נישאו והתגוררו בה עד פטירתן.",
+      "Family testimony states Abraham and Sofi immigrated to Israel in1949. Rachel, Abraham's mother, immigrated with him and died in Israel. Abraham's two sisters fled to Albania, married and lived there until their deaths."
+    ],
+    "notes": [
+      "עדות משפחתית מאושרת לפרסום: אברהם וסופי עלו לישראל ב־1949, חודש לא ידוע; רחל אם אברהם עלתה עמו ונפטרה בישראל. שתי אחיות אברהם נמלטו לאלבניה, נישאו ונפטרו שם. מסמך הירושה1956 מתעד את רחל בישראל ושתי אחיות באלבניה. חוזה15.11.1949 מציין התייצבות אברהם ביואנינה; אין רשומת הגעה, אין לקבע יום או חודש. זיהוי שמות האחיות סביר מאוד אך מותנה.",
+      "Approved family recollection: Abraham and Sofi immigrated to Israel in1949, unknown month; his mother Rachel accompanied him and died in Israel. Two sisters fled to Albania, married and died there. 1956 inheritance records Rachel in Israel and two sisters in Albania. 15 Nov1949 deed records Abraham's presence in Ioannina; no arrival record, no exact day/month. Identification of the sisters by name remains very strong but provisional."
+    ],
+    "links": {
+      "JCT kinship154": "https://repository.jct.gr/en/items/7f105bca-87dd-4f3b-80e6-aad08230d767",
+      "JCT 1956 inheritance": "https://repository.jct.gr/en/items/434daaf9-15b1-4331-a71b-f61e27a0e655"
+    },
+    "related": [
+      "MN-1949-L-Moses-Haim-Matsa-Inheritance",
+      "MN-1949-L-Jacob-Haim-Matsa-Inheritance",
+      "MN-1947-L-Jacob-Kinship154",
+      "MN-1956-L-Jacob-Matsa-Inheritance",
+      "MN-Jakoel-Albania-Maca-Sisters",
+      "MN-1943-44-R-Eftychia-Batino-Rescue",
+      "MN-1930s-P-Eftychia-Batino-Zog",
+      "MN-2016-L-Batino-Vituli-Albania",
+      "MN-1949-L-Abraham-Matsa-Notarial-Sale"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": null,
+    "researchAssessment": {
+      "delay": [
+        "עדות משפחתית כ־77 שנים לאחר העלייה; חודש ויום לא נמסרו.",
+        "Family recollection c77 years after migration; exact month/day not given."
+      ],
+      "evidence": [
+        "עדות משפחתית מאושרת לפרסום: אברהם וסופי עלו לישראל ב־1949, חודש לא ידוע; רחל אם אברהם עלתה עמו ונפטרה בישראל. שתי אחיות אברהם נמלטו לאלבניה, נישאו ונפטרו שם. מסמך הירושה1956 מתעד את רחל בישראל ושתי אחיות באלבניה. חוזה15.11.1949 מציין התייצבות אברהם ביואנינה; אין רשומת הגעה, אין לקבע יום או חודש. זיהוי שמות האחיות סביר מאוד אך מותנה.",
+        "Approved family recollection: Abraham and Sofi immigrated to Israel in1949, unknown month; his mother Rachel accompanied him and died in Israel. Two sisters fled to Albania, married and died there. 1956 inheritance records Rachel in Israel and two sisters in Albania. 15 Nov1949 deed records Abraham's presence in Ioannina; no arrival record, no exact day/month. Identification of the sisters by name remains very strong but provisional."
+      ]
+    }
+  },
+  {
+    "id": "MN-1943-44-R-Eftychia-Batino-Rescue",
+    "title": [
+      "אלבניה · הצלת חיים ואפטיכיה בטינו בשואה, 1943–44",
+      "Albania · Rescue of Haim and Eftychia Batino,1943–44"
+    ],
+    "type": "R",
+    "kind": "testimony",
+    "event": "1943-09",
+    "written": "1992-06-03",
+    "people": [
+      {
+        "person": "eftychia-haim-matsa",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "haim-batino",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "eftychia-haim-matsa",
+          "haim-batino"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Durrës",
+      "Tirana",
+      "Krujë"
+    ],
+    "source": "Yad Vashem Righteous Among the Nations, file5323, M.31.2/5323/3, item4021515 (Meçe); institutional narrative and recognition3 Jun1992; read visually28 Dec2026",
+    "text": [
+      "יד ושם מתעד את הצלת חיים בטינו ואשתו אפטיקיה ומשפחתם באלבניה בשואה. משפחות מקומיות נתנו להם מחסה; סיפור ההצלה מתועד בתיק חסידי אומות העולם 5323. הכרה ב־1992. שמות הילדים אינם מוצגים.",
+      "Yad Vashem documents rescue of Haim Batino, wife Eftiqia and their family in Albania during the Holocaust. Local families sheltered them; the account is recorded in Righteous Among the Nations file5323. Recognition in1992. Children's names omitted."
+    ],
+    "notes": [
+      "רשומה מוסדית מאוחרת; תיק ההכרה המקורי טרם נקרא. שני שמות בני הזוג ואלבניה תואמים את יאקואל ותעודת הירושה1956; שם נעורים לא מופיע ביד ושם. זיהוי עם אחות אברהם חזק מאוד, לא ודאי. עדות משפחת המצילים עשויה להישען על אותה שרשרת. תאריך ההכרה 3.6.1992 לעומת21.7.1992 לפי תצוגת Besa דורש בירור. קישור בלבד, ללא שמות ילדים.",
+      "Institutional retrospective narrative; original recognition file unread. Spouses and Albania match Jakoel and1956 inheritance; maiden name not recorded by YV. Identification with Abraham's sister is very strong, not certain. Rescuer-family testimony may share provenance. Recognition date3 Jun versus21 Jul1992 unresolved. Link only, no children's names."
+    ],
+    "links": {
+      "Yad Vashem Righteous record": "https://collections.yadvashem.org/en/righteous/4021515",
+      "Besa rescuer family testimony": "https://wwv.yadvashem.org/YV/en/exhibitions/besa/kadiu.asp"
+    },
+    "related": [
+      "MN-Jakoel-Albania-Maca-Sisters",
+      "MN-1956-L-Jacob-Matsa-Inheritance",
+      "MN-1947-L-Jacob-Kinship154",
+      "MN-1930s-P-Eftychia-Batino-Zog",
+      "MN-2016-L-Batino-Vituli-Albania",
+      "MN-1949-MATSA-FAMILY-MIGRATION-TESTIMONY"
+    ],
+    "transcript": "Haim Batino ... with his wife, Eftiqia",
+    "researchAssessment": {
+      "delay": [
+        "הכרה1992, כ־48 שנים לאחר השחרור. הסיפור מבוסס על עדויות מאוחרות; אין תאריכי עדות מקוריים שנקראו.",
+        "Recognition1992, c48 years after liberation. Retrospective testimony; underlying witness dates not read."
+      ],
+      "evidence": [
+        "רשומה מוסדית מאוחרת; תיק ההכרה המקורי טרם נקרא. שני שמות בני הזוג ואלבניה תואמים את יאקואל ותעודת הירושה1956; שם נעורים לא מופיע ביד ושם. זיהוי עם אחות אברהם חזק מאוד, לא ודאי. עדות משפחת המצילים עשויה להישען על אותה שרשרת. תאריך ההכרה 3.6.1992 לעומת21.7.1992 לפי תצוגת Besa דורש בירור. קישור בלבד, ללא שמות ילדים.",
+        "Institutional retrospective narrative; original recognition file unread. Spouses and Albania match Jakoel and1956 inheritance; maiden name not recorded by YV. Identification with Abraham's sister is very strong, not certain. Rescuer-family testimony may share provenance. Recognition date3 Jun versus21 Jul1992 unresolved. Link only, no children's names."
+      ]
+    },
+    "scan": null,
+    "signatures": null
+  },
+  {
+    "id": "MN-1930s-P-Eftychia-Batino-Zog",
+    "title": [
+      "אלבניה · צילום חיים ואפטיכיה בטינו במפגש אצל המלך זוג, לפני 1939 (זיהוי מאוחר)",
+      "Albania · Photograph identified as Haim and Eftychia Batino at King Zog reception, pre1939"
+    ],
+    "type": "L",
+    "kind": "secondary",
+    "event": null,
+    "written": "2015-01-19",
+    "people": [
+      {
+        "person": "eftychia-haim-matsa",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "haim-batino",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "eftychia-haim-matsa",
+          "haim-batino"
+        ],
+        "children": [],
+        "probable": false
+      }
+    ],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Albania"
+    ],
+    "source": "Shpend Sollaku-Noé, interview with Dr Zino Matathia, 19 Jan2015, photo4/6, publication caption; photograph visually viewed28 Dec2026",
+    "text": [
+      "בתצלום היסטורי שפורסם בכתבת2015 זוהו לפי כיתוב חיים בטינו ואשתו אפטיקי, שלישי ורביעית מימין, במפגש אצל המלך זוג. אין תאריך מצולם או שם נעורים; תיארוך קודם לאפריל1939 סביר אם הכיתוב נכון.",
+      "Historical group photograph published2015 identifies Haim Batino and wife Eftiqi, third/fourth from right, at reception with King Zog. No date visible or maiden name; pre-Apr1939 plausible if caption correct."
+    ],
+    "notes": [
+      "זיהוי מאוחר לפי כיתוב התצלום; אינו מקור לתאריך מדויק או לקשר יוחסין. תומך במגורים ובחיי הזוג באלבניה. התצלום מוגן, מוצג קישור בלבד.",
+      "Retrospective caption identification; not proof of exact date or genealogy. Supports couple's life in Albania. Photograph protected; link only."
+    ],
+    "links": {
+      "Photograph caption (link only)": "https://www.radiandradi.com/%E2%80%A8shqiptaret-hebrenj-midis-nderimit-dhe-zhveshjes-se-dhunshme-nga-shpend-sollaku-noe/#attachment_12763"
+    },
+    "related": [
+      "MN-1943-44-R-Eftychia-Batino-Rescue",
+      "MN-Jakoel-Albania-Maca-Sisters",
+      "MN-1956-L-Jacob-Matsa-Inheritance",
+      "MN-2016-L-Batino-Vituli-Albania"
+    ],
+    "transcript": "Haim Batino, Eftiqi Batino (e shoqja)",
+    "researchAssessment": {
+      "delay": [
+        "צילום ללא תאריך, כיתוב פורסם2015 עשרות שנים לאחר האירוע.",
+        "Photograph undated; caption published2015 decades later."
+      ],
+      "evidence": [
+        "זיהוי מאוחר לפי כיתוב התצלום; אינו מקור לתאריך מדויק או לקשר יוחסין. תומך במגורים ובחיי הזוג באלבניה. התצלום מוגן, מוצג קישור בלבד.",
+        "Retrospective caption identification; not proof of exact date or genealogy. Supports couple's life in Albania. Photograph protected; link only."
+      ]
+    },
+    "scan": null,
+    "signatures": null
+  },
+  {
+    "id": "MN-2016-L-Batino-Vituli-Albania",
+    "title": [
+      "אלבניה · ראיון היסטורי על משפחות ויטולי ובטינו לאחר המלחמה",
+      "Albania · Historical interview on Vituli and Batino families after WWII"
+    ],
+    "type": "L",
+    "kind": "secondary",
+    "event": null,
+    "written": "2016-10-31",
+    "people": [
+      {
+        "person": "eftychia-haim-matsa",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "haim-batino",
+        "role": "n",
+        "probable": false
+      },
+      {
+        "person": "elias-vitouli",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "anetta-haim-matsa",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "relations": [],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Gjirokastër",
+      "Albania",
+      "Ioannina"
+    ],
+    "source": "Altin Raxhimi, Reporter.al,31 Oct2016, interview with descendants of Romaniote families",
+    "text": [
+      "כתבה על יהודי יואנינה באלבניה מתארת שבני משפחת ויטולי חיו בג'ירוקסטרה, ושחיים בטינו נאסר לאחר המלחמה ורכושו הוחרם. אחיו מרקו, אזרח יוון, גורש בפברואר1946; אין להסיק גורל זהה של האחיות. הכתבה מתארת את בקשות העלייה של הקהילה שנדחו בתקופת אנבר הוג'ה ואת ההגירה לאחר1990.",
+      "Historical article on Ioannina Jews in Albania describes Vituli family in Gjirokastër and Haim Batino's postwar imprisonment/property confiscation. His Greek-citizen brother Marko was expelled Feb1946; do not infer same fate for sisters. It describes emigration refusals under Enver Hoxha and migration after1990."
+    ],
+    "notes": [
+      "ראיון מאוחר, אינו תיק מאסר או החרמה. מתיישב עם הסיפור המשפחתי על השהות באלבניה; אינו קובע הורות, יום פטירה או מועד הגירת האחיות. קישור בלבד, פרטי הצאצאים אינם מוצגים.",
+      "Later interview, not an original detention/confiscation file. Consistent with family recollection of residence in Albania, but does not determine parentage, death or migration date. Link only, descendant information excluded."
+    ],
+    "links": {
+      "Reporter.al": "https://www.reporter.al/2016/10/31/si-erdhen-u-bene-shqiptare-e-pastaj-iken-hebrenjte-e-janines/",
+      "AIDSSH archive": "https://mediateka.aidssh.al/en"
+    },
+    "related": [
+      "MN-1943-44-R-Eftychia-Batino-Rescue",
+      "MN-1930s-P-Eftychia-Batino-Zog",
+      "MN-Jakoel-Albania-Maca-Sisters",
+      "MN-1956-L-Jacob-Matsa-Inheritance",
+      "MN-1949-MATSA-FAMILY-MIGRATION-TESTIMONY"
+    ],
+    "transcript": "I madhi, Haimi, u burgos",
+    "researchAssessment": {
+      "delay": [
+        "ראיון2016, עשרות שנים לאחר מאורעות1946; מרואיינים בעיקר בני משפחה.",
+        "Interview2016, decades after1946 events; family interviewees."
+      ],
+      "evidence": [
+        "ראיון מאוחר, אינו תיק מאסר או החרמה. מתיישב עם הסיפור המשפחתי על השהות באלבניה; אינו קובע הורות, יום פטירה או מועד הגירת האחיות. קישור בלבד, פרטי הצאצאים אינם מוצגים.",
+        "Later interview, not an original detention/confiscation file. Consistent with family recollection of residence in Albania, but does not determine parentage, death or migration date. Link only, descendant information excluded."
+      ]
+    },
+    "scan": null,
+    "signatures": null
+  },
+  {
+    "id": "MN-1949-L-Abraham-Matsa-Notarial-Sale",
+    "title": [
+      "יואנינה · חוזה מכירת נכס אברהם בן חיים מצא, 15.11.1949",
+      "Ioannina · Abraham Haim Matsa property sale deed,15 Nov1949"
+    ],
+    "type": "L",
+    "kind": "primary",
+    "event": "1949-11-15",
+    "written": "1949-11-15",
+    "people": [
+      {
+        "person": "avraham",
+        "role": "a",
+        "probable": true
+      },
+      {
+        "person": "jacob-haim-matsa-1949",
+        "role": "n",
+        "probable": false
+      }
+    ],
+    "relations": [],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "JCT03/1/00/1011 0447075 pp542–547, specifically544–546; certified notarial copy15 Nov1949; duplicate JCT03/1/00/0269 0117714 pp685–688; number1137 in scan, catalogue1127; visually examined by two readers",
+    "text": [
+      "החוזה הנוטריוני מעיד שהתייצבו בפני הנוטריון והעדים אברהם בן חיים מצא, סוחר ותושב יואנינה, וקונה הנכס. אברהם זוהה בתעודת זהות שהונפקה ב־1949. מכר שישית מנכס שקיבל בירושה מאחיו יעקב חיים מצא. בעמ׳546 מופיע אישור קריאה בפני המשתתפים וחתימה, והעותק מאומת בידי הנוטריון. מס׳1137 ברישום עצמו, בקטלוג1127. לא מדובר בחתימת אברהם המקורית.",
+      "Notarial deed reports that Abraham Haim Matsa, merchant and resident of Ioannina, and the buyer appeared before the notary/witnesses. Abraham was identified by an identification document issued1949. He sold one-sixth of inherited property from his brother Jacob Haim Matsa. P546 records reading before parties and signing, certified copy by notary. No.1137 in scan versus1127 catalogue. Not Abraham's original autograph."
+    ],
+    "notes": [
+      "חוזה נוטריוני והצהרת הירושה מ־16.11.1949 מדווחים על אברהם בן חיים ביואנינה. החוזה מתעד התייצבות ב־15.11, כך שעלייה לאחר אמצע נובמבר אפשרית (לא שולל נסיעה חזרה), בלי תאריך הגעה מוכח. שני עותקים של אותו חוזה אינם ראיות עצמאיות. בעמ׳545 תאריך המוות המדווח של יעקב15.4.1945; הפניה לשטר37773 מ־3.8.1937 בארכיון ליאסקוס, שטר טרם נקרא. הזיקה לאברהם של המשפחה חזקה מאוד, אך אינה ודאות.",
+      "Notarial deed and declaration16 Nov1949 place Abraham Haim in Ioannina. Deed records personal appearance15 Nov; immigration after mid-Nov is plausible but return travel cannot be excluded; no confirmed arrival date. Two copies are the same deed. P545 repeats Jacob's reported death15 Apr1945 and identifies deed37773 of3 Aug1937, Liaskos collection; earlier deed unread. Linkage to this family is very strong, not absolute."
+    ],
+    "links": {
+      "JCT certified copy pp544–546": "https://repository.jct.gr/en/items/b14a9a89-305f-45fd-8360-5198dd430648",
+      "JCT second copy pp685–688": "https://repository.jct.gr/en/items/b324caf8-49da-4b54-a10a-f0374a90bbb5",
+      "GAK notary Liaskos collection 1914–1943": "https://greekarchivesinventory.gak.gr/index.php/u-8607"
+    },
+    "related": [
+      "MN-1949-L-Jacob-Haim-Matsa-Inheritance",
+      "MN-1949-L-Moses-Haim-Matsa-Inheritance",
+      "MN-1947-L-Jacob-Kinship154",
+      "MN-1956-L-Jacob-Matsa-Inheritance",
+      "MN-1949-MATSA-FAMILY-MIGRATION-TESTIMONY"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "ἐνεφανίσθησαν ... Ἀβραάμ Χαΐμ Μάτσας, ἔμπορος, κάτοικος Ἰωαννίνων",
+    "researchAssessment": {
+      "delay": [
+        "החוזה מ־15.11.1949 מתעד התייצבות באותו יום; עותק מאומת, תאריך ההעתקה לא אומת.",
+        "Deed15 Nov1949 records appearance that day; certified copy, copy date not verified."
+      ],
+      "evidence": [
+        "חוזה נוטריוני והצהרת הירושה מ־16.11.1949 מדווחים על אברהם בן חיים ביואנינה. החוזה מתעד התייצבות ב־15.11, כך שעלייה לאחר אמצע נובמבר אפשרית (לא שולל נסיעה חזרה), בלי תאריך הגעה מוכח. שני עותקים של אותו חוזה אינם ראיות עצמאיות. בעמ׳545 תאריך המוות המדווח של יעקב15.4.1945; הפניה לשטר37773 מ־3.8.1937 בארכיון ליאסקוס, שטר טרם נקרא. הזיקה לאברהם של המשפחה חזקה מאוד, אך אינה ודאות.",
+        "Notarial deed and declaration16 Nov1949 place Abraham Haim in Ioannina. Deed records personal appearance15 Nov; immigration after mid-Nov is plausible but return travel cannot be excluded; no confirmed arrival date. Two copies are the same deed. P545 repeats Jacob's reported death15 Apr1945 and identifies deed37773 of3 Aug1937, Liaskos collection; earlier deed unread. Linkage to this family is very strong, not absolute."
       ]
     }
   }
