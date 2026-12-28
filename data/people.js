@@ -214,5 +214,69 @@ const PEOPLE = {
     ],
     "aliases": "Diamandula Diamantoula Διαμάντη Διαμαντούλα",
     "geni": null
+  },
+  "moses-haim-matsa-1949": {
+    "name": [
+      "משה בן חיים מצא (מועמד לאח אברהם)",
+      "Moses Haim Matzas (possible brother of Avraham)"
+    ],
+    "aliases": "Μωϋσής Χαΐμ Μάτσας",
+    "geni": null
+  },
+  "anetta-haim-matsa": {
+    "name": [
+      "אנטה ויטול לבית מצא (מועמדת לאחות אברהם)",
+      "Annetta Vitoul née Matsa (possible sister of Avraham)"
+    ],
+    "aliases": "Αννέτα Βιτούλ Χαΐμ Μάτσα Anneta",
+    "geni": null
+  },
+  "eftychia-haim-matsa": {
+    "name": [
+      "אפטיכיה בטינו לבית מצא (מועמדת לאחות אברהם)",
+      "Eftychia Battinou née Matsa (possible sister of Avraham)"
+    ],
+    "aliases": "Ευτυχία Μπαττινού Χαΐμ Μάτσα Eftichia",
+    "geni": null
+  },
+  "jacob-haim-matsa-1949": {
+    "name": [
+      "יעקב בן חיים מצא (מועמד לאח אברהם)",
+      "Jacob Haim Matzas (possible brother of Avraham)"
+    ],
+    "aliases": "Ιακώβ Χαΐμ Μάτσας",
+    "geni": null
+  },
+  "haim-batino": {
+    "name": [
+      "חיים בטינו",
+      "Haim Batino"
+    ],
+    "aliases": "Χαΐμ Μπαττινού Batino Battino Batinos",
+    "geni": null
+  },
+  "elias-vitouli": {
+    "name": [
+      "אליה ויטולי",
+      "Elias Vitouli"
+    ],
+    "aliases": "Ηλίας Βιτούλ/Βιτάλ Ilia Elia Vituli Vitoul",
+    "geni": null
+  },
+  "stamoula-vitouli-matsa": {
+    "name": [
+      "סטמולה מצא לבית ויטולי",
+      "Stamoula Matsa née Vitouli"
+    ],
+    "aliases": "Σταμούλα Vitouli daughter of Isaac",
+    "geni": null
+  },
+  "rachel-jacob-matsa-child": {
+    "name": [
+      "רחל מצא, בת יעקב",
+      "Rachel Matsa, daughter of Jacob"
+    ],
+    "aliases": "Ραχήλ daughter of Jacob Haim Matsa",
+    "geni": null
   }
 };
