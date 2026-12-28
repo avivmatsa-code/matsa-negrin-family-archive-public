@@ -14,6 +14,16 @@ const RECORDS = [
         "person": "avraham",
         "role": "n",
         "probable": false
+      },
+      {
+        "person": "haim",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "rachel",
+        "role": "m",
+        "probable": false
       }
     ],
     "families": [
@@ -24,21 +34,34 @@ const RECORDS = [
       "Israel"
     ],
     "scan": null,
-    "source": "Family testimony",
+    "source": "Family testimony, confirmed 28 Dec 2026",
     "text": [
-      "אברהם מצא הוא דמות מפתח במחקר המשפחה. לפי עדות משפחתית נולד ביואנינה.",
-      "Avraham Matsa is a central figure in the family research. Family testimony identifies Ioannina as his birthplace."
+      "אברהם מצא הוא דמות מפתח במחקר המשפחה. לפי עדות משפחתית נולד ביואנינה. הוריו חיים ורחל מצא. לפי עדות המשפחה, רחל עלתה עם אברהם לישראל ונפטרה בישראל.",
+      "Avraham Matsa is a central figure in the family research. Family testimony identifies Ioannina as his birthplace. His parents were Haim and Rachel Matsa. Family testimony states Rachel emigrated with Abraham to Israel and died there."
     ],
     "notes": [
-      "תעודת לידה אישית טרם אומתה. פרטים מעץ משפחה פרטי אינם מוצגים במהדורה הציבורית.",
-      "Personal birth record not yet verified. Private family-tree details are excluded from this public edition."
+      "זהות ההורים אושרה במפורש בעדות משפחתית ב־28.12.2026. מסמך הירושה מ־1956 מציין את רחל אלמנת חיים בישראל ומחזק את העדות; אין בו תאריך עלייה או ראיה לנסיעה משותפת. תעודת לידה או פטירה של רחל טרם אותרה.",
+      "The parents' identities were explicitly confirmed by family testimony on 28 Dec 2026. The 1956 inheritance record identifies Rachel, widow of Haim, in Israel and corroborates the account; it does not establish immigration date or shared travel. Rachel's birth/death records have not yet been located."
     ],
-    "links": {},
+    "links": {
+      "JCT – inheritance, 1956": "https://repository.jct.gr/en/items/434daaf9-15b1-4331-a71b-f61e27a0e655"
+    },
     "signatures": null,
     "related": [
       "MN-IOANNINA-ARCHIVE"
     ],
-    "relations": [],
+    "relations": [
+      {
+        "pair": [
+          "haim",
+          "rachel"
+        ],
+        "children": [
+          "avraham"
+        ],
+        "probable": false
+      }
+    ],
     "milestones": [],
     "researchAssessment": {
       "delay": [
@@ -46,8 +69,8 @@ const RECORDS = [
         "Original reporting date unknown."
       ],
       "evidence": [
-        "תעודת לידה אישית טרם אומתה. פרטים מעץ משפחה פרטי אינם מוצגים במהדורה הציבורית.",
-        "Personal birth record not yet verified. Private family-tree details are excluded from this public edition."
+        "זהות ההורים אושרה במפורש בעדות משפחתית ב־28.12.2026. מסמך הירושה מ־1956 מציין את רחל אלמנת חיים בישראל ומחזק את העדות; אין בו תאריך עלייה או ראיה לנסיעה משותפת. תעודת לידה או פטירה של רחל טרם אותרה.",
+        "The parents' identities were explicitly confirmed by family testimony on 28 Dec 2026. The 1956 inheritance record identifies Rachel, widow of Haim, in Israel and corroborates the account; it does not establish immigration date or shared travel. Rachel's birth/death records have not yet been located."
       ]
     }
   },
@@ -66,6 +89,16 @@ const RECORDS = [
         "person": "sofi",
         "role": "n",
         "probable": false
+      },
+      {
+        "person": "michael",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "diamandula",
+        "role": "m",
+        "probable": false
       }
     ],
     "families": [
@@ -78,21 +111,32 @@ const RECORDS = [
       "Israel"
     ],
     "scan": null,
-    "source": "Family testimony",
+    "source": "Family testimony, confirmed 28 Dec 2026",
     "text": [
-      "סופי מצא לבית נגרין היא דמות מפתח במחקר המשפחה; נולדה בטריקלה לפי עדות המשפחה. עדות זו מעידה גם על אח שהיה במחתרת היוונית.",
-      "Sofi Matsa née Negrin is a central figure in this research. Family testimony identifies Trikala as her birthplace and reports that her brother served in the Greek Resistance."
+      "סופי מצא לבית נגרין היא דמות מפתח במחקר המשפחה; נולדה בטריקלה לפי עדות המשפחה. עדות זו מעידה גם על אח שהיה במחתרת היוונית. הוריה מיכאל נגרין ודיאמנדי נגרין. שם נעוריה של דיאמנדי, עזרא, הוא השערה סבירה לפי העץ והזיכרון המשפחתי.",
+      "Sofi Matsa née Negrin is a central figure in this research. Family testimony identifies Trikala as her birthplace and reports that her brother served in the Greek Resistance. Her parents were Michael Negrin and Diamandi Negrin. Diamandi's maiden name, Ezra, is plausible from the tree and family recollection but not yet verified."
     ],
     "notes": [
-      "תעודת לידה טרם אותרה. העדות המשפחתית על פעילות אחד מאחיה במחתרת אינה מגובה לפי שעה בתעודה אישית. פרטים מעץ פרטי אינם מוצגים כאן. לפי זיכרון המשפחה, שנת הלידה הסבירה יותר היא 1921, לעומת 1926 ברישום מאוחר. אין עדיין מסמך לידה יווני המכריע.\n\n28.12.2026 — תעודת פטירה ישראלית שהונפקה חמישה ימים לאחר הפטירה ב־2022 מציינת שנת לידה 1921; בעץ מופיעה 1926. המקור הרשמי חזק לגבי הפטירה אך אינו תעודת לידה. מסורת המשפחה מעדיפה 1921; אין הכרעה עד מרשם יווני. התעודה נשמרת פרטית.",
-      "Birth act not yet located. The family report of a brother’s resistance activity is not yet supported by a personal record. Private tree details are excluded. Family recollection favors 1921 over 1926 in later records. A Greek birth act has not yet resolved the discrepancy.\n\n28 Dec 2026 — An Israeli death certificate issued five days after death in 2022 lists birth year 1921, versus 1926 in the tree. Strong for death, not a birth act. Family recollection favors 1921; Greek civil evidence needed. The certificate remains private."
+      "תעודת לידה טרם אותרה. העדות המשפחתית על פעילות אחד מאחיה במחתרת אינה מגובה לפי שעה בתעודה אישית. פרטים מעץ פרטי אינם מוצגים כאן. לפי זיכרון המשפחה, שנת הלידה הסבירה יותר היא 1921, לעומת 1926 ברישום מאוחר. אין עדיין מסמך לידה יווני המכריע.\n\n28.12.2026 — תעודת פטירה ישראלית שהונפקה חמישה ימים לאחר הפטירה ב־2022 מציינת שנת לידה 1921; בעץ מופיעה 1926. המקור הרשמי חזק לגבי הפטירה אך אינו תעודת לידה. מסורת המשפחה מעדיפה 1921; אין הכרעה עד מרשם יווני. התעודה נשמרת פרטית.\n\nזהות ההורים אושרה ב־28.12.2026 בעדות משפחתית; שמותיהם הפרטיים מופיעים גם בתעודת הפטירה (מיכאל ודיאמונד). אין בכך הוכחה לשם הנעורים עזרא. נדרשת תעודת לידה או נישואין.",
+      "Birth act not yet located. The family report of a brother’s resistance activity is not yet supported by a personal record. Private tree details are excluded. Family recollection favors 1921 over 1926 in later records. A Greek birth act has not yet resolved the discrepancy.\n\n28 Dec 2026 — An Israeli death certificate issued five days after death in 2022 lists birth year 1921, versus 1926 in the tree. Strong for death, not a birth act. Family recollection favors 1921; Greek civil evidence needed. The certificate remains private.\n\nThe parents' identities were confirmed by family testimony on 28 Dec 2026; their given names also appear on the death certificate (Michael and Diamond). This does not establish the maiden name Ezra. A birth or marriage act is needed."
     ],
     "links": {},
     "signatures": null,
     "related": [
       "MN-TRIKALA-ARCHIVE"
     ],
-    "relations": [],
+    "relations": [
+      {
+        "pair": [
+          "michael",
+          "diamandula"
+        ],
+        "children": [
+          "sofi"
+        ],
+        "probable": false
+      }
+    ],
     "milestones": [],
     "researchAssessment": {
       "delay": [
@@ -100,8 +144,8 @@ const RECORDS = [
         "Retrospective family account; original registration date unknown."
       ],
       "evidence": [
-        "1921 היא השערה סבירה בלבד, ללא תעודת לידה.",
-        "1921 is probable, not established without a birth act."
+        "1921 היא השערה סבירה בלבד, ללא תעודת לידה. זהות ההורים מאושרת בעדות המשפחה ומחוזקת בתעודת הפטירה; שם הנעורים עזרא טרם אומת.",
+        "1921 is probable, not established without a birth act. Parents confirmed by family testimony and supported by the death certificate; maiden name Ezra remains unverified."
       ]
     }
   },
