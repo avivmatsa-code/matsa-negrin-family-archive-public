@@ -110,7 +110,13 @@ function relationDossier(k){
  return '<div class="dossier"><h2>'+t('קשרים משפחתיים|Family relationships')+'</h2><div class="dossier-grid">'+groupSpecs.map(renderGroup).join('')+'</div></div>';
 }
 function registerTranslation(r){
- const raw=String(t(r.text)??'');
+ let raw=String(t(r.text)??'');
+ // Display-only whitespace for the already-public Athens household entry.
+ if(r.id==='MN-1945-R-Athens-Tovil-Household21'){
+  const markers=[["שמואל טוביל יליד","רעייתו אפתימיה","עמודת אב/בעל","הילדים המתועדים","חיים1910","ואברהם1916","פרטי ילדים נוספים"],["Samuel Tovil born","Wife Euthymia","Historical children identified:","Haim1910","and Abraham1916","Additional children omitted"]];
+  for(const part of [...markers[0],...markers[1]]){const token=' '+part;if(raw.split(token).length===2)raw=raw.replace(token,'\n'+part);}
+ }
+
  // Paragraph boundaries must come from the supplied translation: no invented
  // separators, summaries, or changes to names and family associations.
  return raw.split(/\r?\n(?:[ \t]*\r?\n)+/).map(paragraph=>'<p>'+esc(paragraph)+'</p>').join('');
