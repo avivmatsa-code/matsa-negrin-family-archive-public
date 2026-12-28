@@ -108,13 +108,13 @@ const RECORDS = [
   {
     "id": "MN-COUPLE-FAMILY",
     "title": [
-      "הזוג סופי ואברהם מצא — קשר משפחתי",
-      "Sofi and Avraham Matsa — family relationship"
+      "נישואי אברהם (אלברט) מצא וסופי נגרין",
+      "Marriage of Avraham (Albert) Matsa and Sofi Negrin"
     ],
     "type": "M",
     "kind": "testimony",
     "event": null,
-    "written": null,
+    "written": "2026-12-28",
     "people": [
       {
         "person": "avraham",
@@ -133,14 +133,14 @@ const RECORDS = [
     ],
     "places": [],
     "scan": null,
-    "source": "Family testimony",
+    "source": "Family testimony, confirmed 28 Dec 2026",
     "text": [
-      "סופי ואברהם מצא הם דמויות המפתח למחקר המשפחתי ומוצגים כבני זוג לפי עדות המשפחה.",
-      "Sofi and Avraham Matsa are the central figures and are shown as a couple according to family testimony."
+      "אברהם (אלברט) מצא וסופי נגרין היו נשואים. קשר הנישואין אושר במפורש בעדות המשפחה.",
+      "Avraham (Albert) Matsa and Sofi Negrin were married. Their marriage was explicitly confirmed by family testimony."
     ],
     "notes": [
-      "מסמך נישואין, מקום ותאריך טרם נמצאו. הצגת הזוגיות אינה הוכחת טקס.",
-      "Marriage certificate, place and date have not been located. Display of the couple is not evidence of a ceremony."
+      "הנישואין מאושרים בעדות המשפחה; תעודת נישואין, מקום ותאריך הטקס טרם אותרו.",
+      "Marriage confirmed by family testimony; certificate, place and date of ceremony not yet located."
     ],
     "links": {},
     "signatures": null,
@@ -155,17 +155,17 @@ const RECORDS = [
           "sofi"
         ],
         "children": [],
-        "probable": true
+        "probable": false
       }
     ],
     "researchAssessment": {
       "delay": [
-        "מועד הדיווח המקורי אינו ידוע.",
-        "Original reporting date unknown."
+        "עדות משפחתית אושרה28.12.2026; מועד הנישואין אינו ידוע ולכן אין לחשב פער רישום.",
+        "Family confirmation28 Dec2026; ceremony date unknown, no reporting delay calculable."
       ],
       "evidence": [
-        "מסמך נישואין, מקום ותאריך טרם נמצאו. הצגת הזוגיות אינה הוכחת טקס.",
-        "Marriage certificate, place and date have not been located. Display of the couple is not evidence of a ceremony."
+        "קשר נישואין מאושר בעדות המשפחה, לא על סמך תעודה מקורית. אין להסיק מועד או מקום.",
+        "Marriage confirmed by family testimony, not original certificate; date/place not inferred."
       ]
     }
   },
