@@ -182,5 +182,37 @@ const PEOPLE = {
     ],
     "aliases": "Avraham Mimo Τωβίλ",
     "geni": null
+  },
+  "haim": {
+    "name": [
+      "חיים מצא",
+      "Haim Matsa"
+    ],
+    "aliases": "Chaim Matza Χαΐμ Μάτσα",
+    "geni": null
+  },
+  "rachel": {
+    "name": [
+      "רחל מצא",
+      "Rachel Matsa"
+    ],
+    "aliases": "Rahel Matza Ραχήλ Μάτσα",
+    "geni": null
+  },
+  "michael": {
+    "name": [
+      "מיכאל נגרין",
+      "Michael Negrin"
+    ],
+    "aliases": "Mikael Μιχαήλ Νεγρίν Michel",
+    "geni": null
+  },
+  "diamandula": {
+    "name": [
+      "דיאמנדי נגרין",
+      "Diamandi Negrin"
+    ],
+    "aliases": "Diamandula Diamantoula Διαμάντη Διαμαντούλα",
+    "geni": null
   }
 };
