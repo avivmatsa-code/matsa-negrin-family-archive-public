@@ -222,7 +222,8 @@ const RECORDS = [
         "אין להסיק כיסוי רצוף של כל סוגי הרישום. יש דוגמאות למסמכי לידה מ־1883 ו־1908. טרם אומתה רשומה אישית של אברהם. תמלול המחקר מצנזר שמות משפחה ולכן יש להגיע למקור.",
         "This does not guarantee a complete vital-record series. Birth examples from 1883 and 1908 exist. No personal record of Avraham has yet been verified. The thesis masks surnames, so the original is required."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-TRIKALA-ARCHIVE",
@@ -278,7 +279,8 @@ const RECORDS = [
         "לחפש גם במרשם אזרחי עירוני, בתי עלמין, ארכיון ממלכתי, רשימות שואה והגירה. אין לפרש היעדרות ממאגר חלקי כהיעדרות האדם.",
         "Search municipal civil records, cemeteries, State Archives, Holocaust and migration lists. Absence from an incomplete database does not prove absence."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-1916-AMULET",
@@ -323,7 +325,8 @@ const RECORDS = [
         "לא אותר קשר למשפחת אברהם מצא. האדם אינו כלול בעץ האתר ללא אימות זהות. אין להעלות תמונת המוזיאון; ההפניה לקטלוג בלבד.",
         "No connection to Avraham Matsa’s family is established. The individual is not added to the tree without verification. Link to the catalogue only; no museum image uploaded."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-TRIKALA-REGISTER-1946",
@@ -369,7 +372,8 @@ const RECORDS = [
         "יעד ארכיוני, לא רשומה אישית.",
         "Archival target rather than a personal entry."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-TRIKALA-GRAVES-359-360",
@@ -426,7 +430,8 @@ const RECORDS = [
         "התאמה חזקה אך לא מוכחת; נבדק צילום הטבלה עצמה בידי שני חוקרים. הכותרת “Name of father or spouse” אינה מבחינה בין היחסים.",
         "Strong but unproved match; table image independently checked. Column “Name of father or spouse” does not distinguish the relationship."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-TRIKALA-GRAVES-56-243",
@@ -483,7 +488,8 @@ const RECORDS = [
         "שתי שורות נבדקו בצילום הטבלה; זיהוי משפחתי סביר־חזק, אך טרם הוכח.",
         "Two rows independently checked in the table image; plausible to strong family identification, not proven."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-TRIKALA-GRAVE-291",
@@ -535,7 +541,8 @@ const RECORDS = [
         "הטבלה נקראה בצילום; השם Joudas והתאריך 18.11.1994 ברורים, זיהוי משוער חזק.",
         "Table screenshot checked; Joudas and 18 Nov 1994 clear; strong candidate identification."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-TRIKALA-GRAVE-137",
@@ -587,7 +594,8 @@ const RECORDS = [
         "שורה נבדקה בצילום, אין תמונת מצבה. זיהוי סביר בלבד.",
         "Row verified visually, no tomb image. Plausible candidate only."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-TRIKALA-GRAVE-313",
@@ -639,7 +647,8 @@ const RECORDS = [
         "צילום הטבלה נבדק; זיהוי אפשרי חזק. לא נקרא צילום מצבה או תעודת פטירה.",
         "Table checked visually; strong candidate. No stone photo or death act examined."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-1912-M-EZRA-BIGA-KETUBBAH",
@@ -705,7 +714,8 @@ const RECORDS = [
         "תיאור הקטלוג מציין דניאל אברהם בן אברהם עזרה ובייוניא בילינא בת נסים ביגא. התאמה משפחתית סבירה, מקור ממתין לאימות.",
         "Catalogue mirror names Daniel son of Avraham Ezrah and Biyonia Belina daughter of Nissim Biga. Plausible family lead; original pending verification."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-1980-P-Negrin-Treasurer",
@@ -761,7 +771,8 @@ const RECORDS = [
         "מתועד שאדם בשם יהודה כיהן כגזבר; זיהוי בענף המשפחה סביר בלבד.",
         "A person named Ioudas is documented as treasurer; identification with family candidate plausible only."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-1938-R-Matsa-Occupations",
@@ -807,7 +818,8 @@ const RECORDS = [
         "תמצית שמית מתועדת; זיהוי משפחתי מסויג, אין קביעה על קרבה.",
         "Documented name list; identification qualified, no kinship established."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-2023-P-Minos-Matsa-Candidate",
@@ -866,7 +878,8 @@ const RECORDS = [
         "מקור פומבי לביוגרפיה והיזכרות משפחתית; אין קשר מוכח.",
         "Public biographical account and family recollection; kinship unproved."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-2016-P-Minos-Origin",
@@ -923,7 +936,8 @@ const RECORDS = [
         "מקור מוסדי למוצא המוזיקאי, אך אין הוכחה לקרבה המשפחתית. זיכרון משפחתי מחזק את הכיוון בלבד.",
         "Institutional report supports the musician's origin; family recollection strengthens the lead but does not prove kinship."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-GABAI-YV-7178751",
@@ -984,7 +998,8 @@ const RECORDS = [
         "נקרא בכתב יד על ידי החוקר; בבקרת שורש כלי חיפוש הרשת לא פתח את יד ושם, אך KKJS אומת. אין שם עזרא.",
         "Handwritten form inspected by researcher; independent web-tool YV access failed but KKJS checked. No Ezra surname."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-GABAI-YV-7178752",
@@ -1045,7 +1060,8 @@ const RECORDS = [
         "נקרא בכתב יד על ידי החוקר; בבקרת שורש כלי חיפוש הרשת לא פתח את יד ושם, אך KKJS אומת. אין שם עזרא.",
         "Handwritten form inspected by researcher; independent web-tool YV access failed but KKJS checked. No Ezra surname."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-GABAI-YV-7178753",
@@ -1106,7 +1122,8 @@ const RECORDS = [
         "נקרא בכתב יד על ידי החוקר; בבקרת שורש כלי חיפוש הרשת לא פתח את יד ושם, אך KKJS אומת. אין שם עזרא.",
         "Handwritten form inspected by researcher; independent web-tool YV access failed but KKJS checked. No Ezra surname."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-GABAI-ARTA",
@@ -1166,7 +1183,8 @@ const RECORDS = [
         "שלושת השמות תואמים, שם נעורים והורי זפירה חסרים.",
         "Three names match; maiden name/parents absent."
       ]
-    }
+    },
+    "relations": []
   },
   {
     "id": "MN-1940-L-David-John-Matsa",
@@ -1191,8 +1209,8 @@ const RECORDS = [
       "The 1940 merchants' fund entries name “Μάτσας Ιακώβ Δαβιτζών” and on 6 May “Μάτσας Ιακώβ Δαβιτσών”; the listing order suggests David John Matza son of Jacob. Tax table 29 Nov 1938 lists David John I. at 1,459 drachmas; July 1939 another 90."
     ],
     "notes": [
-      "שם פרטי נדיר, שם האב, העיר והעיסוק מספקים חיזוק משמעותי לקשר דוד ג׳ון–יעקב שמופיע בעץ Geni. דפי 1940 מאותה סדרה — אינם עצמאיים לחלוטין; תיק מסים 134 נפרד. המקור שנבדק הוא תמלול המחקר, לא צילום החתימות המקוריות; צריך להשוות את צילום המקור ולהבהיר סדר השמות. אין הוכחה עצמאית לכך שדוד אחיה של רחל, או לזהות אמו.\n\n28.12.2026 — בקרת סבב 3: באותה רשימה נמצאו אנשים נוספים עם שם פרטי Δαβιτζών. השם אינו ייחודי לבדו; צירוף שם המשפחה, שם האב והעיר הוא שמחזק. לא הוכחה אחאות לרחל.\n\n28.12.2026 — מאמר Joseph Matsas ב־Chronika107 עמ׳37 מתעד צורות daf’jon/djon של Δαβίδ, כך שג׳ון עשוי להיות כינוי מקומי לדוד ולא שם שני. מקור: https://www.kis.gr/scanned/T107.pdf#page=37; אינו ראיית הורות.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
-      "Rare given name, patronymic, town and occupation substantially support Geni's David John–Jacob link. Two 1940 entries are from same series, not fully independent; tax file 134 is separate. Thesis transcriptions, not original signatures, were read; compare originals and name order. Does not independently establish sibling relationship to Rachel or mother's identity.\n\n28 Dec 2026 — Round 3 QC: Other people with the given name Δαβιτζών occur in the same list. The name alone is not unique; surname, patronymic and town together support identity, not siblinghood to Rachel.\n\n28 Dec 2026 — Joseph Matsas Chronika107 p37 documents local forms daf’jon/djon of David, so John may be a local diminutive rather than a second name. Not parentage evidence.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+      "השם, הפטרון, העיר והעיסוק יחד תומכים בזיהוי עם דוד ג׳ון בן יעקב, לא בהוכחת קשר למשפחה הנחקרת. דפי1940 מאותה סדרה אינם עצמאיים; תיק המסים134 נפרד. המקור הוא תמלול מחקר ולא צילום המקור. במרשם מופיעים גם שמות פרטיים דומים, וג׳ון עשוי להיות צורה מקומית של דוד לפי Chronika107 p37. אין הוכחת אחאות לרחל או לזהות אם.",
+      "Name, patronymic, town and occupation support the David John–Jacob identity, not relationship to the current tree. 1940 entries share a series; tax file134 separate. Study transcription, not original images. Other similar given names appear; John may be local form of David per Chronika107 p37. No proof of siblinghood to Rachel or mother's identity."
     ],
     "links": {
       "Thesis p235": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=236",
@@ -1241,8 +1259,8 @@ const RECORDS = [
       "“Μάτσας Ν. Χαΐμ | Υφασματέμπορος | Λόρδου Βύρωνος”; “Μάτσας Ν. Σαμουήλ | Ηλεκτρικά Είδη | Ανεξαρτησίας”. Haim textile merchant, Samuel electrical supplies; initial N."
     ],
     "notes": [
-      "העיסוקים מתאימים לרשימת 1938, אך N עשוי להיות שם האב, ואם כך אינו מתאים למשה בעץ. אין לקבוע שמדובר באחיו של יעקב או לשנות הורות; דרושות תעודות מקור. ברשימות נוספות מופיעים יעקב בן חיים (בית הספר למסחר 1931–32) ומשה בן חיים (מסמך 1972 על פעילות 1933–44); מועמדים בלתי שייכים לאברהם לעת עתה.\n\n28.12.2026 — בקרת סבב 3: בתזה עמ׳95 מופיעים גם Jesoua ו־Raphael Matsas עם N.; סך ארבעה. אין לפרש את האות N. כשם האב משה או לקבוע אחאות.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
-      "Occupations match 1938 but N may be a patronymic, inconsistent with Moshe in Geni. No identification as Jacob's brothers or parentage change; originals required. Other entries name Jacob son of Haim (trade school 1931–32), and Moshe son of Haim (1972 certificate about 1933–44); not linked to Avraham.\n\n28 Dec 2026 — Round 3 QC: The dissertation p95 also lists Jesoua and Raphael Matsas with N.; four in total. Do not equate initial N. with Moshe or infer siblings.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+      "העיסוקים מתאימים לרשימת 1938, אך N עשוי להיות שם האב, ואם כך אינו מתאים למשה בעץ. אין לקבוע שמדובר באחיו של יעקב או לשנות הורות; דרושות תעודות מקור. ברשימות נוספות מופיעים יעקב בן חיים (בית הספר למסחר 1931–32) ומשה בן חיים (מסמך 1972 על פעילות 1933–44); מועמדים בלתי שייכים לאברהם לעת עתה.\n\n28.12.2026 — בקרת סבב 3: בתזה עמ׳95 מופיעים גם Jesoua ו־Raphael Matsas עם N.; סך ארבעה. אין לפרש את האות N. כשם האב משה או לקבוע אחאות.\n\n28.12.2026 — הצילום אינו מוצג כאן; ניתן לעיין בקישור או לפנות לאביב מצא לעזרה באיתור המקור.",
+      "Occupations match 1938 but N may be a patronymic, inconsistent with Moshe in Geni. No identification as Jacob's brothers or parentage change; originals required. Other entries name Jacob son of Haim (trade school 1931–32), and Moshe son of Haim (1972 certificate about 1933–44); not linked to Avraham.\n\n28 Dec 2026 — Round 3 QC: The dissertation p95 also lists Jesoua and Raphael Matsas with N.; four in total. Do not equate initial N. with Moshe or infer siblings.\n\n28 Dec 2026 — No scan displayed; see source links or contact Aviv Matsa for help locating the source."
     ],
     "links": {
       "Thesis p95": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=96",
@@ -1296,8 +1314,8 @@ const RECORDS = [
       "Museum catalogue: “belonged to Daniel Abraham Esdra, Trikala”; silk tallit bag, first half of the 20th century."
     ],
     "notes": [
-      "השם ועיר המוצא תואמים לכתובה 1912 ולפרופיל Geni של דניאל, אחי דיאמנדולה; Geni Sources/Media ריקים. צילום החפץ נבדק, הכיתוב לא נקרא במלואו; לא הוכחה עצמאית לשם האב. זכויות הצילום בידי המוזיאון; לא הועתק.\n\n28.12.2026 — בקרת סבב 3: ביטוי Daniel Abraham Esdra בקטלוג עשוי להיות שני שמות פרטיים, לא פטרונים מוכח. הוסר תפקיד האב מתיק הטלית לבדו; הקשר המבוסס על הכתובה נשאר מסויג.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
-      "Name and town agree with 1912 ketubbah and Geni Daniel, Diamandula's brother; Geni Sources/Media empty. Object photo seen, inscription partly obscured; father not independently established. Museum retains photo rights; not copied.\n\n28 Dec 2026 — Round 3 QC: Daniel Abraham Esdra may be a double given name, not a demonstrated patronymic. Father role removed from this textile; ketubbah-based relation remains provisional.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+      "שם ועיר מוצא תואמים לכתובה1912, ולכן אפשרי שמדובר באותה דמות. הביטוי Daniel Abraham Esdra עשוי לכלול שם פרטי כפול, לא פטרונים מוכח, ואין לתיק הטלית לבדו הוכחת הורות. צילום המוזיאון מקושר בלבד.",
+      "Name and town match1912 ketubbah, possible same individual. Daniel Abraham Esdra may be a double given name, not established patronymic. Textile alone does not prove parentage. Museum image linked only."
     ],
     "links": {
       "Museum catalogue": "https://artifacts.jewishmuseum.gr/artifacts/tallit-bag-23/"
@@ -1348,8 +1366,8 @@ const RECORDS = [
       "Three entries: Samuel Matsas son of Moses b1859; Moses Matsas son of Samuel b1900; Abraham Matsas son of Samuel b1903. Abraham son of Samuel is a strong candidate for the historical producer Minos, independently known as Abraham, with the same birth year/place and father. No proven relationship to the researched family."
     ],
     "notes": [
-      "המרשם החי שוכתב ב־1961 מתוך ספרים קודמים; מקום הלידה יכול לציין מקום מושב חוקי בעת הרישום. לידות לפני1864 בפרבזה אינן ודאיות. התעתיק המחקרי ב־2022, לא צילום שורת המקור; ייתכן שמשפחות שונות נושאות שמות חוזרים. שלוש התאמות משתלבות בענף Geni שבו שמואל בן משה, ואח מינוס משה, אך אין במרשם זיהוי קשר שמואל–חיים–יעקב, ואין אם סטמולה או מסמך לידה. נשמר כראיה משמעותית עצמאית לענף מועמד, לא קביעה גורפת. \n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
-      "The surviving register was recopied in 1961 from older registers; the birthplace field may mean legal residence at first registration, especially for pre-1864 births. Scholarly transcription published 2022; original rows not seen. Repeated names across distinct families possible. Three names fit Geni’s Samuel son of Moses and Minos’s brother Moses, but the register does not establish Samuel’s relationship to Haim and Jacob or mother Stamoula. Strong independent support for candidate branch, not final proof. \n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+      "המרשם והשם מצא מצביעים על ענף היסטורי בפרבזה. זהות וקשר למשפחת אברהם מצא אינם מוכחים, אין לשייך על שם בלבד.",
+      "Register and name Matza indicate a historical Preveza branch; identity or link to Avraham Matsa not proved, no same-name attachment."
     ],
     "links": {
       "Karabelas 2022 pp102–103,142–143": "https://www.academia.edu/99806610/%CE%9F%CE%B9%CE%BA%CE%AF%CE%B1_%CE%A3%CF%80%CF%8D%CF%81%CE%BF%CF%85_%CE%9C%CF%80%CF%8C%CF%84%CF%83%CE%B1%CF%81%CE%B7_%CE%A3%CF%85%CE%BD%CE%B1%CE%B3%CF%89%CE%B3%CE%AE_%CE%A0%CF%81%CE%AD%CE%B2%CE%B5%CE%B6%CE%B1%CF%82_%CE%9F%CE%A4%CE%95_%CE%99%CF%83%CF%84%CE%BF%CF%81%CE%B9%CE%BA%CE%AE_%CE%B1%CE%BD%CE%B1%CE%B4%CF%81%CE%BF%CE%BC%CE%AE_%CF%84%CF%81%CE%B9%CF%8E%CE%BD_%CE%BA%CF%84%CE%B7%CF%81%CE%AF%CF%89%CE%BD_%CF%80%CE%BF%CF%85_%CE%B1%CE%BD%CE%B5%CE%B3%CE%AD%CF%81%CE%B8%CE%B7%CE%BA%CE%B1%CE%BD_%CF%83%CF%84%CE%BF%CE%BD_%CE%AF%CE%B4%CE%B9%CE%BF_%CF%87%CF%8E%CF%81%CE%BF_Spyros_Botsaris_house_Prevezas_Synagogue_%CE%9F%CE%A4%CE%95_An_historical_overview_of_three_buildings_built_on_the_same_site_in_Greek_with_English_abstract_",
@@ -1403,8 +1421,8 @@ const RECORDS = [
       "A 2026 study identifies the historical music producer as Minos or Abraham Matsas, born1903 in Preveza, fourth child, father Samuel engaged in maritime commerce. EDEM’s administrative list corroborates Minos son of Samuel. Supports identity with Abraham son of Samuel in Preveza male register, not Abraham son of Haim b1915."
     ],
     "notes": [
-      "המאמר מצטט את מחקר קונאדיס וגם מסורות משפחתיות; אין לספור את הטענה על ראשית המאה18 כמקור עצמאי. רשימת EDEM מציגה שם האב, לא תעודת לידה. אין לחשוף שמות קרובים חיים. לא הוכח קשר שמואל עם חיים ויעקב של אביב; אין מיזוג.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
-      "Study references Kounadis and family accounts; early18c settlement claim not independent. EDEM is an administrative name record, not birth certificate. No names of living relatives needed. Samuel’s exact kinship with Haim and Jacob is not documentarily established; no merge.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+      "המאמר מצטט את מחקר קונאדיס וגם מסורות משפחתיות; אין לספור את הטענה על ראשית המאה18 כמקור עצמאי. רשימת EDEM מציגה שם האב, לא תעודת לידה. אין לחשוף שמות קרובים חיים. לא הוכח קשר שמואל עם חיים ויעקב של אביב; אין מיזוג.\n\n28.12.2026 — הצילום אינו מוצג כאן; ניתן לעיין בקישור או לפנות לאביב מצא לעזרה באיתור המקור. פרסום מחקרי/ספרותי, לא עדות בת הזמן או עיתון.",
+      "Study references Kounadis and family accounts; early18c settlement claim not independent. EDEM is an administrative name record, not birth certificate. No names of living relatives needed. Samuel’s exact kinship with Haim and Jacob is not documentarily established; no merge.\n\n28 Dec 2026 — No scan displayed; see source links or contact Aviv Matsa for help locating the source. Scholarly/literary publication, not contemporary newspaper or first-hand record."
     ],
     "links": {
       "Gkekas 2026 §4.2.2": "https://www.academia.edu/175653146/%CE%A4%CE%BF_%CE%B5%CF%81%CE%B3%CE%BF%CF%83%CF%84%CE%AC%CF%83%CE%B9%CE%BF_%CF%84%CE%B7%CF%82_Columbia_%CF%83%CF%84%CE%BF%CE%BD_%CE%A0%CE%B5%CF%81%CE%B9%CF%83%CF%83%CF%8C_%CE%91%CF%84%CF%84%CE%B9%CE%BA%CE%AE%CF%82_%CE%94%CE%B9%CF%83%CE%BA%CE%BF%CE%B3%CF%81%CE%B1%CF%86%CE%AF%CE%B1_%CE%BC%CE%BD%CE%AE%CE%BC%CE%B7_%CE%BA%CE%B1%CE%B9_%CE%BA%CE%B1%CF%84%CE%B5%CE%B4%CE%AC%CF%86%CE%B9%CF%83%CE%B7",
@@ -1453,8 +1471,8 @@ const RECORDS = [
       "Dedication of plaque and Torah curtain by Baruch Jacob Levi and Samuel Coffini. The chronogram 531 is dated1771 by the catalogue."
     ],
     "notes": [
-      "זהו תיעוד מצולם לשם קופיני בקהילת יואנינה במאה18. אין שם אב של שמואל או קישור לרחל/אנה למשפחת קופינה בעץ. לא להוסיף דמות או להניח שמדובר באב קדום. לא הותרה העתקת צילום.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
-      "Photographic evidence of Coffini in Ioannina in the 18th c.; no father or link to the Kofina women in Geni. No person added. Photograph not copied.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+      "זהו תיעוד מצולם לשם קופיני בקהילת יואנינה במאה18. אין שם אב של שמואל או קישור לרחל/אנה למשפחת קופינה בעץ. לא להוסיף דמות או להניח שמדובר באב קדום. לא הותרה העתקת צילום.\n\n28.12.2026 — הצילום אינו מוצג כאן; ניתן לעיין בקישור או לפנות לאביב מצא לעזרה באיתור המקור.",
+      "Photographic evidence of Coffini in Ioannina in the 18th c.; no father or link to the Kofina women in Geni. No person added. Photograph not copied.\n\n28 Dec 2026 — No scan displayed; see source links or contact Aviv Matsa for help locating the source."
     ],
     "links": {
       "CJA catalogue (image + transcription)": "https://cja.huji.ac.il/home/pics/projects/2004_shadaiot%20booklet.pdf#page=34"
@@ -1497,8 +1515,8 @@ const RECORDS = [
       "Plaque wishes protection for the youth Joseph Ezra on Yom Kippur5560 (9 Oct1799 per catalogue)."
     ],
     "notes": [
-      "שם עזרה מופיע ביואנינה במאה18; אין שם אב או קרבה למשפחת אברהם עזרא בטריקלה. שם דומה אינו הוכחה. צילום ©CJA; אין העתקה.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
-      "Ezra name occurs in 18th-century Ioannina; no father or relation to Avraham Ezra in Trikala. Similar name is not proof. CJA copyright, link only.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+      "שם עזרה מופיע ביואנינה במאה18; אין שם אב או קרבה למשפחת אברהם עזרא בטריקלה. שם דומה אינו הוכחה. צילום ©CJA; אין העתקה.\n\n28.12.2026 — הצילום אינו מוצג כאן; ניתן לעיין בקישור או לפנות לאביב מצא לעזרה באיתור המקור.",
+      "Ezra name occurs in 18th-century Ioannina; no father or relation to Avraham Ezra in Trikala. Similar name is not proof. CJA copyright, link only.\n\n28 Dec 2026 — No scan displayed; see source links or contact Aviv Matsa for help locating the source."
     ],
     "links": {
       "CJA catalogue (image + transcription)": "https://cja.huji.ac.il/home/pics/projects/2004_shadaiot%20booklet.pdf#page=49"
@@ -1541,8 +1559,8 @@ const RECORDS = [
       "Michael Elija Negrin dedicated a plaque for his own, father’s and brother’s lives on Passover5605, 22 Apr1845 per catalogue, to Old Holy Congregation Ioannina."
     ],
     "notes": [
-      "שמות האב והאח אינם נקובים במפורש. אליא עשוי להיות חלק משרשרת שמות, לא הורות ודאית. אין שיוך למיכאל בטריקלה שנולד בדור אחר. לא לצרף אדם לעץ.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
-      "Father and brother not explicitly named. Elija may be a name-chain element, not proven father. Not identified with later Michael of Trikala. Do not add to tree.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+      "שמות האב והאח אינם נקובים במפורש. אליא עשוי להיות חלק משרשרת שמות, לא הורות ודאית. אין שיוך למיכאל בטריקלה שנולד בדור אחר. לא לצרף אדם לעץ.\n\n28.12.2026 — הצילום אינו מוצג כאן; ניתן לעיין בקישור או לפנות לאביב מצא לעזרה באיתור המקור.",
+      "Father and brother not explicitly named. Elija may be a name-chain element, not proven father. Not identified with later Michael of Trikala. Do not add to tree.\n\n28 Dec 2026 — No scan displayed; see source links or contact Aviv Matsa for help locating the source."
     ],
     "links": {
       "CJA catalogue (image + transcription)": "https://cja.huji.ac.il/home/pics/projects/2004_shadaiot%20booklet.pdf#page=81"
@@ -1585,8 +1603,8 @@ const RECORDS = [
       "Rabbi Jacob Ezra dedicated in memory of son Haim, died22 Iyar5669 (13 May1909), donated Rosh Hashanah5671 (4 Oct1910) to Old Holy Congregation."
     ],
     "notes": [
-      "הקטלוג מזכיר פרוכת קשורה; JMG מתאר בה גם נחום ורחל, זהות הקשר של רחל לא ברורה מהמטא-דאטה. שני חפצים מאותה הקדשה מחזקים את הטקסט, לא שתי עדויות עצמאיות על קרבה למשפחה. אין זיהוי עם עזרא מטריקלה.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
-      "Catalogue mentions related curtain; JMG describes Nahum and Rachel, Rachel’s relationship ambiguous in metadata. Two objects from same donation confirm wording, not two independent proofs of family relation. No link to Trikala Ezra.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+      "הקטלוג מזכיר פרוכת קשורה; JMG מתאר בה גם נחום ורחל, זהות הקשר של רחל לא ברורה מהמטא-דאטה. שני חפצים מאותה הקדשה מחזקים את הטקסט, לא שתי עדויות עצמאיות על קרבה למשפחה. אין זיהוי עם עזרא מטריקלה.\n\n28.12.2026 — הצילום אינו מוצג כאן; ניתן לעיין בקישור או לפנות לאביב מצא לעזרה באיתור המקור.",
+      "Catalogue mentions related curtain; JMG describes Nahum and Rachel, Rachel’s relationship ambiguous in metadata. Two objects from same donation confirm wording, not two independent proofs of family relation. No link to Trikala Ezra.\n\n28 Dec 2026 — No scan displayed; see source links or contact Aviv Matsa for help locating the source."
     ],
     "links": {
       "CJA catalogue (image + transcription)": "https://cja.huji.ac.il/home/pics/projects/2004_shadaiot%20booklet.pdf#page=176",
@@ -1631,8 +1649,8 @@ const RECORDS = [
       "Marika Matathia née Negrin b1898, daughter of Avraam/Anna, husband Matathias; daughters Anna1921 and Alegra1925. Moissis Negrin b1899, son Avraam/Chanoula, hat maker, wife Sofia née Barouch b1904; children Matathias1927 and Anna1932. List records them as Holocaust victims; not death certificates."
     ],
     "notes": [
-      "עדות מוזיאון2016 ומפתח אוניברסיטה2018 תואמים את משק הבית של מריקה, דודים דניאל ואלברטו. Geni מריקה ומשה אחים של מיכאל, שמות הורים Alberto/Hanula, והילדים Matuli/Hana תואמים חלקית. אברהם–אלברטו עשויים להיות שמות כפולים אך לא הוכח; אשת משה ב־Geni Suhulutza/Simha ולא סופיה, ילד Alberto נזכר בעץ אך לא כאן. לא לקבוע מוות או לשנות הורות בעץ עד מקור ראשון. מקור2010 אינו מציין איזו תעודה עמדה בבסיסו.\n\n28.12.2026 — הצילום לא פורסם; ראו קישורים למקור. ניתן לפנות גם לאביב מצא לצפייה בכפוף לזכויות המקור.",
-      "2016 museum testimony and 2018 university index agree with Marika household, uncles Daniel and Alberto. Geni Marika/Moish siblings of Michael, parents Alberto/Hanula, children Matuli/Hana partly match. Abraham/Alberto alias unproven; Moish’s Geni spouse Suhulutza/Simha versus Sofia, another child Alberto in tree not in list. No death/parentage edits pending primary records. 2010 source does not specify underlying act.\n\n28 Dec 2026 — No scan republished; see source links. Contact Aviv Matsa for viewing subject to source rights."
+      "עדות מוזיאון2016 ומפתח אוניברסיטה2018 מחזקים זיהוי משק הבית של מריקה. שמות דומים ברשימה ובעץ משפחתי אינם מוכיחים זיקה: אברהם/אלברטו עשויים להיות כינויים אך לא אומת; פרטי אשת משה דורשים בירור. מקור2010 אינו מפרט תעודה מקורית; אין לקבוע קשר נוסף או מועד מוות מדויק לפי רשימה בלבד. המקורות מקושרים.",
+      "2016 museum testimony and 2018 university index support Marika household. Similar names in list and tree do not establish relationship; Abraham/Alberto possible alias unverified, Moissis spouse requires check. 2010 underlying original not specified; no further kinship or precise death date from list alone. Sources linked."
     ],
     "links": {
       "Association list (entries70–72,86–89)": "https://greekholocaustsuccessors.blogspot.com/2010/02/blog-post_6009.html",
@@ -1648,10 +1666,1378 @@ const RECORDS = [
         "Published2010, about66 years after1944; original data collection date unknown."
       ],
       "evidence": [
-        "תעתיק שמות, לא תעודות מקור. עדות משפחתית מוסדית מחזקת את משק בית מריקה, לא זיהוי כל חברי העץ. הסתירות המפורטות נשמרו.",
-        "Names transcription, not primary certificates. Institutional testimony supports Marika’s household, not full Geni identity. Contradictions preserved."
+        "עדות מוזיאון2016 ומפתח אוניברסיטה2018 מחזקים זיהוי משק הבית של מריקה. שמות דומים ברשימה ובעץ משפחתי אינם מוכיחים זיקה: אברהם/אלברטו עשויים להיות כינויים אך לא אומת; פרטי אשת משה דורשים בירור. מקור2010 אינו מפרט תעודה מקורית; אין לקבוע קשר נוסף או מועד מוות מדויק לפי רשימה בלבד. המקורות מקושרים.",
+        "2016 museum testimony and 2018 university index support Marika household. Similar names in list and tree do not establish relationship; Abraham/Alberto possible alias unverified, Moissis spouse requires check. 2010 underlying original not specified; no further kinship or precise death date from list alone. Sources linked."
       ]
     },
     "relations": []
+  },
+  {
+    "id": "MN-1693-L-Matsa-Sons-Plaque",
+    "title": [
+      "יואנינה, 1693 · שדיה לזכר זכריה ודוד מצא (לא משויכים)",
+      "Ioannina 1693 · Silver dedication in memory of Zachariah and David Matsa (unlinked)"
+    ],
+    "type": "L",
+    "kind": "index",
+    "event": "1693-06-10",
+    "written": "1693-06-10",
+    "people": [],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "Ariella Amar, Studia Rosenthaliana 45 (2014), pp103 n53, 113 fig9; Index of Jewish Art Sc.525-7 (238), Ioannina",
+    "text": [
+      "לאה אשת אליסף ישראל הקדישה בשבועות5453, לפי הפרסום 10 ביוני1693, שדיה ומפת תורה וספר תורה לזכר שני בניה הצעירים זכריה מצא ודוד מצא, ולזכר אליה בעלה הראשון.",
+      "On Shavuot5453 (10 June1693 per the edition), Leah wife of Eliassaf Israel dedicated a silver plaque, Torah cloth and Torah scroll in memory of her two young sons Zachariah and David Matsa and of her first husband Elijah."
+    ],
+    "notes": [
+      "מחקר אריאלה אמר מפרסם תרגום מפורש של כתובת המקור. שם האב של שני הבנים אינו נקוב בפירוש; אליה הוא הבעל הראשון, אין לייחס לו אוטומטית את אבהותם או את שם מצא. זהו ממצא ממשי על משפחת שם מצא ביואנינה במאה17, אך אין רצף דורות עד לעץ אביב. תמונת איור9 מוגנת ולא נגישה לקריאה עצמאית; אין לשייך כשושלת מוכחת.",
+      "Amar publishes an explicit translation of the inscription. Father of the sons is not expressly named; Elijah is first husband, not automatically their father or a Matsa. Historical Matsa family in Ioannina in 17th c., no established descent to Aviv. Figure9 image not independently read; copyright prevents copying."
+    ],
+    "links": {
+      "Amar 2014 pp103 n53/113 fig9": "https://www.academia.edu/7577295/Sacrificial_Donations_among_the_Romaniot_Jews",
+      "DOI": "https://doi.org/10.2143/SR.45.0.3021383"
+    },
+    "related": [
+      "MN-1756-L-Matsa-Codex"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "her two sons … Zachariah Matsa and David Matsa",
+    "researchAssessment": {
+      "delay": [
+        "הקדשה1693, מחקר2014; התאריך המדויק של פטירת הבנים אינו ידוע, אך לפני ההקדשה.",
+        "Dedication1693; edition2014. Exact deaths unknown, before dedication."
+      ],
+      "evidence": [
+        "מתועד בתרגום מחקרי של כתובת שדיה; קרבה לאביב לא הוכחה. ציטוט מהתרגום: 'her two sons … Zachariah Matsa and David Matsa'.",
+        "Documented in scholarly translation of inscription; kinship to Aviv unproven. Quotation from translation, not independently deciphered Hebrew."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-1756-L-Matsa-Codex",
+    "title": [
+      "יואנינה, 1756 · כתב יד מנחם שלמה מצה/מצא (לא משויך)",
+      "Ioannina 1756 · Manuscript copied by Menachem Solomon Matsa (unlinked)"
+    ],
+    "type": "L",
+    "kind": "index",
+    "event": "1756",
+    "written": "1756",
+    "people": [],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "Bodleian Libraries, University of Oxford, Ms. Opp. Add. Oct.56; Neubauer1886 catalogue2504 cols897–898; NLI Ktiv F22216, MMS990000624810205171",
+    "text": [
+      "סדר פיוטים חדשים גם ישנים, 72 דפים, נעתק ביואנינה בשנת תקט״ז (1756), בידי מנחם שלמה מצה. דף17ב מציין בעלות 'מנחם מצא יצ״ו'. שני כתיבים באותו כתב יד.",
+      "A liturgical miscellany of 72 leaves copied in Ioannina in 5516 (1756) by Menachem Solomon Matsa. Ownership note f17b names Menachem Matsa, with the alternate spelling in the same manuscript."
+    ],
+    "notes": [
+      "השם והקולופון מצוטטים בקטלוג הרשמי ובקטלוג נויבאואר1886; שני תעתיקים של אותו כתב יד, אינם שתי ראיות עצמאיות. פיוטים פורסמו בידי יוסף מאצא, ספונות15, לא ראיה לקשר ביניהם. כתב היד עצמו נגיש רק מבניין הספרייה; לא נקרא ולא הועתק. אין לקשור לאביב או לאישים1693 ללא חוליות נוספות.\n\n28.12.2026 — Lelli2007 עמ׳102 מזהה אותו כתב יד כרומניוטי עם מנהג קורפו אף שהקולופון מציין יואנינה. זיקה תרבותית אמיתית, לא שושלת.",
+      "The official catalogue and Neubauer1886 transcribe the same codex, not independent underlying evidence. Joseph Matsa published poems in Sefunot15, no kinship inferred. Manuscript itself restricted to on-site viewing; not copied or read. No relationship to Aviv or the 1693 individuals established.\n\n28 Dec 2026 — Lelli2007 p102 identifies the same manuscript with Corfiote liturgy despite the Ioannina colophon. Genuine cultural bridge, not ancestry."
+    ],
+    "links": {
+      "Ktiv official catalogue": "https://www.nli.org.il/he/discover/manuscripts/hebrew-manuscripts/itempage?docId=PNX_MANUSCRIPTS990000624810205171&scope=KTIV&vid=KTIV",
+      "Neubauer 1886 catalogue2504": "https://www.academia.edu/45097524/Adolf_Neubauer_Catalogue_of_the_Hebrew_Manuscripts_in_the_Bodleian_Library_and_in_the_College_Libraries_of_Oxford_vol_1_Oxford_Clarendon_Press_1886_",
+      "Lelli 2007 p102": "https://aisg.cise.unipi.it/Materia-giudaica-2007/XII-1-2-001-pp149.pdf#page=102"
+    },
+    "related": [
+      "MN-1693-L-Matsa-Sons-Plaque"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "מנחם שלמה מצה יצ״ו … פה יאנינא · מנחם מצא יצ״ו",
+    "researchAssessment": {
+      "delay": [
+        "קולופון מתוארך1756, אין דיווח מאוחר על האירוע; קטלוגים1886/מודרני.",
+        "Colophon dated1756; 1886/modern catalogues."
+      ],
+      "evidence": [
+        "קולופון ותווית בעלים תועדו בכתיב מצה/מצא; עדיין לא ראיות יוחסין. Credit: From the collections of the Bodleian Libraries, University of Oxford, 'Ktiv' Project, The National Library of Israel.",
+        "Colophon and ownership statement document Matsa spellings, not genealogy. Same credit; link only."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-1796-M-Kofini-Witness",
+    "title": [
+      "יואנינה 1796 · כתובה בעדות אהרן קופיני (לא משויך)",
+      "Ioannina 1796 · Ketubah witnessed by Aaron Kofini (unlinked)"
+    ],
+    "type": "M",
+    "kind": "index",
+    "event": "1796",
+    "written": "1796",
+    "people": [],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "British Library Oriental Manuscripts Or12377 A 032-003450615; NLI MMS990001260690205171",
+    "text": [
+      "כתובת משה בן מתתיה נחמן ורוסא בת רפאל שלמה. בין העדים אהרן קופיני ושלמה דוד קבלי. השם של הכלה בקטלוג הספרייה הבריטית נקרא Camino/כמינו ובתגית NLI Batino/בטינו.",
+      "Marriage contract of Moses son of Matatiya Nahman and Rosa daughter of Raphael Solomon; witnesses include Aaron Kofini and Solomon David Kabili. British Library catalogue reads bride’s surname Camino, NLI tag Batino."
+    ],
+    "notes": [
+      "קטלוג BL מתעתק את שמות העדים ותקנ״ו; NLI מסמן נחלת הכלל אך הצילום לא היה קריא/זמין, תמונת התצוגה הקטנה אינה מספיקה. שני הקטלוגים מתייחסים לאותו מקור; לא ראיות עצמאיות. אהרן קופיני מתועד כעד; לא כקרוב משפחת החתן או אביב. כתובת1787 עם אותם שני עדים היא מועמדת בקטלוג משני, טרם נקראה במקור.",
+      "BL catalogue transcribes the witnesses and 5556; NLI marks public domain but accessible thumbnail was too small and original not read. Two catalogues describe same underlying ketubah. Witness not proven relative of couple or Aviv; a distinct 1787 ketubah candidate in secondary metadata needs original."
+    ],
+    "links": {
+      "British Library official catalogue": "https://searcharchives.bl.uk/catalog/032-003450615",
+      "NLI catalogue and rights": "https://www.nli.org.il/he/manuscripts/NNL_ALEPH990001260690205171/NLI"
+    },
+    "related": [
+      "MN-1771-L-Coffini-Plaque"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "אהרן קופיני",
+    "researchAssessment": {
+      "delay": [
+        "כתובה1796; יום עריכה לא הוכח מקריאה; קטלוג מודרני.",
+        "Ketubah1796; exact date not established by direct reading; modern catalogue."
+      ],
+      "evidence": [
+        "נוכחות כעד מופיעה בתעתיק קטלוג, חתימה לא נבדקה; אין רצף יוחסין. Credit: The British Library / Ktiv, NLI.",
+        "Witness named in catalogue, actual signature not checked; no descent established."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-1614-L-David-Mazza-Edition",
+    "title": [
+      "סלוניקי 1614 · דוד מאצה, יוזם הדפסת פיוטים (לא משויך)",
+      "Salonica1614 · David Matsa, publisher of liturgical poetry (unlinked)"
+    ],
+    "type": "L",
+    "kind": "index",
+    "event": "1614",
+    "written": "1614",
+    "people": [],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Corfu",
+      "Salonica",
+      "Mantua"
+    ],
+    "source": "Mehlman transcription of Thessaloniki1614 title page and David's introduction ff1b–2a; Lelli2007 Materia Giudaica XII pp100–102",
+    "text": [
+      "דוד מאצה יזם הדפסת שירת רבו משה הכהן במנטובה1612 ואחר כך בסלוניקי1614. במהדורת1614 הוא כותב בגוף ראשון על הגעתו לסלוניקי והדפסה חוזרת. מחקר Lelli קורא לו דוד בן אהרן מאצה.",
+      "David Matsa arranged publication of teacher Moses Cohen’s poetry in Mantua1612 and Salonica1614. In the latter introduction he describes arriving in Salonica and reprinting it. Lelli's study calls him David son of Aharon Mazza."
+    ],
+    "notes": [
+      "תעתיק דף השער והקדמה פורסמו, לא תצלום. זיהוי האב אהרן עם הבנקאי בקורפו הוא השערה מלומדת, המחקר עצמו מסייג. התאריך העברי של מהדורת1612 משתנה בין מחקרים; מהדורת סלוניקי קולופון7 שבט שע״ד. לא לערבב עם דוד מצא1693 ביואנינה.",
+      "Printed title/introduction transcribed, not facsimile. Lelli explicitly qualifies identifying father Aharon as Corfu banker. Hebrew date of 1612 edition differs in studies; Salonica colophon7 Shevat5374. Do not identify with 1693 Ioannina David."
+    ],
+    "links": {
+      "Historical title/introduction transcription": "https://benyehuda.org/read/73227",
+      "Lelli2007 pp100–102": "https://aisg.cise.unipi.it/Materia-giudaica-2007/XII-1-2-001-pp149.pdf#page=100"
+    },
+    "related": [
+      "MN-1693-L-Matsa-Sons-Plaque"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "דוד מאצה נר״ו",
+    "researchAssessment": {
+      "delay": [
+        "הקדמה1614 בת הזמן; תעתיק מודרני.",
+        "1614 contemporary introduction, modern transcription."
+      ],
+      "evidence": [
+        "דוד מאצה מופיע בתעתיק של מהדורה עתיקה; זיהוי האב ודור המוצא טעון אימות נפרד.",
+        "David Matsa documented in historical edition transcription; father's exact identity unresolved."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-1594-L-Abraham-Mazza-Zakynthos",
+    "title": [
+      "זקינתוס 1594 · אברהם מצא ולורנצו (ענף לא משויך)",
+      "Zakynthos1594 · Abraham Mazza, Lorenzo (unlinked)"
+    ],
+    "type": "L",
+    "kind": "secondary",
+    "event": "1594",
+    "written": null,
+    "people": [],
+    "relations": [],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Zakynthos",
+      "Corfu"
+    ],
+    "source": "Panajota Tzivara2009 pp273–274 (PDF15); GAK Corfu Venetian Administration 445 vol11 f92v, Atti e congregazioni del Maggior Consiglio e delli sindici",
+    "text": [
+      "מחקר המבוסס על ספר המועצה הוונציאנית מציין אברהם מצא ואשתו שנעשו נוצרים בשנת1594, שמו החדש Lorenzo ומינוי לכל החיים למסחר/תיווך. הפרוטוקול מתאר עוני רב.",
+      "Study citing Venetian council book records Abraham Mazza and wife converting to Christianity in1594, new name Lorenzo and lifetime trade/brokerage appointment; protocol refers to great poverty."
+    ],
+    "notes": [
+      "כתב היד המקורי אותר בקטלוג אך לא נקרא. לא ידוע שם האם/האב או קרבה לאהרן/מנחם מצא מקורפו או לענף יואנינה. מקור2017 נגזר מאותו מחקר. לא לשייך.",
+      "Original archival book located, not read. No parents or proven link to Aron/Menachem of Corfu or Ioannina family. 2017 study derives from same research. Unlinked."
+    ],
+    "links": {
+      "Tzivara pp273–274 PDF15": "https://eclass.duth.gr/modules/document/file.php/KOM03175/%CE%91.05-%CE%92%CE%B5%CE%BD%CE%B5%CF%84%CE%BF%CE%BA%CF%81%CE%B1%CF%84%CE%BF%CF%8D%CE%BC%CE%B5%CE%BD%CE%B7%20%CE%96%CE%AC%CE%BA%CF%85%CE%BD%CE%B8%CE%BF%CF%82%20259-282.pdf#page=15",
+      "Later study p104": "https://pergamos.lib.uoa.gr/uoa/dl/object/1678966/file.pdf#page=104"
+    },
+    "related": [],
+    "scan": null,
+    "signatures": null,
+    "transcript": "in somma povertà",
+    "researchAssessment": {
+      "delay": [
+        "אירוע1594; המחקר2009, המקור הראשוני לא נקרא.",
+        "1594 event, study2009; original register not read."
+      ],
+      "evidence": [
+        "מחקר מזוהה ומיקום ארכיוני מדויק; לא יוחסין.",
+        "Identified study and exact archive locator, no ancestry."
+      ]
+    }
+  },
+  {
+    "id": "MN-1822-M-Matsa-Finzi-Kastoria",
+    "title": [
+      "קסטוריה 1822 · כתובת רגינה פינצי: משולם בר מצא בר מאיר (קריאה מסויגת)",
+      "Kastoria1822 · Regina Finzi ketubbah: Meshulam bar Matsa bar Meir (reading provisional)"
+    ],
+    "type": "M",
+    "kind": "index",
+    "event": "1822",
+    "written": null,
+    "people": [],
+    "relations": [],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Kastoria"
+    ],
+    "source": "Jewish Museum of Greece object catalogue Ketubbah3; SearchCulture metadata In Copyright; Hebrew University Center for Jewish Art Obj5750, transcription img36254, visually inspected photograph still insufficient for name/weekday, 28 Dec 2026",
+    "text": [
+      "תיאור JMG מזהה כלה רגינה פינצי, בת משולם מצא בן מאיר. התעתיק המוסדי CJA קורא ״רגינה פינצי ... בת היקר מר משולם בר מצא בר מאיר״. בר=בן עשוי להצביע על משולם בן מצא בן מאיר, לעומת התרגום האנגלי של שני המוסדות משולם מצא בן מאיר. אין להכריע אם מצא שם פרטי/משפחה ללא קריאה ברורה. שם החתן לא נמסר בתעתיק, נזכר שהוא בן ר׳ חיים פיצ׳רילו בן נחמיה בן ר׳ יעקב פיצ׳רילו (קריאות וסדר דורות מסויגים). העדים שמואל חיים, זאב בן ר׳ יוסף בכר ודוד בכר. תאריך בתעתיק יום שישי ט״ו שבט תקפ״ב.",
+      "JMG catalogue identifies bride Regina Finzi, daughter of Meshulam Matsa son of Meir. CJA transcription explicitly reads ‘Meshulam bar Matsa bar Meir’, literally potentially son of Matsa son of Meir, versus both institutions’ English rendering Meshulam Matsa son of Meir. Surname/patronymic unresolved. Groom’s own given name not provided in excerpt; descent given through Rabbi Hayim Picerillo, Nehemia and Rabbi Jacob Picerillo, readings/generational structure tentative. Witnesses Samuel Hayim, Ze’ev son of Rabbi Joseph Bechar, David Bechar. Transcription states Friday15 Shevat5582."
+    ],
+    "notes": [
+      "כתובה מקורית קיימת במוזיאון; הכיתוב במקור לא נקרא במלואו. השמות הם מקור לגשר אפשרי, לא הוכחה למשפחת יואנינה. לא לשייך או למזג. זכויות צילום מוגנות.\n\n28.12.2026 — בדיקה חוזרת של תצלומי כתובה1822 ו־1840: תצוגת400×600 לא מאפשרת פענוח שמות; SearchCulture מסמן In Copyright. תיאור הקטלוג הוא המקור, לא כיתוב שנקרא. נוסח כתובת יואנינה1866 נבדק חזותית בדפוס1945 ומוסיף שם מצה, לא יוחסין מוכחים.\n\n28.12.2026 — CJA תעתיק חדש למקור הידוע: בר=בן בלשון כתובה, יש סתירה בין תעתיק מוסדי לתרגומו. התעתיק יום שישי ט״ו שבט5582 מול המרה עצמאית ט״ו=רביעי6.2.1822, שישי8.2 הוא י״ז. לא לבחור יום, לא להסיק המרה יוליאנית. הצילום CJA img36254/525878 נבדק אך שורות זעירות; לא ראיה חזותית עצמאית ל'בר'. CJA וJMG אותו חפץ, לא שני מקורות. זכויות צילום © Zev Radovan2001, אין העתק.",
+      "Original ketubbah exists, inscription not fully transcribed visually. Possible bridge, not proof of Ioannina kinship. No merge. Image rights reserved.\n\n28 Dec 2026 — Rechecked ketubbah1822/1840 photos,400×600 unreadable for names; SearchCulture marks In Copyright. Catalogue is source, not independently read inscription. Ioannina1866 printed ketubbah1945 adds Matsa name, no proven lineage.\n\n28 Dec2026 — CJA transcription enriches known object but conflicts with institutional translation on bar (son). Friday15 Shevat5582 conflicts with independent calendar: 15 Shevat = Wednesday6 Feb1822, Friday8 Feb =17 Shevat. Retain year pending visual read; no unverified Julian conversion. CJA images36254/525878 examined but letters too small to verify bar independently. Same object as JMG, not independent kinship evidence. CJA photograph © Zev Radovan2001; no copy."
+    ],
+    "links": {
+      "Museum catalogue": "https://artifacts.jewishmuseum.gr/artifacts/ketubbah-3/",
+      "Rights metadata": "https://www.searchculture.gr/aggregator/edm/jewishmuseum/000141-ketubbah-3_",
+      "CJA Hebrew transcription and detail": "https://cja.huji.ac.il/sch/browser.php?id=36261&mode=alone",
+      "CJA object5750": "https://cja.huji.ac.il/?mode=set&id=5750"
+    },
+    "related": [
+      "MN-1756-L-Matsa-Codex",
+      "MN-1866-M-Stamo-Matsa-Ioannina"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "בת היקר מר משולם בר מצא בר מאיר",
+    "researchAssessment": {
+      "delay": [
+        "ט״ו שבט תקפ״ב לפי תעתיק, יום שישי סותר המרת 6.2.1822 לרביעי. שנה בלבד למיון; יום ומועד דיווח לא מוכרעים.",
+        "15 Shevat5582 in transcription, Friday conflicts with Wednesday6 Feb1822. Year only for sorting; day/report delay unresolved."
+      ],
+      "evidence": [
+        "תעתיק מוסדי וקטלוג אותו חפץ; פירוש בר מצא בר מאיר לא מוכרע בין 2–3 חוליות אבהיות. אין קריאה עצמאית מלאה או שיוך למשפחה.",
+        "Institutional transcription and catalogue of the same object; bar Matsa bar Meir reading ambiguous depending on translation. No fully legible independent image read or link to user's tree."
+      ]
+    }
+  },
+  {
+    "id": "MN-1848-L-Kofini-Leah-Elijah",
+    "title": [
+      "יואנינה 1848 · לאה אשת אליה מנחם קופיני",
+      "Ioannina1848 · Leah, wife of Elijah Menahem Kofini"
+    ],
+    "type": "L",
+    "kind": "primary",
+    "event": "1848-01-20",
+    "written": "1848-01-20",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Matsa",
+      "Kofina"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "CJA/JMG Sc526-28 JMG98.93 printed72–73/PDF84, original plaque photograph",
+    "text": [
+      "לאה אשת אליה מנחם קופיני הקדישה לקהל קדוש ישן יאנינא לחייה ולחיי בעלה, ט״ו בשבט תר״ח, 20.1.1848.",
+      "Leah wife of Elijah Menahem Kofini dedicated to the Old Holy Congregation of Ioannina for her own and husband's lives,15 Shevat5608,20 Jan1848."
+    ],
+    "notes": [
+      "צילום כתובת ותעתיק הקטלוג נבדקו, לא הוכח קשר לקופינו 1771/1796 או לאנה מצא לבית קופינה. זכויות CJA/JMG, לא נשמר צילום.\n\n28.12.2026 — איגרת יואנינה1869 מודפסת בשֵם אליהו מנחם קופינו (קריאת קוסינו אפשרית אך פחות מסתברת). התאמת שם כפול ועיר אינה הוכחה; מועמד סביר מאוד בלבד.",
+      "Inscription photo and catalogue visually checked; no link to Coffini1771/1796 or Anna Matsa née Kofina. CJA/JMG rights, no photo copied.\n\n28 Dec 2026 — Printed Ioannina1869 appeal names Elijah Menahem Kofino (possible alternate Kosino reading). Double name and town strong candidate, not identity proof."
+    ],
+    "links": {
+      "Catalogue image/transcription": "https://cja.huji.ac.il/home/pics/projects/2004_shadaiot%20booklet.pdf#page=84"
+    },
+    "related": [
+      "MN-1771-L-Coffini-Plaque",
+      "MN-1796-M-Kofini-Witness",
+      "MN-1869-L-Ioannina-Fire-Kofino"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "מרת לאה אשת אליה מנחם קופיני לחייה ולחיי בעלה",
+    "researchAssessment": {
+      "delay": [
+        "תאריך הקדשה מתועד; לא תאריך נישואין.",
+        "Dedication date, not marriage date."
+      ],
+      "evidence": [
+        "כיתוב מצולם, התייחסות מפורשת לבעל; הקרבה לעץ לא הוכחה.",
+        "Inscribed spouse identity, affiliation to tree unproved."
+      ]
+    }
+  },
+  {
+    "id": "MN-1866-L-Kofino-Esther-Judah",
+    "title": [
+      "יואנינה 1866 · אסתר קופינו, אלמנת שלמה עובדיה, ובנה יהודה",
+      "Ioannina1866 · Esther Kofino, widow of Solomon Ovadia, and son Judah"
+    ],
+    "type": "L",
+    "kind": "index",
+    "event": "1866-07-10",
+    "written": null,
+    "people": [],
+    "relations": [],
+    "families": [
+      "Matsa",
+      "Kofina"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "Kedem/Bidspirit historical Judaica auction lot 167822; transcription of plaque3 in JMG belt group",
+    "text": [
+      "התעתיק מציין אסתר אלמנת שלמה עובדיה קופינו, לזכר בנה יהודה שלמה קופינו שנפטר כ״ז תמוז תרכ״ו (10.7.1866).",
+      "Transcription names Esther widow of Solomon Ovadia Kofino, in memory of son Judah Solomon Kofino, died27 Tammuz5626 (10 Jul1866)."
+    ],
+    "notes": [
+      "תעתיק בית מכירות אינו תעודת פטירה; בתצלום קבוצתי הכתב לא קריא לחלוטין, מקור עצמו דרוש. מועד ההקדשה אינו בהכרח מועד הפטירה. לא הוכח קשר לצדיק שמואל עובדיה, למרות שם האב המשוער. אין פרסום צילום.",
+      "Auction transcription not death act; group photo not fully legible, original needed. Dedication date not necessarily death date. No kinship to Tzadik Samuel Ovadia despite patronymic possibility. No photo republished."
+    ],
+    "links": {
+      "Auction lot transcription": "https://il.bidspirit.com/ui/lotPage/kedem/source/catalog/auction/36530/lot/167822/view"
+    },
+    "related": [
+      "MN-1848-L-Kofini-Leah-Elijah"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "אלמנת ... שלמה עובדיה קופינו ... בנה ... יהודה שלמה קופינו",
+    "researchAssessment": {
+      "delay": [
+        "תאריך פטירה בכתובת, אין תאריך הקדשה מדויק.",
+        "Death date in inscription; dedication date not specified."
+      ],
+      "evidence": [
+        "תעתיק מקור משני; זוג ובן מתוארים, לא חיבור לעץ.",
+        "Secondary transcription of primary object, household named but unlinked."
+      ]
+    }
+  },
+  {
+    "id": "MN-1918-P-Trikala-Theatre",
+    "title": [
+      "טריקלה · 5/18.5.1918: משה נגרין ודוד עזרא בתיאטרון היהודי",
+      "Trikala · 5/18 May 1918: Moses Negrin and David Ezra in Jewish theatre"
+    ],
+    "type": "P",
+    "kind": "secondary",
+    "event": "1918-05-18",
+    "written": "1987–1988",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Negrin",
+      "Ezra"
+    ],
+    "places": [
+      "Trikala"
+    ],
+    "source": "KIS Chronika no98 Dec1987–Jan1988 p21, historical photo and names caption; references Tharros1/6 May1918",
+    "text": [
+      "כיתוב תצלום קבוצתי מתוארך5.5.1918 מציין בשורה שלישית משה נגרין ודוד עזרא זה לצד זה. מאמר מאוחר מתאר את משה נגרין בין שחקני הלהקה שנספו בשואה.",
+      "Caption to dated group photograph of 5 May1918 names Moses Negrin and David Ezra together in third row. Later article lists Moses among the troupe members murdered in Holocaust."
+    ],
+    "notes": [
+      "כיתוב תצלום מאוחר מציג את משה נגרין ודוד עזרא במסגרת אותה להקת תיאטרון. לפי דיווח עיתון Θάρρος 1/14 ו־6/19 במאי1918, ההצגה התקיימה שבת5.5 יוליאני=18.5 גרגוריאני. כתבות העיתון מאמתות אירוע היסטורי, לא את שמות נגרין/עזרא (אינם נזכרים בהן). אין הוכחת קשר משפחתי או זהות כמשה הכובען. צילום לא הועתק, זכויות המקור לא מאפשרות להניח היתר.",
+      "Later photo caption names Moissis Negrin and David Ezra within the theatre group. Tharros issues1/14 and6/19 May1918 establish the performance Saturday5 May Julian=18 May Gregorian. The newspaper corroborates event, not names Negrin/Ezra (not mentioned there). No proof of kinship or identity as Moissis the hat maker. Photo not copied; rights unclear."
+    ],
+    "links": {
+      "KIS article and original photograph": "https://www.kis.gr/scanned_small/T098small.pdf#page=21"
+    },
+    "related": [
+      "MN-2010-R-Trikala-Matathia-Negrin",
+      "MN-1918-P-Tharros-Athalia-Announcement",
+      "MN-1918-P-Tharros-Athalia-Review",
+      "MN-1918-P-Tharros-Athalia-Announcement",
+      "MN-1918-P-Tharros-Athalia-Review"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "Μωυσής Νεγρίν · Δαυίδ Έσδρας",
+    "researchAssessment": {
+      "delay": [
+        "הצילום מ־5/18.5.1918; כיתוב פורסם כ־70 שנים אחר כך. מודעת Θάρρος 1/14.5 פורסמה 4 ימים לפני ההצגה וביקורת6/19.5 למחרת; אינן מזהות את המצולמים.",
+        "Photo5/18 May1918, caption c70 years later. Tharros announcement1/14 May was four days before the performance, review6/19 May one day after. Neither identifies the photographed people."
+      ],
+      "evidence": [
+        "צילום מקורי עם זיהוי מאוחר, ההצגה אומתה בעיתונות בת הזמן אך זיהוי האנשים לא. לא ראיית קרבה.",
+        "Historical photo with retrospective caption; contemporary press independently corroborates event, not identities or kinship."
+      ]
+    },
+    "publication": {
+      "journal": "Chronika (KIS)",
+      "issue": "98 (Dec 1987–Jan 1988)",
+      "page": "PDF 21",
+      "date": "1987?"
+    }
+  },
+  {
+    "id": "MN-1875-L-Ezra-Negrin-Publishing",
+    "title": [
+      "סלוניקי 1874–75 · עזרא מ׳ נגרין, פרסומי מנהג יואנינה וארטה",
+      "Salonica1874–75 · Ezra M. Negrin, liturgical publications"
+    ],
+    "type": "L",
+    "kind": "index",
+    "event": "1874–1875",
+    "written": null,
+    "people": [],
+    "relations": [],
+    "families": [
+      "Negrin",
+      "Ezra"
+    ],
+    "places": [
+      "Salonica",
+      "Ioannina",
+      "Arta"
+    ],
+    "source": "Jewish Museum of Greece three liturgical works catalogue; Kedem catalogue CA12 p36",
+    "text": [
+      "המוזיאון מתעד שלושה חיבורים שנדפסו בסלוניקי תרל״ה, שיר השירים, פרקי אבות ופזמוני פורים, הקשורים לעזרא מ׳ נגרין. קטלוג מכירה מציין מנהג יאנינה וארטה.",
+      "Museum catalogue lists three 5635 publications in Salonica associated with Ezra M. Negrin: Song of Songs, Pirkei Avot and Purim songs; auction catalogue identifies Ioannina and Arta customs."
+    ],
+    "notes": [
+      "כאן עזרא שם פרטי ולא ראיה לקשר בין שתי משפחות; נינרין/ניגרין קריאת כתיב מסויגת, לא נבדק דף שער ברזולוציה מספקת. זכויות צילום לא הובררו.",
+      "Ezra is given name here, not family link. Spelling Ninrin/Nigrin uncertain pending original title page. Image rights unresolved."
+    ],
+    "links": {
+      "Song of Songs": "https://artifacts.jewishmuseum.gr/artifacts/shir-ha-shirim-song-of-songs-2/",
+      "Pirkei Avot": "https://artifacts.jewishmuseum.gr/artifacts/pirkei-avot-sayings-of-the-fathers-16/",
+      "Purim songs": "https://artifacts.jewishmuseum.gr/artifacts/pizmonim-shel-purim-purim-songs-2/",
+      "Auction catalogue p36": "https://bo-kedem.s3.eu-central-1.amazonaws.com/files/PDF/catalog-CA-12.pdf#page=36"
+    },
+    "related": [
+      "MN-1845-L-Negrin-Plaque"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": null,
+    "researchAssessment": {
+      "delay": [
+        "שנת דפוס לפי קטלוג; אין מועד אישי.",
+        "Print year per catalogue; no individual vital event."
+      ],
+      "evidence": [
+        "קטלוגים, לא תעודת יוחסין; עתיק יחסית ומתעד מרחב קהילה.",
+        "Catalogues, not lineage; contextual community evidence."
+      ]
+    }
+  },
+  {
+    "id": "MN-1866-M-Stamo-Matsa-Ioannina",
+    "title": [
+      "יואנינה תרכ״ו · נוסח כתובת שטאמו בת אליה מצה",
+      "Ioannina5626 · Printed ketubbah of Stamo daughter of Elijah Matsa"
+    ],
+    "type": "M",
+    "kind": "secondary",
+    "event": "1865–1866",
+    "written": "1945",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "Yaakov Moshe Toledano, שריד ופליט, 1945 pp33–34, HebrewBooks22994, Otzar143197",
+    "text": [
+      "נוסח מודפס של כתובה כמנהג יאנינא תרכ״ו (1865–66), ביום שישי, תאריך יום וחודש הושמט. חתן מתתיה בן מיכאל מתתיה נ״ע, הכלה שטאמו בת אליה מצה. שני עדי כתובה מתתיה משה דוד ושמואל יצחק; עדי הצהרה מתתיה משה דוד ויהודה משה.",
+      "Published ketubbah formula from Ioannina5626 (1865–66), Friday, day/month omitted. Groom Mattathia son of Michael Mattathia, deceased; bride Stamo daughter of Elijah Matsa. Ketubbah witnesses Mattathia Moses David and Samuel Isaac; declaration witnesses Mattathia Moses David and Judah Moses."
+    ],
+    "notes": [
+      "שלושה חוקרים קראו את הדפוס; המחבר מציין בפירוש שבצד החתן והעדים נכתבו שמות אב וסב במקום שם משפחה. לכן אין לזהות את החתן עם משפחת Matathia של נגרין. זיקה היסטורית לשם מצה; לא קשר מוכח למשה/חיים. הספר מוגן, לא נשמר צילום, קישור וציטוט שמי קצר בלבד.",
+      "Three readers verified print; author explicitly notes groom and witnesses use father/grandfather patronymics rather than family surnames. Do not identify groom with Negrin's Matathia branch. Historical Matsa name, no proven Moses/Haim link. Copyrighted print; no image retained."
+    ],
+    "links": {
+      "Otzar p33": "https://tablet.otzar.org/#/book/143197/p/33/t/1/fs/0/start/0/end/0/c",
+      "Otzar p34": "https://tablet.otzar.org/#/book/143197/p/34/t/1/fs/0/start/0/end/0/c",
+      "HebrewBooks library (bibliographic reference, see source)": "https://hebrewbooks.org/"
+    },
+    "related": [
+      "MN-1822-M-Matsa-Finzi-Kastoria",
+      "MN-1756-L-Matsa-Codex",
+      "MN-1725-M-Corfu-Moses-Shabetai-Matsa"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "שטאמו ... בת ... אליה מצה",
+    "researchAssessment": {
+      "delay": [
+        "נוסח כתובה משנת תרכ״ו נדפס ב1945, כ־79–80 שנים לאחריו; אין תאריך רישום אזרחי.",
+        "Ketubbah dated5626 reproduced1945 c79–80 years later; civil registration unknown."
+      ],
+      "evidence": [
+        "תעתיק מודפס נקרא חזותית בשתי מהדורות דיגיטליות של אותו ספר (לא שתי עדויות עצמאיות), מקור כתב יד לא נקרא.",
+        "Visually checked printed transcription in two viewers of same book, not independent; manuscript unread."
+      ]
+    }
+  },
+  {
+    "id": "MN-1869-L-Ioannina-Fire-Kofino",
+    "title": [
+      "יואנינה תרכ״ט · איגרת סיוע לאחר השריפה וחותמי קופינו",
+      "Ioannina5629 · Fire-relief appeal and Kofino signatories"
+    ],
+    "type": "L",
+    "kind": "secondary",
+    "event": "1869-08-10",
+    "written": "1869-09-01",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Kofina",
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina",
+      "Alexandria"
+    ],
+    "source": "Yaakov Moshe Toledano, שריד ופליט 1945 pp34–35; HebrewBooks22994/Otzar143197; Greek retelling Chronika127 (1993)",
+    "text": [
+      "דפוס מכתב מגייס סיוע לאחר שרפת יאנינא, 3 אלול תרכ״ט (10.8.1869), חתום כ״ה בחודש רחמים תרכ״ט (1.9.1869). ארבעה חותמים: דוד מתתיהו הלוי, משה אריאל קופינו [קריאה חלופית קוסינו], שמואל כהן, אליהו מנחם קופינו [קוסינו?]; הרב חיים שמואל הלוי מאשר.",
+      "Printed Ioannina fire-relief appeal after3 Elul5629 (10 Aug1869), dated25 Elul (1 Sep1869). Signatories David Matityahu Halevi, Moses Ariel Kofino [alternate Kosino reading], Samuel Cohen, Elijah Menahem Kofino [Kosino?]; Rabbi Haim Samuel Halevi certifies."
+    ],
+    "notes": [
+      "שני חוקרים קראו קופינו; אחד מסויג קוסינו, רכז בחן גם הוא ומעדיף קופינו. אליהו מנחם מהווה מועמד חזק לאליה מנחם בעל לאה בהקדשה1848 (שם כפול, עיר, פער21 שנים), לא זיהוי ודאי. תרגום יווני1993 מציין1870; המקור העברי תרכ״ט וחלק מקורות יווניים1869 עדיפים. לא חתימות מקוריות אלא תעתיק1945; זכויות הספר, קישור בלבד.",
+      "Two readers favor Kofino, one uncertain Kosino; central visual inspection favors Kofino. Elijah Menahem strong candidate for Leah’s husband on1848 plaque, same double name and locality21 years apart, no definitive match. Greek 1993 retelling says1870; Hebrew5629 and separate Greek histories support1869. Printed transcription1945, not autograph, no photo retained."
+    ],
+    "links": {
+      "Otzar p35": "https://tablet.otzar.org/#/book/143197/p/35/t/1/fs/0/start/0/end/0/c",
+      "Greek retelling Chronika127 p21": "https://www.kis.gr/scanned/T127.pdf#page=21",
+      "Historical study p187": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/6538/1/338.642-09495%20%CE%A0%CE%91%CE%A0.pdf#page=188",
+      "HebrewBooks library (bibliographic reference, see source)": "https://hebrewbooks.org/"
+    },
+    "related": [
+      "MN-1848-L-Kofini-Leah-Elijah",
+      "MN-1866-L-Kofino-Esther-Judah"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "משה אריאל קופינו · אליהו מנחם קופינו (קריאה מסויגת)",
+    "researchAssessment": {
+      "delay": [
+        "22 ימים בין השריפה לאיגרת לפי הלוח העברי; הדפסה1945 מאוחרת בכ־76 שנים.",
+        "22 days from fire to appeal per Hebrew dates; print1945 about76 years later."
+      ],
+      "evidence": [
+        "קריאה חזותית של התעתיק והצלבת שני מקורות, זהות עם הקדשת1848 סבירה בלבד; לא גשר מוכח לעץ.",
+        "Visual transcription and contextual corroboration, possible/strong match to1848 dedication only; no proven family bridge."
+      ]
+    }
+  },
+  {
+    "id": "MN-1918-P-Tharros-Athalia-Announcement",
+    "title": [
+      "טריקלה · ΘΑΡΡΟΣ 1/14.5.1918, הודעה על הצגת עתליה",
+      "Trikala · Tharros1/14 May1918, Athalia announcement"
+    ],
+    "type": "P",
+    "kind": "primary",
+    "event": "1918-05-18",
+    "written": "1918-05-14",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Negrin",
+      "Ezra"
+    ],
+    "places": [
+      "Trikala"
+    ],
+    "source": "Hellenic Parliament Library periodical ΘΑΡΡΟΣ Trikala1918, issue1 May Julian p2, scan left 8268431",
+    "text": [
+      "הודעת עיתון 1 במאי 1918 (יוליאני) מתארת הצגה חובבנית של צעירי הקהילה היהודית בשבת הקרובה באולם Panellinion, המחזה עתליה מאת ראסין, תרומות לנפגעי המלחמה היהודים בארץ ישראל. מרבית השחקנים הופיעו בשנה הקודמת באסתר. אין שמות נגרין או עזרא.",
+      "1 May1918 Julian announcement describes Jewish youth amateur performance the coming Saturday at Panellinion, Racine's Athalia benefiting Jewish war victims in Palestine. Many performers appeared in Esther the previous year. No Negrin/Ezra names."
+    ],
+    "notes": [
+      "תאריך1.5 יוליאני=14.5 אזרחי מודרני, שבת5.5=18.5. העיתון אינו מזהה את המשתתפים שבתצלום המאוחר. תנאי ספריית הפרלמנט §6(c) עיון בלבד, אין הורדה או שמירת צילום גם לפרטי.",
+      "Julian1 May=14 May Gregorian, Saturday5 May=18 May. Newspaper does not identify later caption's participants. Parliament library terms §6(c) view-only, no downloads or saved images even privately."
+    ],
+    "links": {
+      "Original spread scan": "https://digitallib.parliament.gr/main.asp?current=8268431",
+      "Terms of use": "https://digitallibrary.parliament.gr/en/terms",
+      "1918 newspaper volume": "https://digitallib.parliament.gr/library.asp?item=37977"
+    },
+    "related": [
+      "MN-1918-P-Trikala-Theatre",
+      "MN-1918-P-Tharros-Athalia-Review"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "τὸ προσεχὲς Σάββατον εἰς τὸ «Πανελλήνιον»",
+    "researchAssessment": {
+      "delay": [
+        "ארבעה ימים לפני האירוע.",
+        "Four days before performance."
+      ],
+      "evidence": [
+        "עיתון בן התקופה נבדק חזותית, אין הוכחה לשמות או קרבה.",
+        "Contemporary newspaper visually checked; names/kinship not established."
+      ]
+    },
+    "publication": {
+      "journal": "ΘΑΡΡΟΣ (Tharros, Trikala)",
+      "issue": "1 May 1918 Julian",
+      "page": "2",
+      "date": "1918-05-14"
+    }
+  },
+  {
+    "id": "MN-1918-P-Tharros-Athalia-Review",
+    "title": [
+      "טריקלה · ΘΑΡΡΟΣ 6/19.5.1918 סקירת הצגת עתליה",
+      "Trikala · Tharros6/19 May1918, review of Athalia"
+    ],
+    "type": "P",
+    "kind": "primary",
+    "event": "1918-05-18",
+    "written": "1918-05-19",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Negrin",
+      "Ezra"
+    ],
+    "places": [
+      "Trikala"
+    ],
+    "source": "Hellenic Parliament Library ΘΑΡΡΟΣ issue6 May1918 Julian p2, scan129 left 8268436",
+    "text": [
+      "כתבת העיתון מתארת את ההצגה שנערכה אתמול בידי צעירי היהודים המקומיים; בין השחקנים שצוינו יום טוב יקואל ואסיר משה, נינה יקואל ואחרים. אין נגרין/עזרא בשמות שצוינו.",
+      "Review records yesterday's Athalia performance by local Jewish youth. Names noted include Yomtov Yakouel/Asir Moisis, Nina Yakouel and others. No Negrin/Ezra named."
+    ],
+    "notes": [
+      "על העיתון מודפס Κυριακή 6 Μαΐου 1918 (יום א׳); תאריך גרגוריאני19.5. לפיכך 5.5 בלוח המקומי=18.5. שתי הכתבות מאמתות את האירוע העצמאי, לא את השמות בכיתוב המאוחר. זכויות §6(c), אין שמירה.",
+      "Printed Sunday6 May1918, corresponding to Gregorian Sunday19 May; performance5 May Julian=18 May Gregorian. Two contemporary accounts corroborate event, not named people in later caption. Terms §6(c) prohibit storage."
+    ],
+    "links": {
+      "Original review scan": "https://digitallib.parliament.gr/main.asp?current=8268436",
+      "Terms": "https://digitallibrary.parliament.gr/en/terms"
+    },
+    "related": [
+      "MN-1918-P-Trikala-Theatre",
+      "MN-1918-P-Tharros-Athalia-Announcement"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "ἐδόθη χθὲς ἡ ἐρασιτεχνικὴ παράστασις",
+    "researchAssessment": {
+      "delay": [
+        "יום לאחר ההצגה.",
+        "One day after performance."
+      ],
+      "evidence": [
+        "דיווח בן הזמן ויום בשבוע מאומתים; אינם ראיה לקרבה משפחתית.",
+        "Contemporary report and weekday control; not evidence of kinship."
+      ]
+    },
+    "publication": {
+      "journal": "ΘΑΡΡΟΣ (Tharros, Trikala)",
+      "issue": "6 May 1918 Julian",
+      "page": "2",
+      "date": "1918-05-19"
+    }
+  },
+  {
+    "id": "MN-1725-M-Corfu-Moses-Shabetai-Matsa",
+    "title": [
+      "כתובה מקורפו · משה בן שבתי מצא ושטאמו בת אליהו ויוואנטי, 1725 (ענף לא משויך)",
+      "Corfu ketubah · Moses son of Shabetai Mazza and Stamou daughter of Eliyahu Vivante, 1725 (unlinked branch)"
+    ],
+    "type": "M",
+    "kind": "primary",
+    "event": "1725-04-13",
+    "written": "1725-04-13",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Corfu"
+    ],
+    "source": "Jewish Theological Seminary Library KET 41; Columbia University Libraries Online Exhibitions, Ketubah Corfu 1725, high-resolution original visually read; exhibit identification corroborated 28 Dec 2026",
+    "text": [
+      "בכתובה מקורית מקורפו משישי, שלהי ניסן שהוא ראש חודש אייר, שנת5485 (30 ניסן, 13.4.1725), נזכרים משה מצא, בנו של שבתי מצא המוכתר בתואר הזקן הישיש, והכלה שטאמו בת אליהו Vivante. זיהוי הכלה ושם משפחת אביה לפי תעתיק מוסדי; כתב היד אכן כולל שמות משה ושבתי מצא, שם שטאמו ואליהו. השורה המשלימה משמאל נכתבה כנראה למחרת כמנהג המקומי לפי תיאור האוסף.",
+      "Original marriage contract in Corfu, Friday last day of Nisan, Rosh Chodesh Iyar, 5485 (30 Nisan, 13 Apr1725), naming Moses Matsa son of elder Shabetai Matsa and Stamou daughter of Eliyahu Vivante. Bride and paternal surname corroborated by institutional identification; names of Moses/Shabetai Mazza, Stamou and Eliyahu visually read. According to the exhibit, lower-left notation is customarily added the next day."
+    ],
+    "notes": [
+      "הקריאה החזותית מאשרת שם משפחה בשני דורות; התואר 'הזקן הישיש' מעיד על גיל מבוגר אבל לא קובע שנת לידה או שהאב נכח/חי. סיומת התואר מסויגת; השם Vivante לפי תעתיק קולומביה. סביר ששבתי נולד במאה ה־17, לא הכרעה. אין חיבור מוכח למשפחת אביב, או למנחם/אהרן מצא1572–80. קטלוג התערוכה כולל12 כתובות, רק זו Mazza בשמות המפורטים. אין רישיון ספציפי לצילום JTS, לא נשמר או הועתק; קישור בלבד.",
+      "Visual reading confirms surname across two generations. 'Elder' epithet indicates advanced age but neither exact birth year nor presence/life status. Honorific ending uncertain; Vivante from Columbia’s identification. Shabetai may have been born in the 17th century, not established. No bridge to Aviv's branch or Menahim/Aron1572–80. Exhibit lists12 ketubbot, only this one explicitly Mazza. No specific image license; no saved/reproduced image, links only."
+    ],
+    "links": {
+      "JTS KET 41 · institutional item": "https://online-exhibitions.library.columbia.edu/exhibits/show/jews_corfu/item/13000",
+      "Institutional exhibit and names": "https://online-exhibitions.library.columbia.edu/exhibits/show/jews_corfu/ketubbot",
+      "Original image (view only; rights unclear)": "https://online-exhibitions.library.columbia.edu/files/original/981604da2fdf7ec402dc76dda31d3cd3.jpg",
+      "Columbia rights policy": "https://library.columbia.edu/about/policies/copyright-online-collections.html"
+    },
+    "related": [
+      "MN-1866-M-Stamo-Matsa-Ioannina",
+      "MN-1577-L-Corfu-Aron-Menahem-Brothers"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "משה מצא … בן הזקן הישיש … שבתי מצא",
+    "researchAssessment": {
+      "delay": [
+        "תאריך כתובה פנימי 13.4.1725; לפי התערוכה הוסף נספח למחרת, לא נספר דיווח מאוחר ללא הוכחה.",
+        "Internal date 13 Apr1725; exhibit notes next-day annotation, no evidence of later reporting."
+      ],
+      "evidence": [
+        "תצלום כתב היד נבדק חזותית, השמות והתאריך אושרו בקטלוג המוסדי והמרת לוח עצמאית. זהו תיעוד הורות מפורש של ענף היסטורי, אך אינו קשר למשפחה שלנו.",
+        "Primary manuscript image visually read; institutional catalogue and independent calendar check align names/date. Direct father-son evidence for an historical family, no proof of connection to this tree."
+      ]
+    }
+  },
+  {
+    "id": "MN-1948-L-Simha-Samuel-Tovil-Mantle",
+    "title": [
+      "אתונה · הקדשת מעיל תורה משמחה שמואל טוביל, ראש השנה תש״ט (זיהוי משפחתי מסויג)",
+      "Athens · Torah mantle dedicated by Simhah Samuel Tovil, Rosh Hashanah 5709 (family candidate)"
+    ],
+    "type": "L",
+    "kind": "primary",
+    "event": "1948-10-04?",
+    "written": "1948-10-04?",
+    "people": [
+      {
+        "person": "simha_tubil",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "relations": [],
+    "families": [
+      "Negrin"
+    ],
+    "places": [
+      "Athens",
+      "Volos"
+    ],
+    "source": "Jewish Museum of Greece textile 81.18, Meil; original photographed inscription visually examined by researcher; museum catalogue and rights verified 28 Dec 2026",
+    "text": [
+      "מעיל תורה שנועד לבית הכנסת בית שלום באתונה. המוזיאון מתאר הקדשה של שמחה שמואל טוביל לבניה; בכתב הרקום ברור השם ״שמחה שמואל טוויל״ ושמות חיים ואברהם. שמות נוספים אינם מפורטים כאן מטעמי פרטיות. ראש השנה תש״ט, 4–5.10.1948. משמעות ההצלה המדויקת מסויגת; לא ידוע מה אירע לבנים.",
+      "Torah mantle for Beth Shalom synagogue, Athens. Museum describes dedication by Simha Samuel Tovil to her sons; embroidered name Simha Samuel Tovil and names Haim and Abraham are visible. Additional names omitted for privacy. Rosh Hashanah5709, 4–5 Oct1948. Exact wording of rescue uncertain, no inference about sons' fate."
+    ],
+    "notes": [
+      "השם שמחה/שמואל ושמות חיים ואברהם מתיישבים במובהק עם מרשם אתונה1945 ותיעוד משפחתי מאוחר. שם הנעורים אינו במעיל; זהות שמחה עם אפתימיה ברישום1945 סבירה מאוד אך לא הוכחה כתובה של שם נעורים. אין להסיק אירוע הצלה או מספר הילדים מהכיתוב בלבד. זכויות JMG, קישור למקור בלבד.",
+      "Simha/Samuel and Haim/Abraham strongly agree with 1945 Athens registry and later family evidence. No maiden name on mantle; identifying Simha with Euthymia1945 very probable but not direct maiden-name proof. Do not infer rescue event or exact number of children from inscription. JMG rights, link only."
+    ],
+    "links": {
+      "JMG artefact and rights": "https://artifacts.jewishmuseum.gr/artifacts/meil-9/"
+    },
+    "related": [
+      "MN-2010-R-Trikala-Matathia-Negrin",
+      "MN-1821-L-Tovil-Larissa-History",
+      "MN-1945-R-Athens-Tovil-Household21"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "מאת שמחה שמואל טוויל … חיים אברהם … ראש השנה התש״ט",
+    "researchAssessment": {
+      "delay": [
+        "הקדשה מראש השנה תש״ט, 4–5.10.1948; תאריך ההצלה אינו מצוין ולכן אין לחשב עיכוב.",
+        "Dedication at Rosh Hashanah5709, 4–5 Oct1948; underlying rescue date unstated, delay unquantifiable."
+      ],
+      "evidence": [
+        "השם שמחה/שמואל ושמות חיים ואברהם מתיישבים במובהק עם מרשם אתונה1945 ותיעוד משפחתי מאוחר. שם הנעורים אינו במעיל; זהות שמחה עם אפתימיה ברישום1945 סבירה מאוד אך לא הוכחה כתובה של שם נעורים. אין להסיק אירוע הצלה או מספר הילדים מהכיתוב בלבד. זכויות JMG, קישור למקור בלבד.",
+        "Simha/Samuel and Haim/Abraham strongly agree with 1945 Athens registry and later family evidence. No maiden name on mantle; identifying Simha with Euthymia1945 very probable but not direct maiden-name proof. Do not infer rescue event or exact number of children from inscription. JMG rights, link only."
+      ]
+    }
+  },
+  {
+    "id": "MN-1821-L-Tovil-Larissa-History",
+    "title": [
+      "לריסה · משפחות יהודיות אחרי 1821, אזכור טוויל ונגרין (הקשר היסטורי בלבד)",
+      "Larissa · Jewish families after 1821, Tovil and Negrin surnames (historical context only)"
+    ],
+    "kind": "secondary",
+    "type": "L",
+    "event": "1821?",
+    "written": "2006",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Negrin",
+      "Ezra"
+    ],
+    "places": [
+      "Larissa"
+    ],
+    "source": "Esdras Moisis, Chronika 203 (KIS), May–June 2006 pp16–17, p16 visually examined 28 Dec 2026; later English version Sharsheret Hadorot21(2) 2007",
+    "text": [
+      "במאמר ההיסטורי מצוטט מחקר של Kalogianni על בסיס יומן הרב משה פסח: בעקבות מהפכת1821 התיישבו בלריסה 50 משפחות יהודיות מפלופונסוס, ובהן שם המשפחה Τωβίλ. במאמר גם פנקס היסטורי שהשתמר בארכיון חיים אלחנתי, המונה בין השמות Νεγρίν וטוויל. אין שמות פרטיים או תאריכי הגעת כל משפחה.",
+      "The historical article cites Kalogianni's study drawing on Rabbi Moses Pessah's diary: after the 1821 uprising, 50 named Jewish households from the Peloponnese settled in Larissa, including surname Τωβίλ. It also describes a historical family list in Haim Alhanati's archive with surnames Νεγρίν and Tovil. No given names or individual family-arrival dates."
+    ],
+    "notes": [
+      "הכתבה2006 והתרגום האנגלי2007 אינם שתי ראיות בלתי תלויות. הפנקס והיומן עצמם טרם נקראו. ראיה לשמות בקהילה, לא למוצא כל נושאי השם ולא לקשר לשמחה לבית נגרין או למשפחת אביב; לערוך חיפוש אחר פנקס אלחנתי ויומן הרב פסח. הגיליון היווני נקרא חזותית, זכויות לא הובררו, לא הועתק. המקור האנגלי חסום בבדיקת אנוש, לא נעקף.",
+      "Greek 2006 article and English 2007 version are not independent. Underlying family ledger and Pessah diary not read. Evidence of surnames in a community, not origin of all surname bearers or kinship to Simha/Aviv. Seek the underlying Alhanati and Pessah records. Greek issue visually read, rights unclear; no copy. English edition human verification blocked, not bypassed."
+    ],
+    "links": {
+      "KIS Chronika203 p16": "https://www.kis.gr/files/chronika-203.pdf#page=16",
+      "Sharsheret Hadorot English version ppIII–VI (access limited)": "https://isragen.org.il/sd/Vol21-2e.pdf#page=6"
+    },
+    "related": [
+      "MN-1948-L-Simha-Samuel-Tovil-Mantle"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "Τωβίλ · Νεγρίν",
+    "researchAssessment": {
+      "delay": [
+        "אירועים לאחר1821 לפי מקור משני מ2006 (כ־185 שנה); מועד חיבור היומן/פנקס וההגעה הפרטנית לא ידועים.",
+        "Reported after1821 in 2006 retrospective study (c185 years), original diary/ledger date and individual arrival timing unknown."
+      ],
+      "evidence": [
+        "מקור משני שנקרא חזותית בעמ׳16; לא מסמך שמי של בתי אב במועד האירוע. אין הורות או שיוך מוכחים.",
+        "Visual secondary article p16; not a named contemporary household record. No proven kinship."
+      ]
+    }
+  },
+  {
+    "id": "MN-1572-L-Corfu-Menahem-Delegates",
+    "title": [
+      "קורפו · מנחם מצא נבחר למשלחת לוונציה, 1572",
+      "Corfu · Menahem Mazza selected for delegation to Venice, 1572"
+    ],
+    "type": "L",
+    "kind": "primary",
+    "event": "1572-09-14?",
+    "written": null,
+    "people": [],
+    "relations": [],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Corfu",
+      "Venice"
+    ],
+    "source": "Columbia University Rare Book & Manuscript Library, MS X893.19 C684, copies of official documents 1572–1622/1672, folio4r, Internet Archive scan n18/79; original manuscript copy visually read 28 Dec 2026",
+    "text": [
+      "ברשימת נציגים נבחרים באספת יהודי קורפו לשליחה לוונציה (״Lista Huomeni eletti nella congregacion delli Hebrei di Corfu per mandar à Venetia״), שלושת השמות הראשונים: Menahem Mazza, Giosef Carton, Menahem de Consolo. המקור כולל אזכור מכתב מ־19 ביוני. הקטלוג מזהה את קבוצת הדפים1–6 כעתירה 14.9.1572, עם חתימות נוספות20.10. אין לראות בסריקה את עתירת יוני עצמה.",
+      "List of delegates elected by the Jews of Corfu to go to Venice names Menahem Mazza, Giosef Carton and Menahem de Consolo. Nearby text cites a 19 June letter. Catalogue identifies the packet leaves1–6 as the 14 Sep1572 petition, with further signatures20 Oct; this is not the June petition itself."
+    ],
+    "notes": [
+      "כרך העתקים של מסמכים רשמיים, לא העצומה החתומה עצמה. התפקיד והשם מתועדים; אין יחס יוחסין או קשר לעץ הנוכחי. כתבה מאוחרת על יוני1572 מתייחסת לאותה פרשה ואינה הוכחה לשליחות נוספת. צילום התצוגה באישור זכויות המקור Columbia Public Access No Copyright–US; קרדיט מלא ליד הסריקה.",
+      "Bound copy of official documents, not the signed petition itself. Name and representative role documented, no kinship or link to present tree. Later report of June1572 concerns same affair, not proof of separate delegation. Viewer JPEG displayed under Columbia Public Access No Copyright–US; full credit by the scan."
+    ],
+    "links": {
+      "Columbia item and rights": "https://online-exhibitions.library.columbia.edu/exhibits/show/jews_corfu/item/12955",
+      "IA folio4r scan n18": "https://archive.org/details/ldpd_16612901_000/page/n18/mode/1up",
+      "KIS Chronika1992 PDF29": "https://www.kis.gr/scanned_small/T123small.pdf#page=29"
+    },
+    "related": [
+      "MN-1577-L-Corfu-Aron-Menahem-Brothers"
+    ],
+    "scan": "scans/MN-1572-L-Corfu-Menahem-Delegates.jpg",
+    "signatures": null,
+    "transcript": "Menahem Mazza / Giosef Carton / Menahem de Consolo",
+    "researchAssessment": {
+      "delay": [
+        "מכתב מוקדם19.6.1572; לפי קטלוג קבוצת הדפים עתירה14.9.1572; חתימות20.10.1572. מועד העתקה לא ידוע.",
+        "Earlier letter19 June1572; catalogue dates packet14 Sep1572 and further signatures20 Oct1572. Copying date unknown."
+      ],
+      "evidence": [
+        "כרך העתקים של מסמכים רשמיים, לא העצומה החתומה עצמה. התפקיד והשם מתועדים; אין יחס יוחסין או קשר לעץ הנוכחי. כתבה מאוחרת על יוני1572 מתייחסת לאותה פרשה ואינה הוכחה לשליחות נוספת.",
+        "Bound copy of official documents, not the signed petition itself. Name and representative role documented, no kinship or link to present tree. Later report of June1572 concerns same affair, not proof of separate delegation."
+      ]
+    },
+    "scanCredit": [
+      "Columbia University Libraries, Rare Book & Manuscript Library, X893.19 C684, דף4r, Internet Archive n18; Public Access No Copyright — US",
+      "Columbia University Libraries, Rare Book & Manuscript Library, X893.19 C684, folio4r, Internet Archive n18; Public Access No Copyright — US"
+    ],
+    "scanCreditUrl": "https://online-exhibitions.library.columbia.edu/exhibits/show/jews_corfu/item/12955",
+    "scanCreditLabel": [
+      "מקור וזכויות Columbia",
+      "Columbia source and rights"
+    ]
+  },
+  {
+    "id": "MN-1577-L-Corfu-Aron-Menahem-Brothers",
+    "title": [
+      "קורפו · צו ונציאני 28.10.1577: אהרן ומנחם מצא אחים",
+      "Corfu · Venetian decree 28 Oct1577: Aron and Menahem Mazza were brothers"
+    ],
+    "type": "L",
+    "kind": "primary",
+    "event": "1577-10-28",
+    "written": null,
+    "people": [],
+    "relations": [],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Corfu",
+      "Venice"
+    ],
+    "source": "Columbia University Rare Book & Manuscript Library MS X893.19 C684, folio7v–8r, Internet Archive n25–26; Venetian decree dated28 Oct1577 (original local calendar), manuscript copy date unknown; visual reading by two researchers 28 Dec 2026",
+    "text": [
+      "הצו מורה לכבד זכויות קהילת היהודים של קורפו ולמנוע הטרדה של ״Aron et Menechem Mazza Hebrei fratelli habitanti in Corfù״ — אהרן ומנחם מצא, יהודים אחים תושבי קורפו — ושל נציגיהם בניגוד לזכויות שהוענקו להם. סוף הצו בדף8r: 28 באוקטובר, MDLXXvij (1577), בארמון הדוג׳ה. לפני הרפורמה הגרגוריאנית; התאריך נשמר כפי שנרשם.",
+      "Decree instructs officials to respect privileges of Corfu's Jewish community and in particular protect Aron and Menechem Mazza, Jewish brothers residing in Corfu, and their authorized representatives from harassment contrary to those privileges. End folio8r dates it 28 Oct MDLXXvij (1577), in the Ducal Palace. Pre-Gregorian reform, date retained as written."
+    ],
+    "notes": [
+      "שני חוקרים קראו fratelli במפורש: אחאות אהרן ומנחם מתועדת, ללא הורה או תאריכי לידה. התאמה למנחם1572 ואהרן1578/80 בשם, מקום ותקופה היא סבירה; אין הוכחה שזהו אהרן אב דוד1618 או קשר לשבתי1725 או למשפחת אביב. הכרך הוא העתק היסטורי, לא חתימת האחים; תאריך ההעתקה לא ידוע. צילום התצוגה באישור זכויות המקור Columbia Public Access No Copyright–US; קרדיט מלא ליד הסריקה.",
+      "Two readers verified fratelli: Aron and Menahem's brotherhood documented, no parent/birth dates. Probable match to names1572 and1578/80 by town/time, not proof Aron father of David1618 nor any connection to Shabetai1725 or present family. Historical copy, not brothers' signature; copying date unknown. Viewer JPEG displayed under Columbia Public Access No Copyright–US; full credit by the scan."
+    ],
+    "links": {
+      "Columbia item and rights": "https://online-exhibitions.library.columbia.edu/exhibits/show/jews_corfu/item/12955",
+      "IA folio7v n25, brothers": "https://archive.org/details/ldpd_16612901_000/page/n25/mode/1up",
+      "IA folio8r n26, date": "https://archive.org/details/ldpd_16612901_000/page/n26/mode/1up",
+      "IA manuscript index n6": "https://archive.org/details/ldpd_16612901_000/page/n6/mode/1up"
+    },
+    "related": [
+      "MN-1572-L-Corfu-Menahem-Delegates",
+      "MN-1725-M-Corfu-Moses-Shabetai-Matsa"
+    ],
+    "scan": "scans/MN-1577-L-Corfu-Mazza-Brothers.jpg",
+    "scanCredit": [
+      "Columbia University Libraries, X893.19 C684, דף7v, IA n25 · Public Access No Copyright–US",
+      "Columbia University Libraries, X893.19 C684, folio7v, IA n25 · Public Access No Copyright–US"
+    ],
+    "scanCreditUrl": "https://online-exhibitions.library.columbia.edu/exhibits/show/jews_corfu/item/12955",
+    "signatures": null,
+    "transcript": "particularmente Aron et Menechem Mazza Hebrei fratelli habitanti in Corfù",
+    "researchAssessment": {
+      "delay": [
+        "הצו מתוארך28.10.1577; מועד העתקתו לכרך לא ידוע. אין תאריך קשר אחאות/לידה נפרד.",
+        "Decree dated28 Oct1577; copying date to bound volume unknown; no separate birth/kinship date."
+      ],
+      "evidence": [
+        "שני חוקרים קראו fratelli במפורש: אחאות אהרן ומנחם מתועדת, ללא הורה או תאריכי לידה. התאמה למנחם1572 ואהרן1578/80 בשם, מקום ותקופה היא סבירה; אין הוכחה שזהו אהרן אב דוד1618 או קשר לשבתי1725 או למשפחת אביב. הכרך הוא העתק היסטורי, לא חתימת האחים; תאריך ההעתקה לא ידוע.",
+        "Two readers verified fratelli: Aron and Menahem's brotherhood documented, no parent/birth dates. Probable match to names1572 and1578/80 by town/time, not proof Aron father of David1618 nor any connection to Shabetai1725 or present family. Historical copy, not brothers' signature; copying date unknown."
+      ]
+    },
+    "scanCreditLabel": [
+      "מקור וזכויות Columbia",
+      "Columbia source and rights"
+    ]
+  },
+  {
+    "id": "MN-1592-L-Corfu-Shabetai-Mazza-Delegate",
+    "title": [
+      "קורפו · שבתי מצא כנציג הקהילה, 31.7.1592",
+      "Corfu · Shabetai Mazza as community representative, 31 Jul1592"
+    ],
+    "type": "L",
+    "kind": "primary",
+    "event": "1592-07-31",
+    "written": null,
+    "people": [],
+    "relations": [],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Corfu",
+      "Venice"
+    ],
+    "source": "Columbia University Rare Book & Manuscript Library MS X893.19 C684, folios8v/10v, Internet Archive n27/n31, 31 July1592 Venetian proceeding; manuscript copy date unknown",
+    "text": [
+      "המסמך מזכיר את ״Sabatai Mazza et David [שם משפחה לא מפוענח] Sindici et Procuratori dell’Università de gl’Hebrei habitanti in Corfù״ — שבתי מצא ודוד כנציגי קהילת יהודי קורפו. דף10v נושא תאריך 31 ביולי 1592 בארמון הדוג׳ה.",
+      "The proceeding identifies Sabatai Mazza and David (surname not securely read) as representatives and procurators of the Jewish community residing in Corfu. Folio10v dates it 31 July1592 at the Ducal Palace."
+    ],
+    "notes": [
+      "שם ותפקיד במקור היסטורי שהועתק לכרך; מועד העתקה ונוכחות לא ידועים. התעתיק המחקרי Baroutsos2010 עמ׳300 מציע David Famblaro; קריאה עצמאית של שם המשפחה טרם הוכרעה. אין זיקה מוכחת לאהרן ומנחם1577, שבתי1725 או לעץ הנוכחי. צילום התצוגה באישור זכויות המקור Columbia Public Access No Copyright–US; קרדיט מלא ליד הסריקה.",
+      "Name and role in historical copied document; copying date and presence unknown. Baroutsos2010 p300 gives David Famblaro, independently unread surname. No proven link to Aron/Menahem1577, Shabetai1725 or present family. Viewer JPEG displayed under Columbia Public Access No Copyright–US; full credit by the scan."
+    ],
+    "links": {
+      "Columbia item and rights": "https://online-exhibitions.library.columbia.edu/exhibits/show/jews_corfu/item/12955",
+      "IA folio8v n27": "https://archive.org/details/ldpd_16612901_000/page/n27/mode/1up",
+      "IA folio10v n31": "https://archive.org/details/ldpd_16612901_000/page/n31/mode/1up",
+      "Baroutsos2010 p300 (secondary reading)": "https://www.academia.edu/35059858/PRIVILEGES_LEGALITY_AND_PREJUDICE_THE_JEWS_OF_CORFU_ON_THE_WAY_TO_ISOLATION"
+    },
+    "related": [
+      "MN-1572-L-Corfu-Menahem-Delegates",
+      "MN-1577-L-Corfu-Aron-Menahem-Brothers",
+      "MN-1725-M-Corfu-Moses-Shabetai-Matsa"
+    ],
+    "scan": "scans/MN-1592-L-Corfu-Shabetai-Mazza-Delegate.jpg",
+    "scanCredit": [
+      "Columbia University Libraries, X893.19 C684, דף8v, IA n27; Public Access No Copyright–US",
+      "Columbia University Libraries, X893.19 C684, folio8v, IA n27; Public Access No Copyright–US"
+    ],
+    "scanCreditUrl": "https://online-exhibitions.library.columbia.edu/exhibits/show/jews_corfu/item/12955",
+    "signatures": null,
+    "transcript": "Sabatai Mazza et David [surname uncertain] Sindici et Procuratori dell’Università de gl’Hebrei habitanti in Corfù",
+    "researchAssessment": {
+      "delay": [
+        "מועד המסמך31.7.1592; מועד העתקתו לכרך לא ידוע.",
+        "Proceeding31 Jul1592; date of copying unknown."
+      ],
+      "evidence": [
+        "שם ותפקיד במקור היסטורי שהועתק לכרך; מועד העתקה ונוכחות לא ידועים. התעתיק המחקרי Baroutsos2010 עמ׳300 מציע David Famblaro; קריאה עצמאית של שם המשפחה טרם הוכרעה. אין זיקה מוכחת לאהרן ומנחם1577, שבתי1725 או לעץ הנוכחי.",
+        "Name and role in historical copied document; copying date and presence unknown. Baroutsos2010 p300 gives David Famblaro, independently unread surname. No proven link to Aron/Menahem1577, Shabetai1725 or present family."
+      ]
+    },
+    "scanCreditLabel": [
+      "מקור וזכויות Columbia",
+      "Columbia source and rights"
+    ]
+  },
+  {
+    "id": "MN-1981-P-Mystras-Tovil-Historical",
+    "title": [
+      "מיסטרה · יצחק בן משה טוביל במחקר היסטורי",
+      "Mystras · Itzhak son of Moses Tovil in historical study"
+    ],
+    "type": "L",
+    "kind": "secondary",
+    "event": null,
+    "written": "1981",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Negrin"
+    ],
+    "places": [
+      "Mystras"
+    ],
+    "source": "Zvi Avneri, Οι Εβραίοι του Μυστρά, Chronika40 (1981), pp3–6, p5; Greek translation of Hebrew Sefunot XI study",
+    "text": [
+      "במחקר מופיע ״Γιτσχάκ μπέν Μωσέ Τωβίλ״, יצחק בן משה טוביל. סביבת דיון הלכתית מראשית המאה ה־17, אך אין בשלב זה תאריך מדויק או זיהוי התשובה המקורית.",
+      "The study names Itzhak ben Moses Tovil. The surrounding discussion refers to early seventeenth-century responsa, but exact date and original responsum are not yet verified."
+    ],
+    "notes": [
+      "מקור מחקרי משני בלבד, אינו מוכיח זיקה לטוביל של טריקלה/וולוס, אין לשייך לעץ. דרוש קריאת מקור הלכתי מדויק. לא נשמר צילום מוגן.",
+      "Secondary study only. No demonstrated link to Trikala/Volos Tovil family; do not attach to tree. Identify and read the original responsum. No copyrighted image retained."
+    ],
+    "links": {
+      "Chronika40 p5": "https://www.kis.gr/scanned_small/T040small.pdf#page=5",
+      "Original Hebrew article catalogue": "https://www.jstor.org/stable/23416069"
+    },
+    "scan": null,
+    "signatures": null,
+    "transcript": "Γιτσχάκ μπέν Μωσέ Τωβίλ",
+    "researchAssessment": {
+      "delay": [
+        "מחקר1981, מועד המאורע המקורי לא נבדק.",
+        "Study1981; original event date unverified."
+      ],
+      "evidence": [
+        "שם ויחס בן משני; לא קשר משפחתי לעץ שלנו.",
+        "Secondary name and patronymic; no link to our tree."
+      ]
+    },
+    "related": []
+  },
+  {
+    "id": "MN-1624-L-Mystras-Eliya-Tovil-Judge",
+    "title": [
+      "מיסטרה · אליה טוביל, דיין קהילתי ב־1624 (מחקר משני)",
+      "Mystras · Eliya Tovil, community judge in 1624 (secondary study)"
+    ],
+    "type": "L",
+    "kind": "secondary",
+    "event": "1624",
+    "written": "1981",
+    "people": [],
+    "relations": [],
+    "families": [
+      "Negrin"
+    ],
+    "places": [
+      "Mystras"
+    ],
+    "source": "Zvi Avneri, Οι Εβραίοι του Μυστρά, Chronika40 (1981), pp3–6, p5; Greek translation of Hebrew Sefunot XI study",
+    "text": [
+      "במחקר אבנרי מופיע ״Κατά το έτος 1624 ... Ελιγιά Τωβίλ״; אליה טוביל היה בין חמשת הדיינים של בית הדין הקהילתי במיסטרה בשנת 1624. מקור התשובה עצמו לא אותר.",
+      "Avneri names Eliya Tovil as one of five judges of the Jewish communal court at Mystras in 1624. Original responsum not yet located."
+    ],
+    "notes": [
+      "ממצא היסטורי משני; אין תיעוד לקשר שלו ליצחק בן משה או למשפחת טוביל הנחקרת. לא לפרסם כקרוב משפחה.",
+      "Secondary historical finding; no evidence tying him to Itzhak son of Moses or the researched Tovil line. Do not publish as relative."
+    ],
+    "links": {
+      "Chronika40 p5": "https://www.kis.gr/scanned_small/T040small.pdf#page=5",
+      "Original Hebrew article catalogue": "https://www.jstor.org/stable/23416069"
+    },
+    "scan": null,
+    "signatures": null,
+    "transcript": "Κατά το έτος 1624 ... Ελιγιά Τωβίλ",
+    "researchAssessment": {
+      "delay": [
+        "מחקר1981 על אירוע1624, כ־357 שנים מאוחר יותר; המקור ההלכתי טרם אותר.",
+        "1981 study of1624 event, c357 years later; original responsum not located."
+      ],
+      "evidence": [
+        "קריאה חזותית של המקור המשני, שם/שנה/תפקיד בלבד.",
+        "Visual reading of secondary study, name/year/role only."
+      ]
+    },
+    "related": [
+      "MN-1981-P-Mystras-Tovil-Historical"
+    ]
+  },
+  {
+    "type": "L",
+    "kind": "primary",
+    "people": [],
+    "relations": [],
+    "scan": null,
+    "signatures": null,
+    "transcript": "דוד בכמ״ר אהרן מצא; בני משה ובנו ובתו",
+    "id": "MN-1618-L-David-Mazza-Lament",
+    "title": [
+      "ונציה · ״מעשה ה׳״, קינת דוד בן אהרן מצא משנת 1618",
+      "Venice · David son of Aron Mazza's 1618 lament"
+    ],
+    "event": "1618",
+    "written": "1618",
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Venice",
+      "Corfu",
+      "Zakynthos"
+    ],
+    "source": "Original Hebrew broadsheet Ma'aseh Hashem, Venice, Pietro and Lorenzo Bragadin at Giovanni Cajon, 5378/1618; Kedem auction110 lot48, 13 Oct2026; provenance Mozes Heiman Gans collection; original printed name visually verified by two researchers 28 Dec2026",
+    "text": [
+      "דף הקינה המודפס נושא כותרת ״מעשה יהוה״. החתימה: ״דוד בכמ״ר אהרן מצא״ (התואר בין השמות בקריאה מסויגת); בגוף הדף ״בני משה ובנו ובתו״, ובשורה סמוכה ״אי זאנטי המוכה במגפה״ (פענוח חלקי). לכן מתועדים ארבעה דורות: אהרן, בנו דוד, בנו משה, ובן ובת של משה שלא זוהו בשמותיהם. שלושת האחרונים נספו במגפה בזקינתוס. הדפס ונציאני שע״ח (1618).",
+      "The broadside title Ma'aseh Hashem bears a printed signature David son of Aron Mazza (honorific tentative); body reads 'my son Moses and his son and daughter' and refers to plague-stricken Zante (partly read). Four generations: Aron, son David, son Moses, his unnamed son and daughter. The latter three died in the Zakynthos epidemic. Venice 5378/1618."
+    ],
+    "notes": [
+      "מסמך ראשוני מודפס בידי המחבר בן התקופה; חתימת המחבר בדפוס, לא חתימה בכתב יד. השם אהרן מתאים לשם האח בקורפו1577 אך ללא ראיה נוספת שזה אותו אדם; גם דוד1614 מועמד חזק אך לא מיזוג אוטומטי. מסמך מדגים משפחת מצא היסטורית רב־דורית, לא שושלת אביב. בית המכירות והמחקר הביבליוגרפי של בניהו מבוססים על אותו עותק, לא עצמאיים. צילומי בית המכירות לא נשמרו או פורסמו ללא היתר; קישורים בלבד. המקור המוגדל נקרא בגוף על ידי חוקר; רכז אימת חתימה עצמאית. שני ילדים, בן ובת, ולא שני בנים. Lelli2007 p100 מזהה דוד בן אהרן בהקשר מהדורת1612; אין עדיין ודאות שהוא אהרן1577.",
+      "Contemporary author-printed original, printed rather than handwritten signature. Aron may match the Corfu brother1577 but no proof; David1614 strong candidate, no automatic merger. Historical multi-generation Matsa family, not Aviv's established pedigree. Auction and Benayahu bibliography refer to same copy, not independent. Auction image rights unclear, linked only. Enlarged body read by researcher, coordinator independently verified signature. One son and one daughter, not two sons. Lelli2007 p100 identifies David ben Aharon in1612 edition context, not proof of father being Aron1577."
+    ],
+    "links": {
+      "Kedem original item": "https://il.bidspirit.com/ui/lotPage/kedem/source/catalog/auction/77467/lot/178579/view",
+      "Image of broadsheet": "https://bidspirit-images.global.ssl.fastly.net/kedem/cloned-images/178579/001/a_ignore_q_80_w_1000_c_limit_001.jpg",
+      "Auction PDF catalogue lot48": "https://bidspirit-images.global.ssl.fastly.net/kedem/auctionDocs/553/catalog/catalog_110_-_Hebrew_-_web.pdf#page=71",
+      "Enlarged original image": "https://bidspirit-images.global.ssl.fastly.net/kedem/cloned-images/178579/001/001.jpg",
+      "Lelli 2007 p100": "https://aisg.cise.unipi.it/Materia-giudaica-2007/XII-1-2-001-pp149.pdf#page=100"
+    },
+    "related": [
+      "MN-1614-L-David-Mazza-Edition",
+      "MN-1577-L-Corfu-Aron-Menahem-Brothers",
+      "MN-1594-L-Abraham-Mazza-Zakynthos"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "הודפס1618, תאריכי הפטירות המדויקים טרם נקבעו; המחבר מעיד על קרוביו.",
+        "Printed1618; exact deaths not yet dated; author speaking of own family."
+      ],
+      "evidence": [
+        "חתימה פעמיים, גוף מהצילום המוגדל וקטלוג תומכים בקשר אב–בן–נכדים מפורש; ארבעה דורות היסטוריים. אין קשר מוכח לאהרן1577 או לשושלת אביב.",
+        "Signature independently checked twice; enlarged text and catalogue support explicit father–son–grandchildren relationship, four historical generations; no proof of link to Aron1577 or Aviv."
+      ]
+    }
+  },
+  {
+    "id": "MN-1945-R-Athens-Tovil-Household21",
+    "title": [
+      "אתונה · מרשם משפחת שמואל ואפתימיה טוביל, 1945",
+      "Athens · household register of Samuel and Euthymia Tovil, 1945"
+    ],
+    "type": "R",
+    "kind": "primary",
+    "event": null,
+    "written": "1945",
+    "people": [
+      {
+        "person": "shmuel-tovil",
+        "role": "a",
+        "probable": false
+      },
+      {
+        "person": "haim-tovil-father",
+        "role": "f",
+        "probable": false
+      },
+      {
+        "person": "sarra-tovil-mother",
+        "role": "m",
+        "probable": false
+      },
+      {
+        "person": "simha_tubil",
+        "role": "v",
+        "probable": true
+      },
+      {
+        "person": "haim-vital-tovil",
+        "role": "child",
+        "probable": true
+      },
+      {
+        "person": "avraham-mimo-tovil",
+        "role": "child",
+        "probable": true
+      }
+    ],
+    "relations": [
+      {
+        "pair": [
+          "haim-tovil-father",
+          "sarra-tovil-mother"
+        ],
+        "children": [
+          "shmuel-tovil"
+        ],
+        "probable": false
+      },
+      {
+        "pair": [
+          "shmuel-tovil",
+          "simha_tubil"
+        ],
+        "children": [
+          "haim-vital-tovil",
+          "avraham-mimo-tovil"
+        ],
+        "probable": true
+      }
+    ],
+    "families": [
+      "Negrin"
+    ],
+    "places": [
+      "Athens",
+      "Trikala",
+      "Volos"
+    ],
+    "source": "Jewish Community of Athens original family registry, 1945, p150/183 household21, JCT 02/2/02/0012 0137894, catalogue window1 Jan–31 Dec1945, Greek original visually read by two researchers on28 Dec2026; six JCT item IDs describe same page",
+    "text": [
+      "מרשם יהודי אתונה1945, משפחה21: שמואל טוביל יליד טריקלה1876, בן חיים ושרה. רעייתו אפתימיה, שם יווני המקביל לשמחה, ילידת טריקלה1886; שם אמה אנה (מדובר באם, לא בילדה). עמודת אב/בעל מציינת שמואל כבעל, לא אב. הילדים המתועדים שחייהם ההיסטוריים זוהו: חיים1910 ואברהם1916 בטריקלה. פרטי ילדים נוספים אינם מפורטים מטעמי פרטיות.",
+      "Athens Jewish registry1945, household21: Samuel Tovil born Trikala1876 son of Haim and Sarra. Wife Euthymia (Greek equivalent of Simha), born Trikala1886, daughter of mother Anna (the mother, not a child); father/husband column names Samuel as husband. Historical children identified: Haim1910 and Abraham1916 Trikala. Additional children omitted for privacy."
+    ],
+    "notes": [
+      "מקור אחד בעל שישה פריטי קטלוג, לא ראיות עצמאיות. שם אפתימיה/שמחה, שמואל והילדים חיים ואברהם תואמים חפץ1948 ועדות משפחתית, ולכן זיהוי שמחה לבית נגרין חזק מאוד אך שם נעוריה אינו נרשם בטופס. שם האם אנה אינו הוכחת זהות עם חנולה שבעץ. בחומר המשפחתי חיים1911 ואברהם1915, מול1910/1916 במרשם; תאריכי לידה מדויקים לא נקבעו. הורי שמואל מתועדים במפורש. אין צילום מקומי; JCT CC BY-NC4.0, קישור למקור.",
+      "One source with six catalogue items, not independent evidence. Euthymia/Simha, Samuel and Haim/Abraham match1948 object and family evidence, making identification with Simha née Negrin very strong but maiden surname absent from form. Mother Anna not proof of identity with Hanoula. Family-tree years1911/1915 differ from registry1910/1916; exact births not established. Samuel's parents explicit. No local image; JCT CC BY-NC4.0, source link."
+    ],
+    "links": {
+      "JCT original family register, Samuel item": "https://repository.jct.gr/en/items/287e7c12-b9d0-4925-b37b-ed0550d2869b",
+      "Repository terms": "https://repository.jct.gr/en/terms"
+    },
+    "related": [
+      "MN-1948-L-Simha-Samuel-Tovil-Mantle",
+      "MN-1947-L-Vital-Tovil-JDC-Letter"
+    ],
+    "scan": null,
+    "signatures": null,
+    "transcript": "Σαμουήλ – Χαΐμ – Σάρρα – Τρίκκαλα – 1876",
+    "researchAssessment": {
+      "delay": [
+        "מרשם1945, 29–69 שנה אחרי שנות הלידה שנמסרו עבור הדמויות המתוארות, לא ידועים תאריך דיווח מדויק או מדווח.",
+        "Registry1945, 29–69 years after stated birth years of described individuals; precise reporting date/informant unknown."
+      ],
+      "evidence": [
+        "שני חוקרים קראו את המקור; הורי שמואל מפורשים, זיהוי אפתימיה עם שמחה ונגרין חזק אך לא תיעוד שם נעורים.",
+        "Original visually checked twice; Samuel's parentage explicit; Euthymia–Simha Negrin identity strong but maiden name not recorded."
+      ]
+    }
+  },
+  {
+    "id": "MN-1947-L-Vital-Tovil-JDC-Letter",
+    "title": [
+      "וולוס · ויטאל טוביל, נציג הקהילה, מכתב 17.2.1947",
+      "Volos · Vital Tovil, community representative, letter 17 Feb1947"
+    ],
+    "type": "L",
+    "kind": "primary",
+    "event": "1947-02-17",
+    "written": "1947-02-17",
+    "people": [
+      {
+        "person": "haim-vital-tovil",
+        "role": "a",
+        "probable": true
+      }
+    ],
+    "relations": [],
+    "families": [
+      "Negrin"
+    ],
+    "places": [
+      "Volos",
+      "Athens"
+    ],
+    "source": "OPAIE JCT03/1/00/0135 0115391 scan957, original letter to AJDC 17 Feb1947, Greek visually read 28 Dec2026",
+    "text": [
+      "מכתב חתום ויטאל טוביל מ־17.2.1947, שכתב בתפקידו כנציג קהילת יהודי וולוס במועצה המרכזית.",
+      "Letter signed Vital Tovil on17 Feb1947, writing as representative of Volos Jewish community in central council."
+    ],
+    "notes": [
+      "מרשם1945 מציין חיים בן שמואל ואפתימיה; מכתב1947 ופרוטוקול KIS15.12.1949 מחזקים את התאמת השם חיים/ויטאל באותה מסגרת קהילתית. אין מסמך יחיד המזהה גם שני כינויים וגם הורים. תפקידי הקהילה הם ממצא היסטורי; אין פרסום פרטי נמען או ממליץ אחר. מקור CC BY-NC4.0, קישור בלבד.",
+      "1945 registry names Haim son of Samuel/Euthymia; 1947 letter and KIS15 Dec1949 minutes strengthen Haim/Vital identification in the communal context. No single source establishes both aliases and parentage. Historical role only; no other individual details published. CC BY-NC4.0, link only."
+    ],
+    "links": {
+      "JCT original 1947 letter": "https://repository.jct.gr/en/items/418ecacb-3004-438f-9f20-7297cd654eb9",
+      "KIS original minutes15 Dec1949 p6": "https://repository.jct.gr/en/items/64d27e7c-4b77-44e0-87d2-2752277240eb"
+    },
+    "related": [
+      "MN-1945-R-Athens-Tovil-Household21"
+    ],
+    "scan": null,
+    "signatures": [
+      "Βητάλης Τωβίλ",
+      "Vital Tovil"
+    ],
+    "transcript": "εν τη ιδιότητί μου ως αντιπροσώπου της Ισραηλιτικής Κοινότητος Βόλου",
+    "researchAssessment": {
+      "delay": [
+        "מכתב בן הזמן17.2.1947, אין אירוע מדווח נפרד.",
+        "Contemporary letter17 Feb1947; no separate event."
+      ],
+      "evidence": [
+        "מרשם1945 מציין חיים בן שמואל ואפתימיה; מכתב1947 ופרוטוקול KIS15.12.1949 מחזקים את התאמת השם חיים/ויטאל באותה מסגרת קהילתית. אין מסמך יחיד המזהה גם שני כינויים וגם הורים. תפקידי הקהילה הם ממצא היסטורי; אין פרסום פרטי נמען או ממליץ אחר. מקור CC BY-NC4.0, קישור בלבד.",
+        "1945 registry names Haim son of Samuel/Euthymia; 1947 letter and KIS15 Dec1949 minutes strengthen Haim/Vital identification in the communal context. No single source establishes both aliases and parentage. Historical role only; no other individual details published. CC BY-NC4.0, link only."
+      ]
+    }
   }
 ];

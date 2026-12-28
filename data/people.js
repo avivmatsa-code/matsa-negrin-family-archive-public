@@ -134,5 +134,53 @@ const PEOPLE = {
     ],
     "aliases": "",
     "geni": null
+  },
+  "shmuel-tovil": {
+    "name": [
+      "שמואל טוביל",
+      "Samuel Tovil"
+    ],
+    "aliases": "Shmuel Samuel Samuil Tovil Tubil Τωβίλ טוויל Σαμουήλ Τόβηλ ΣΑΜΟΥΗΛ ΤΟΒΗΛ",
+    "geni": null
+  },
+  "haim-tovil-father": {
+    "name": [
+      "חיים טוביל (אבי שמואל)",
+      "Haim Tovil (father of Samuel)"
+    ],
+    "aliases": "Χαΐμ Τόβηλ Haim Hayim Chaim Tovil",
+    "geni": null
+  },
+  "sarra-tovil-mother": {
+    "name": [
+      "שרה טוביל (אם שמואל)",
+      "Sarra Tovil (mother of Samuel)"
+    ],
+    "aliases": "Σάρρα Τόβηλ Sarah Sarra Sara",
+    "geni": null
+  },
+  "simha_tubil": {
+    "name": [
+      "שמחה (אפתימיה) טוביל (זיהוי מסויג)",
+      "Simha (Euthymia) Tovil (candidate identification)"
+    ],
+    "aliases": "Euthymia Simha Soumhoula Tovil Τωβίλ",
+    "geni": null
+  },
+  "haim-vital-tovil": {
+    "name": [
+      "חיים (ויטאל) טוביל (מועמד)",
+      "Haim (Vital) Tovil (candidate)"
+    ],
+    "aliases": "Haim Vital Τωβίλ",
+    "geni": null
+  },
+  "avraham-mimo-tovil": {
+    "name": [
+      "אברהם (מימו) טוביל (מועמד)",
+      "Avraam (Mimo) Tovil (candidate)"
+    ],
+    "aliases": "Avraham Mimo Τωβίλ",
+    "geni": null
   }
 };
