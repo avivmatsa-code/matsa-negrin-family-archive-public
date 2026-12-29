@@ -377,7 +377,7 @@ function openScan(r){
 }
 
 let archiveTreeDepth=3,archiveTreeShowSiblings=false;
-const archiveTreeData=ArchiveFanData.build(PEOPLE,RECORDS,{},negrinFanReviews);
+const archiveTreeData=ArchiveFanData.build(PEOPLE,RECORDS,negrinFanRoles,negrinFanReviews);
 const families=archiveTreeData.families;
 const treeKeys=()=>listNames(uniq(families.flatMap(f=>f.pair.concat(f.children.map(child=>child.id)))));
 function profile(k){

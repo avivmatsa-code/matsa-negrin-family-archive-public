@@ -7,6 +7,18 @@ const negrinFanColors = {
   connector: '#668797', soft: '#496778', cardLine: '#adc0c6'
 };
 
+// Explicit family roles from the published registry and court summary.
+// The registry's identification of the Tovil household remains tentative.
+const negrinFanRoles = {
+  'MN-1945-R-Athens-Tovil-Household21': {
+    'haim-vital-tovil': {'shmuel-tovil': 0, simha_tubil: 1},
+    'avraham-mimo-tovil': {'shmuel-tovil': 0, simha_tubil: 1}
+  },
+  'MN-1946-D-Jacob-Matsa-Court863': {
+    'rachel-jacob-matsa-child': {'jacob-haim-matsa-1949': 0, 'stamoula-vitouli-matsa': 1}
+  }
+};
+
 // These existing archive records distinguish testimony about Avraham's parents
 // from the qualified identification with the family named in the Ioannina records.
 const negrinFanReviews = {
