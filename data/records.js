@@ -4083,5 +4083,285 @@ const RECORDS = [
         "Notarial deed and declaration16 Nov1949 place Abraham Haim in Ioannina. Deed records personal appearance15 Nov; immigration after mid-Nov is plausible but return travel cannot be excluded; no confirmed arrival date. Two copies are the same deed. P545 repeats Jacob's reported death15 Apr1945 and identifies deed37773 of3 Aug1937, Liaskos collection; earlier deed unread. Linkage to this family is very strong, not absolute."
       ]
     }
+  },
+  {
+    "id": "MN-1570-L-Trikala-Ottoman-Tax-Nominal-Transcription",
+    "title": [
+      "טריקלה · תעתיק שמי מס עות׳מאני 1569–70",
+      "Trikala · nominal Ottoman tax transcription1569–70"
+    ],
+    "type": "L",
+    "kind": "index",
+    "event": "1570",
+    "written": "2016",
+    "people": [],
+    "families": [
+      "Negrin",
+      "Ezra"
+    ],
+    "places": [
+      "Trikala"
+    ],
+    "source": "Levent Kayapınar, Greek translation Stavros Gioltzoglou, Thessaliko Imerologio69(2016) pp309–328, 323–325",
+    "text": [
+      "תעתיק מחקרי של שתי השכונות היהודיות Σαρού Χεκίμ ו־Μιόλλι: בין השמות דניאל אברהם, מיכאל שמואל ואברהם חרון. הכתיבה עשויה להיות פטרונים, לא שמות משפחה. סיכום111 משקי בית,18 רווקים,33 אלמנות; הסיכום מזכיר1601 והגוף1570, יש לבחון המקור.",
+      "Research transcription of two Jewish quarters Saru Hekim and Miolli, names Daniel Abraham, Michael Samuel and Abraham Harun among others. May be patronymics, not surnames. Summary111 households,18 singles,33 widows; summary says1601 while body says1570; verify original."
+    ],
+    "notes": [
+      "תיעוד היסטורי של טריקלה, לא קשר מוכח למשפחות נגרין ועזרא. קטלוג TKGM TKG.KK.TTd.189 (לשעבר 461/56), דפים 92א–ב, AH977 (1569–70); מרשם נוסף BOA TT695, עמ׳ 172–173. המקור העות׳מאני לא נקרא, ולא ניתן לזהות משפחה לפי שמות פרטיים בלבד. קישור לתעתיק המחקרי, ללא צילום.",
+      "Historical context for Trikala, not proven descent of Negrin or Ezra families. TKGM TKG.KK.TTd.189 (old 461/56), fols 92a–b, AH977 (1569–70); another register BOA TT695 pp172–173. Ottoman original not examined; given names alone cannot establish a family relationship. Link to scholarly transcription only."
+    ],
+    "links": {
+      "Article": "https://www.academia.edu/26038382/",
+      "Official TKGM catalogue PDF97": "https://www.tkgm.gov.tr/sites/default/files/users/user61/Kuyud-%C4%B1%20Kadime%20Ar%C5%9Fiv%20Katalogu.pdf#page=97",
+      "Journal index": "https://www.thessaliko.gr/pages/000-evretirio.htm",
+      "Archive FAQ": "https://tkgm.gov.tr/arsiv-dairesi-baskanligi/sikca-sorulan-sorular"
+    },
+    "related": [],
+    "scan": null,
+    "signatures": null,
+    "transcript": "Το έτος 1570 ... 2 εβραϊκών συνοικιών",
+    "researchAssessment": {
+      "delay": [
+        "תעתיק מודרני2016 למרשם1569–70, כ446 שנים; מועד דיווח פרטני לא ידוע.",
+        "Modern transcription2016 of1569–70 register, c446y; personal delay unknown."
+      ],
+      "evidence": [
+        "C — תעתיק היסטורי לא צילום; עדות לקיום רישום שמי, לא שושלת.",
+        "C — historical transcription, not original image; documents nominal source, not lineage."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-1937-38-L-Jacob-Haim-Matsa-Insurance",
+    "title": [
+      "יעקב ח׳ מצא · רשימות ביטוח הסוחרים 1937–1938 (תמצית)",
+      "Jacob Ch. Matsa · 1937–38 merchants' insurance lists (extract)"
+    ],
+    "type": "L",
+    "kind": "secondary",
+    "number": "",
+    "event": "1937",
+    "written": "2013",
+    "people": [
+      {
+        "person": "jacob-haim-matsa-1949",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "Antri Anastasiou 2013, pp95,98,233; GAK Historical Archive of Epirus, F136/I and II, Chamber, Merchants' Insurance Fund 1937–38",
+    "text": [
+      "במפתח הסוחרים שלא נרשמו לקרן הביטוח, 1937: Μάτσας Χ. Ιακώβ, סוחר זכוכית, רח׳ אנקסרטיסיאס (Independence), יואנינה. גם רשימה בכתב יד מ־1938 מציינת שם זה, ללא מקצוע.",
+      "1937 list of merchants who did not register with the insurance fund names Jacob Ch. Matsa, glassware merchant, Independence Street, Ioannina. A 1938 handwritten list repeats the name, without occupation."
+    ],
+    "notes": [
+      "התאמה חזקה מאוד לשם, ראשי תיבות, מקצוע ועיר של יעקב בן חיים בתצהיר1956. שנת לידה וגיל עדיין סותרים בין מקורות הירושה. הרשימות 1937–38 קשורות מנהלית, אינן שתי ראיות בלתי תלויות; רשימת1937 מקור בן הזמן שאינו נשען על תצהיר1956. לא הוכח שזו משפחת סבו של אביב. מסמך מקור לא נקרא; תמצית מחקר 2013 באמצעות טקסט מאונדקס בלבד; נבדק 30.12.2026. זכויות צילום לא אומתו.\n\nקישור למקור המחקרי בלבד; לא הועתק צילום.",
+      "Very strong comparison of name, initial, occupation and city with Jacob son of Haim in the1956 declaration. Birth year and age still conflict. The1937–38 lists are administratively related, not two independent sources; 1937 list is contemporary and independent of the1956 declaration. Connection to Abraham Matsa unproved. Original not read; indexed text of2013 dissertation only, accessed30 Dec2026. Image rights unverified.\n\nLink to scholarly source only; no image reproduced."
+    ],
+    "links": {
+      "Thesis p95, 1937 list": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=96",
+      "1938 typed context": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=99",
+      "1938 handwritten list extract": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=234",
+      "Archival bibliography": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=329"
+    },
+    "related": [
+      "MN-1956-L-Jacob-Matsa-Inheritance",
+      "MN-1949-L-Jacob-Haim-Matsa-Inheritance",
+      "MN-1937-L-Matsa-Trade-Insurance",
+      "MN-1939-L-Jacob-Haim-Matsa-Tax",
+      "MN-1943-L-Jacob-Haim-Matsa-Dodoni-Letter"
+    ],
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "רשימות שנתיות, ללא תאריך אישי; המחקר פורסם ב־2013, כ־75–76 שנים לאחריהן.",
+        "Annual lists with no individual date; published2013, approx.75–76 years later."
+      ],
+      "evidence": [
+        "תמצית דרגה C של מסמך בן הזמן. מקצוע נרשם בכותרת המקור; חזק יותר משדה מקצוע משוחזר ברשימות מס. ראשי תיבות אינם שם אב מלא; שיוך מועמד בלבד.",
+        "Grade C transcription of contemporaneous list. Occupation is a source column, stronger than reconstructed occupation in tax tables; initial is not a full patronymic, candidate only."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-1939-L-Jacob-Haim-Matsa-Tax",
+    "title": [
+      "יעקב ח׳ מצא · תשלומי מס 1938–1939 (תמצית)",
+      "Jacob Ch. Matsa · 1938–39 trade tax payments (extract)"
+    ],
+    "type": "L",
+    "kind": "secondary",
+    "number": "",
+    "event": "1939-11-03",
+    "written": "2013",
+    "people": [
+      {
+        "person": "jacob-haim-matsa-1949",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "Anastasiou2013 pp109,141; GAK Epirus F134/II Chamber, Dodoni Fund1939 (includes1938 entries)",
+    "text": [
+      "15.10.1938 טיפוס השם Ιακώβ Χ. Μάτσος (קריאה בתמצית), סכום551.50 דרכמות. 3.11.1939 השם Ιακώβ Χ. Μάτσας, 773 דרכמות. עמודת המקצוע הוספה בידי המחברת ולא הופיעה בפנקסי המס המקוריים.",
+      "15 Oct1938 Jacob Ch. Matsos (reading in extract), 551.50 drachmas. 3 Nov1939 Jacob Ch. Matsa, 773 drachmas. Occupation column was added by the dissertation author, not in the underlying tax ledgers."
+    ],
+    "notes": [
+      "הכתיב Matsos עשוי להיות שגיאת תעתוק; אין להכריע זהות ללא מקור. ראיה עצמאית ביחס לשם, ראשי תיבות ותשלומי מס; אינה ראיה עצמאית למקצוע. עמ׳107/PDF108 ועמ׳259/PDF260 מגדירים את עמודת המקצוע כשחזור. לא הוכחה נוכחות בעת תשלום ולא הוכח שיוך למשפחת אברהם מצא. מקורות לא נצפו בצילום, 30.12.2026.\n\nקישור למקור המחקרי בלבד; לא הועתק צילום.",
+      "Matsos spelling may be a transcription error. Independent evidence for name, initial and payments, not reconstructed occupation. pp107/259 explicitly explain added occupation column. Personal presence and connection to Abraham Matsa unproven. Original images not examined,30 Dec2026.\n\nLink to scholarly source only; no image reproduced."
+    ],
+    "links": {
+      "1938 payment extract": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=110",
+      "1939 payment extract": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=142",
+      "Occupation methodology p107": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=108",
+      "Appendix methodology p259": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=260"
+    },
+    "related": [
+      "MN-1937-38-L-Jacob-Haim-Matsa-Insurance",
+      "MN-1943-L-Jacob-Haim-Matsa-Dodoni-Letter",
+      "MN-1956-L-Jacob-Matsa-Inheritance"
+    ],
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "תאריכי תשלום ברשימה, לא ידוע מועד הזנתם המדויק; תמצית 2013 כ־74–75 שנים מאוחר יותר.",
+        "Payment dates in list; original entry dates unknown; excerpt2013 approx.74–75 years later."
+      ],
+      "evidence": [
+        "תמצית דרגה C, תשלומים ושם מקוריים לפי המחקר; מקצוע נוסף בדיעבד. מועמד בלבד.",
+        "Grade C extract; name and payment from ledger per author, occupation added later. Candidate only."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-1943-L-Jacob-Haim-Matsa-Dodoni-Letter",
+    "title": [
+      "יעקב ח׳ מצא · מכתב לשכת המסחר 27.5.1943 (תמצית)",
+      "Jacob Ch. Matsa · Chamber letter27 May1943 (extract)"
+    ],
+    "type": "L",
+    "kind": "secondary",
+    "number": "",
+    "event": "1943-05-27",
+    "written": "2013",
+    "people": [
+      {
+        "person": "jacob-haim-matsa-1949",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "Anastasiou2013 pp277–278; GAK Epirus F134/V, Dodoni Fund1943, Chamber protocol1416",
+    "text": [
+      "מכתב לשכת המסחר והתעשייה של אפירוס אל הקופה הציבורית של דודוני, מס׳1416 מ־27.5.1943, מציין תשלום של 1,500 דרכמות ליעקב ח׳ מצא ומבקש הסרה מרשימת חובות קודמת (מכתב362,17.4.1943).",
+      "Epirus Chamber of Commerce and Industry letter1416 dated27 May1943 asks Dodoni public fund to remove merchants who paid their obligations from prior list (letter362,17 Apr1943); names Jacob Ch. Matsa, 1,500 drachmas."
+    ],
+    "notes": [
+      "תמיכה נוספת לפעילות כלכלית עד 1943, לא תאריך פטירה, לא עדות לנוכחות או תשלום אישי. תאריך התשלום עצמו לא נמסר. שם וראשי תיבות מתיישבים עם התמציות1937/39 ועם משפחת הירושה, אך עדיין לא הוכח קשר למשפחת אברהם מצא. מקור לא נקרא בתצלום; תמצית 2013, נבדק30.12.2026.\n\nקישור למקור המחקרי בלבד; לא הועתק צילום.",
+      "Further evidence of economic affairs in1943; not a death date, proof of presence or personal payment. Exact payment date absent. Name and initial align with1937/39 and the historic inheritance family; link to Abraham Matsa remains unproved. Original image not read;2013 transcription, accessed30 Dec2026.\n\nLink to scholarly source only; no image reproduced."
+    ],
+    "links": {
+      "Letter protocol1416 extract": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=278",
+      "List of paid sums": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=279"
+    },
+    "related": [
+      "MN-1937-38-L-Jacob-Haim-Matsa-Insurance",
+      "MN-1939-L-Jacob-Haim-Matsa-Tax",
+      "MN-1956-L-Jacob-Matsa-Inheritance",
+      "MN-1946-D-Jacob-Matsa-Court863"
+    ],
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "המכתב מ־27.5.1943 מתייחס למכתב17.4.1943, פער40 יום בין המכתבים; תאריך התשלום לא ידוע. תמצית2013 כ־70 שנה מאוחר יותר.",
+        "27 May1943 letter references17 Apr1943, 40 days between letters; payment date unknown.2013 excerpt approx.70 years later."
+      ],
+      "evidence": [
+        "תמצית דרגה C של מכתב מנהלי נפרד, לא הוכחת נוכחות או קרבה ביולוגית.",
+        "Grade C extract of separate administrative letter, not proof of presence or biological relation."
+      ]
+    },
+    "relations": []
+  },
+  {
+    "id": "MN-1939-L-Moses-Haim-Matsa-Tax",
+    "title": [
+      "משה ח׳ מצא · תשלום מס 25.8.1939 (תמצית)",
+      "Moses Ch. Matsa · trade tax payment25 Aug1939 (extract)"
+    ],
+    "type": "L",
+    "kind": "secondary",
+    "number": "",
+    "event": "1939-08-25",
+    "written": "2013",
+    "people": [
+      {
+        "person": "moses-haim-matsa-1949",
+        "role": "n",
+        "probable": true
+      }
+    ],
+    "families": [
+      "Matsa"
+    ],
+    "places": [
+      "Ioannina"
+    ],
+    "source": "Anastasiou2013 printed p133 and p172; GAK Epirus F134/II Dodoni Fund1939",
+    "text": [
+      "בטבלה: Μουσουή Χ. Μπάτσα, סכום518 דרכמות, 25.8.1939. בסיכום המחברת השם מנורמל למשה חיים מצא ומתואר תשלום בספטמבר1939. עמודת המקצוע (אופניים) נוסף בידי המחברת, לא בפנקס המס המקורי.",
+      "Table: Mousouí Ch. Batsa, 518 drachmas,25 Aug1939. Author's narrative normalizes name to Moses Haim Matsa and states September1939. Occupation (bicycle trade) was added by the author and not present in the original tax book."
+    ],
+    "notes": [
+      "השם בתעתיק Μπάτσα מסויג; תאריך אוגוסט מול ספטמבר נשמר כסותר. התשלום מהווה חיזוק לשם, אות האב, העיר והפעילות הכלכלית, אך לא ראיה עצמאית למקצוע — ייתכן שנלקח מאישור1972. מלאי1944 הוא מקור עצמאי לחנות האופניים. אין קשר ודאי לאברהם; אין מקור מצולם. נבדק30.12.2026.\n\nקישור למקור המחקרי בלבד; לא הועתק צילום.",
+      "Transcribed Batsa spelling uncertain, August versus September discrepancy retained. Payment supports name, father-initial, city and economic activity, not independent proof of bicycle occupation, which may come from the1972 certificate. Original1944 inventory independently confirms the bicycle shop. No conclusive link to Avraham; no original image. Accessed30 Dec2026.\n\nLink to scholarly source only; no image reproduced."
+    ],
+    "links": {
+      "Tax table p133": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=134",
+      "Narrative p172": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=173",
+      "Occupation methodology p107": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=108",
+      "Appendix methodology p259": "https://olympias.lib.uoi.gr/jspui/bitstream/123456789/1099/1/%CE%9C%CE%95-%CE%91%CE%9D%CE%A4%CE%A1%CE%97%20%CE%91%CE%9D%CE%91%CE%A3%CE%A4%CE%91%CE%A3%CE%99%CE%9F%CE%A5.pdf#page=260"
+    },
+    "related": [
+      "MN-1949-L-Moses-Haim-Matsa-Inheritance"
+    ],
+    "scan": null,
+    "signatures": null,
+    "researchAssessment": {
+      "delay": [
+        "תאריך תשלום בטבלה מול ספטמבר בסיכום, מועד רישום אינו ידוע. תמצית2013 כ־74 שנים מאוחר יותר.",
+        "Table payment date versus September narrative; recording date unknown.2013 extract approx.74 years later."
+      ],
+      "evidence": [
+        "תמצית דרגה C, לא צילום; המקצוע משוחזר ולכן אינו ראיה עצמאית נוספת. זיהוי מועמד סביר בלבד.",
+        "Grade C extract, not a facsimile; occupation reconstructed, not extra independent evidence. Probable candidate only."
+      ]
+    },
+    "relations": []
   }
 ];
