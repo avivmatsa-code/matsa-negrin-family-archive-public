@@ -744,15 +744,18 @@ const RECORDS = [
       "Reproduced catalogue description: ketubbah in Trikala on 14 Nisan 5672 (1 Apr 1912 Gregorian convention). Groom Daniel Avraham son of Avraham Ezrah; bride Biyonia Belina daughter of Nissim Biga; witnesses Yosef Yakoel and Yitshak Peres. Ages, mothers and civil reporting date not given."
     ],
     "notes": [
-      "התאמת שלושה שמות והעיר היא כיוון חזק לענף עזרא. המקור אינו נגיש ולא נקרא; התיאור מגיע מהעתק קטלוג משני. אין הוכחה שאברהם בכתובה הוא הקבור בקבר 56, או שדניאל קשור לדיאמנדולה.",
-      "Three names and the town make this a strong Ezra lead. Original inaccessible and unread; description is from a secondary catalogue mirror. No proof that Avraham is the person in grave 56 or that Daniel is related to Diamandula."
+      "התאמת שלושה שמות והעיר היא כיוון חזק לענף עזרא. המקור אינו נגיש ולא נקרא; התיאור מגיע מהעתק קטלוג משני. אין הוכחה שאברהם בכתובה הוא הקבור בקבר 56, או שדניאל קשור לדיאמנדולה.\n\n31.12.2026 — שני מכתבי קהילת טריקלה מ־1955 מזכירים את בלינה ודניאל אבר[הם] עזרא, בן 80. התאמה לשמות ולמקום בכתובה 1912; אין עדיין הוכחת קשר לדיאמנדי.",
+      "Three names and the town make this a strong Ezra lead. Original inaccessible and unread; description is from a secondary catalogue mirror. No proof that Avraham is the person in grave 56 or that Daniel is related to Diamandula.\n\n31 Dec 2026 — Two Trikala community letters in 1955 name Belina and Daniel Abr. Ezra, aged 80. Names and town fit the 1912 ketubbah; no proof of kinship with Diamandi."
     ],
     "links": {
       "Original NLI Ktiv (shelfmark)": "https://www.nli.org.il/en/manuscripts/NNL_ALEPH990003028400205171/NLI",
       "Secondary catalogue mirror": "https://zakhor.ai/es/pieces-archives/ktiv-990003028400205171"
     },
     "signatures": null,
-    "related": [],
+    "related": [
+      "MN-1955-L-Trikala-Belina-Daniel-Ezra-244",
+      "MN-1955-L-Trikala-Daniel-Ezra-247"
+    ],
     "researchAssessment": {
       "delay": [
         "תאריך הכתובה והנישואין לפי תיאור אחד; אין מקור אזרחי או צילום, לא ניתן לקבוע מרווח דיווח ונוכחות.",
@@ -1362,14 +1365,16 @@ const RECORDS = [
       "Museum catalogue: “belonged to Daniel Abraham Esdra, Trikala”; silk tallit bag, first half of the 20th century."
     ],
     "notes": [
-      "שם ועיר מוצא תואמים לכתובה1912, ולכן אפשרי שמדובר באותה דמות. הביטוי Daniel Abraham Esdra עשוי לכלול שם פרטי כפול, לא פטרונים מוכח, ואין לתיק הטלית לבדו הוכחת הורות. צילום המוזיאון מקושר בלבד.",
-      "Name and town match1912 ketubbah, possible same individual. Daniel Abraham Esdra may be a double given name, not established patronymic. Textile alone does not prove parentage. Museum image linked only."
+      "שם ועיר מוצא תואמים לכתובה1912, ולכן אפשרי שמדובר באותה דמות. הביטוי Daniel Abraham Esdra עשוי לכלול שם פרטי כפול, לא פטרונים מוכח, ואין לתיק הטלית לבדו הוכחת הורות. צילום המוזיאון מקושר בלבד.\n\n31.12.2026 — שני מכתבי קהילת טריקלה מ־1955 מזכירים את בלינה ודניאל אבר[הם] עזרא, בן 80. התאמה לשמות ולמקום בכתובה 1912; אין עדיין הוכחת קשר לדיאמנדי.",
+      "Name and town match1912 ketubbah, possible same individual. Daniel Abraham Esdra may be a double given name, not established patronymic. Textile alone does not prove parentage. Museum image linked only.\n\n31 Dec 2026 — Two Trikala community letters in 1955 name Belina and Daniel Abr. Ezra, aged 80. Names and town fit the 1912 ketubbah; no proof of kinship with Diamandi."
     ],
     "links": {
       "Museum catalogue": "https://artifacts.jewishmuseum.gr/artifacts/tallit-bag-23/"
     },
     "related": [
-      "MN-1912-M-EZRA-BIGA-KETUBBAH"
+      "MN-1912-M-EZRA-BIGA-KETUBBAH",
+      "MN-1955-L-Trikala-Belina-Daniel-Ezra-244",
+      "MN-1955-L-Trikala-Daniel-Ezra-247"
     ],
     "scan": null,
     "signatures": null,
@@ -4363,5 +4368,127 @@ const RECORDS = [
       ]
     },
     "relations": []
+  },
+  {
+    "type": "L",
+    "kind": "primary",
+    "people": [
+      {
+        "person": "ketubbah-daniel",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "ketubbah-belina",
+        "role": "a",
+        "probable": true
+      }
+    ],
+    "relations": [],
+    "families": [
+      "Ezra"
+    ],
+    "places": [
+      "Trikala"
+    ],
+    "scan": null,
+    "signatures": null,
+    "id": "MN-1955-L-Trikala-Belina-Daniel-Ezra-244",
+    "title": [
+      "טריקלה · מכתב קהילה מס׳244 על בלינה ודניאל עזרא, 1955",
+      "Trikala · community letter244 about Belina and Daniel Ezra,1955"
+    ],
+    "event": "1955-10-17",
+    "written": "1955-10-17",
+    "number": "244",
+    "source": "Jewish Community of Trikala, JCT OPAIE 03/1/00/0132 0108049 pp231–232, letter244 dated17 Oct1955, receipt597 on25 Oct1955; original viewer p231 read 31 Dec2026 by researcher.",
+    "text": [
+      "מכתב הקהילה לבלינה לבית משפחת עזרא מתייחס לבעלה, בן 80, שעמו היא מתגוררת. חתום בידי נשיא הקהילה ישועה שלמה (Ιεσουά Σολομών) והמזכיר דוד שבתאי (Δαυίδ Σαμπεθάϊ). מועד הגעת המכתב 25.10.1955.",
+      "Community letter refers to Bellina Daniel Esdra, stating that she lives with her 80-year-old husband. Signed by community president Iesoua Solomon and secretary David Sabetai. Received25 Oct1955."
+    ],
+    "transcript": "Μπελλίνα Δανιήλ ’Εσδρά … συγκατοικούσης μέ τόν 80/ετή σύζυγόν της",
+    "notes": [
+      "גיל 80 ב־1955 משמע לידה משוערת ב־1874–75 אם הגיל מדויק. השמות והמקום מתאימים לכתובה 1912 ולאישור הקהילה 246, אך לא מוכיחים קשר לדיאמנדי. שני המכתבים מאותה שרשרת מנהלית ואינם ראיות בלתי תלויות בהכרח. מקור JCT, CC BY-NC 4.0; הצילום אינו מוצג, ניתן לצפות בקישור.",
+      "Age 80 in 1955 suggests birth c. 1874–75 if accurate. Names and town fit the 1912 ketubbah and community certificate 246 but do not prove kinship with Diamandi. The two letters share an administrative source chain and are not necessarily independent. JCT, CC BY-NC 4.0; consult original link, no image displayed."
+    ],
+    "links": {
+      "JCT original, Viewer p231": "https://repository.jct.gr/en/items/81a11973-0267-436c-9967-d870b39bb999"
+    },
+    "related": [
+      "MN-1955-L-Trikala-Daniel-Ezra-247",
+      "MN-1912-M-EZRA-BIGA-KETUBBAH",
+      "MN-JMG-Daniel-Ezra-Tallit"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מכתב 17.10.1955, קבלה25.10 — 8 ימים; תיאור מצב נוכחי, גיל כ־80 שנים לאחר הלידה המשוערת.",
+        "Letter17 Oct1955, received25 Oct,8 days; current status, age reported roughly80 years after estimated birth."
+      ],
+      "evidence": [
+        "מקור מוסדי ראשון שנקרא בידי חוקר אחד; הצמד תואם מקור נוסף באותה קהילה וקטלוג כתובה, אין הוכחה להורות או לקשר לדיאמנדי; נוכחות בני הזוג לא צוינה.",
+        "Institutional original read by one researcher, spousal pair fits another community source and ketubbah catalogue, no parentage or Diamandi connection proved; attendance not stated."
+      ]
+    }
+  },
+  {
+    "type": "L",
+    "kind": "primary",
+    "people": [
+      {
+        "person": "ketubbah-daniel",
+        "role": "n",
+        "probable": true
+      },
+      {
+        "person": "ketubbah-belina",
+        "role": "a",
+        "probable": true
+      }
+    ],
+    "relations": [],
+    "families": [
+      "Ezra"
+    ],
+    "places": [
+      "Trikala"
+    ],
+    "scan": null,
+    "signatures": null,
+    "id": "MN-1955-L-Trikala-Daniel-Ezra-247",
+    "title": [
+      "טריקלה · מכתב קהילה מס׳247 על דניאל אברהם עזרא בן 80, 1955",
+      "Trikala · community letter247 on Daniel Abraham Ezra aged80,1955"
+    ],
+    "event": "1955-11-02",
+    "written": "1955-11-02",
+    "number": "247",
+    "source": "Jewish Community of Trikala, JCT OPAIE 03/1/00/0132 0108011 pp215–216, letter247 dated2 Nov1955; receipt556 7 Nov1955; original viewer p215 read 31 Dec2026.",
+    "text": [
+      "סעיף במכתב שכותרתו ״ΠΕΡΙΠΤΩΣΙΣ ΔΑΝΙΗΛ ΑΒΡ. ΕΣΔΡΑ״ — עניינו של דניאל אבר[הם] עזרא. נרשם שהוא בן 80. התקבל ב־7.11.1955.",
+      "Section headed “Case of Daniel Abr. Esdra” describes him as 80. Received 7 Nov 1955."
+    ],
+    "transcript": "ΠΕΡΙΠΤΩΣΙΣ ΔΑΝΙΗΛ ΑΒΡ. ΕΣΔΡΑ … τόν 80/τή τούτον ομόθρησκον",
+    "notes": [
+      "גיל 80 ב־1955 משמע לידה משוערת ב־1874–75 אם הגיל מדויק. השמות והמקום מתאימים לכתובה 1912 ולאישור הקהילה 246, אך לא מוכיחים קשר לדיאמנדי. שני המכתבים מאותה שרשרת מנהלית ואינם ראיות בלתי תלויות בהכרח. מקור JCT, CC BY-NC 4.0; הצילום אינו מוצג, ניתן לצפות בקישור. אבר[הם] עשוי להיות פטרונים, אין ״בן״ מפורש.",
+      "Age 80 in 1955 suggests birth c. 1874–75 if accurate. Names and town fit the 1912 ketubbah and community certificate 246 but do not prove kinship with Diamandi. The two letters share an administrative source chain and are not necessarily independent. JCT, CC BY-NC 4.0; consult original link, no image displayed. Abr. may be a patronymic; no explicit 'son'."
+    ],
+    "links": {
+      "JCT original, Viewer p215": "https://repository.jct.gr/en/items/5cba85df-6b63-44e2-a75a-f4ded3a9ac2a"
+    },
+    "related": [
+      "MN-1955-L-Trikala-Belina-Daniel-Ezra-244",
+      "MN-1912-M-EZRA-BIGA-KETUBBAH",
+      "MN-JMG-Daniel-Ezra-Tallit"
+    ],
+    "researchAssessment": {
+      "delay": [
+        "מכתב2.11.1955, קבלה7.11 — 5 ימים; גיל דווח כ־80 שנה לאחר הלידה המשוערת.",
+        "Letter2 Nov1955, received7 Nov,5 days; age reported ~80 years after estimated birth."
+      ],
+      "evidence": [
+        "מקור מוסדי ראשון שנקרא בידי חוקר אחד; השם המקוצר וגיל80 מופיעים יחד. דיווח מאותה קהילה ולכן תלות אפשרית במכתב244; אין הוכחה לדיאמנדי או לקרבה לדוד.",
+        "Institutional original read by one researcher; abbreviated name and age80 together. Same community as244 so possible source dependence; not proof of Diamandi relation or kinship with David."
+      ]
+    }
   }
 ];
