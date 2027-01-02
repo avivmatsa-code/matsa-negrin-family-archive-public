@@ -23,3 +23,5 @@ jobs:
         run: node tests/validate.js
       - name: Agent checks
         run: node tests/agent-checks.js
+      - name: Agent checks self-test (broken fixtures must fail)
+        run: node tests/agent-checks.selftest.js
